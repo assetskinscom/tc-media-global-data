@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T19:05:20Z",
+  "generated_at": "2026-11-30T01:38:09Z",
   "last_full_refresh_at": "2026-11-29T19:05:20Z",
   "channels": {
     "music": {
@@ -148,6 +148,34 @@
     }
   },
   "videos": [
+    {
+      "id": "LVl7Qt8SgRc",
+      "title": "P1-2 | 9 GIỜ THỎA MÃN | Nạp Tiền Tăng Cấp Vô Địch - Thiếu Tông Chủ Phế Vật Chớp Mắt Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-30T00:57:43Z",
+      "duration_seconds": 32429,
+      "thumbnail_url": "https://i.ytimg.com/vi/LVl7Qt8SgRc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "flAuB56XAhE",
+      "title": "Vị Hôn Phu Bỏ Cô Ngày Đăng Ký Kết Hôn Để Sang Paris Mừng Sinh Nhật Tình Cũ, Nào Ngờ Cô Cưới Cậu Anh",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-11-30T00:00:32Z",
+      "duration_seconds": 5373,
+      "thumbnail_url": "https://i.ytimg.com/vi/flAuB56XAhE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "c2FZ2__-P40",
       "title": "Ăn mày xuống núi cầu hôn, vợ chưa cưới bị liệt—anh thật ra là thần y ẩn danh,một kim bạc chữa khỏ",
