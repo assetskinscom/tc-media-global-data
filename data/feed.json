@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T10:36:16Z",
-  "last_full_refresh_at": "2026-11-29T19:05:20Z",
+  "generated_at": "2026-11-30T23:41:44Z",
+  "last_full_refresh_at": "2026-11-30T23:41:44Z",
   "channels": {
     "music": {
       "id": "UC4WZoFBNn6s-_mnMblVjuVg",
@@ -148,6 +148,258 @@
     }
   },
   "videos": [
+    {
+      "id": "y_8lmxIjZ58",
+      "title": "Phần 6(1-200): Sinh Ra Mang Lời Nguyền Chết Yểu, Ta Tu Luyện Để Đoạt Lại Trường Sinh",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-30T14:34:11Z",
+      "duration_seconds": 11806,
+      "thumbnail_url": "https://i.ytimg.com/vi/y_8lmxIjZ58/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5eRw-e0dGwA",
+      "title": "🔥hiên Thần Nhập Vào Gấu Trúc Giúp Cô Vợ Bị Phản Bội Sống Lại Và Trả Thù Chồng!",
+      "channel": "drama8",
+      "channel_title": "Nhà Hát Drama Alice",
+      "published_at": "2026-11-30T13:48:23Z",
+      "duration_seconds": 5544,
+      "thumbnail_url": "https://i.ytimg.com/vi/5eRw-e0dGwA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "IYJFli0olGc",
+      "title": "P1-2 | 3,5 GIỜ | Ta Quá Mạnh ! Hệ Thống Đã Bỏ Chạy - Phế Vật Tự Sáng Tạo Ra Vô Địch Đế Kinh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-30T13:23:50Z",
+      "duration_seconds": 11681,
+      "thumbnail_url": "https://i.ytimg.com/vi/IYJFli0olGc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "yqGx14UBj2M",
+      "title": "Full Mùa 1+2 | Bị Gia Tộc Trục Xuất Ra Vùng Cấm Tôi Dẫn Quân Đoàn Côn Trùng San Bằng Cả Thành Phố",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-30T13:00:04Z",
+      "duration_seconds": 19391,
+      "thumbnail_url": "https://i.ytimg.com/vi/yqGx14UBj2M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "TB5yeJWMLYg",
+      "title": "3 GIỜ | Chàng Rể Bị Hủy Hôn - Ta Triệu Hồi 9 Thần Long Và Tiết Lộ Mình Là Ma Hoàng Vạn Giới",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-30T12:46:47Z",
+      "duration_seconds": 11096,
+      "thumbnail_url": "https://i.ytimg.com/vi/TB5yeJWMLYg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "CAGaGaUif4Y",
+      "title": "Thần Vạc Tụ Linh - Tạp Dịch Bị Ném Xuống Mỏ Độc - Nhận Cơ Duyên Nghịch Thiên Tu Thành Bất Tử",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-30T12:15:49Z",
+      "duration_seconds": 8766,
+      "thumbnail_url": "https://i.ytimg.com/vi/CAGaGaUif4Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "wM-Q6tCZU8Y",
+      "title": "Trùng Sinh Ngày Đại Hôn Tự Phế Đoạn Nghĩa Ta Hóa Kiếm Tu Vô Danh Chấn Động Thiên Hạ| Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-30T12:00:29Z",
+      "duration_seconds": 13341,
+      "thumbnail_url": "https://i.ytimg.com/vi/wM-Q6tCZU8Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "wjiUEHsDM88",
+      "title": "Mãnh Tướng ẩn danh đi nhậu, thấy cô chủ quán bị côn đồ bắt nạt liền ra tay trừng trị cả lũ",
+      "channel": "drama7",
+      "channel_title": "Nghiện Hoa Ngữ",
+      "published_at": "2026-11-30T12:00:10Z",
+      "duration_seconds": 8113,
+      "thumbnail_url": "https://i.ytimg.com/vi/wjiUEHsDM88/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Optf9oyAP8U",
+      "title": "PHẦN 6 - TẬP 3 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-30T11:43:17Z",
+      "duration_seconds": 6815,
+      "thumbnail_url": "https://i.ytimg.com/vi/Optf9oyAP8U/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "S7qVtXsjFbE",
+      "title": "Cô giả liệt thử lòng chồng, phát hiện hắn ngoại tình bạn thân. Mẹ CEO tôi đến, tụi nó chết chắc",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-11-30T11:41:59Z",
+      "duration_seconds": 5730,
+      "thumbnail_url": "https://i.ytimg.com/vi/S7qVtXsjFbE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "-3NvPbt3wl0",
+      "title": "Phần 5: Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn: Mỗi Năm Tăng Một Cảnh Giới",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-30T11:35:04Z",
+      "duration_seconds": 6433,
+      "thumbnail_url": "https://i.ytimg.com/vi/-3NvPbt3wl0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "_rSZvl3eWRw",
+      "title": "Họ khinh cô là kẻ vô dụng, đâu ngờ cô là thiên tài toàn năng được giới hào môn săn đón!",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2026-11-30T11:30:06Z",
+      "duration_seconds": 4834,
+      "thumbnail_url": "https://i.ytimg.com/vi/_rSZvl3eWRw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "3TYUeTPXaiE",
+      "title": "PHẦN CUỐI - P10 | Độc Vương SSS+ Vô Hạn Sát Thương Độc Tố - Phế Vật Thành Top 1 Server",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-30T11:11:21Z",
+      "duration_seconds": 9718,
+      "thumbnail_url": "https://i.ytimg.com/vi/3TYUeTPXaiE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "2sBUJ-5E8UI",
+      "title": "KẺ SĂN LÙNG SIÊU PHÀM GIẢ | FULL TẬP 25-27 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-11-30T11:00:31Z",
+      "duration_seconds": 889,
+      "thumbnail_url": "https://i.ytimg.com/vi/2sBUJ-5E8UI/sddefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "P_9rf8zZHzs",
+      "title": "Tưởng Gặp Lừa Đảo Xuyên Biên Giới Hóa Ra Là Bố Già Của Nữ Võ Đế Dị Giới! | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-30T11:00:01Z",
+      "duration_seconds": 19532,
+      "thumbnail_url": "https://i.ytimg.com/vi/P_9rf8zZHzs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "EX7HBpxY7PM",
+      "title": "Chàng nghèo bị oan, nhận truyền thừa thần tiên, vượt 100 bạn tù thành sát thủ đỉnh nhất thế gian!",
+      "channel": "drama3",
+      "channel_title": "Drama Huyết Chiến",
+      "published_at": "2026-11-30T11:00:00Z",
+      "duration_seconds": 6673,
+      "thumbnail_url": "https://i.ytimg.com/vi/EX7HBpxY7PM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "yW3D8I1fDRY",
+      "title": "Phần 1- 3(2): Phàm Nhân Tu Tiên – Tạp Dịch Ngoại Môn Mỗi Năm Tăng Một Cảnh Giới",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-30T10:47:59Z",
+      "duration_seconds": 21233,
+      "thumbnail_url": "https://i.ytimg.com/vi/yW3D8I1fDRY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qJiGxFfstmI",
+      "title": "Con Gái Nuôi Bị Đuổi Ra Ban Công, Nào Ngờ Cả Nhà Nợ Cô 420 Nghìn Tệ, Em Trai Phải Bán Nhà Trả Nợ",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-11-30T10:45:19Z",
+      "duration_seconds": 4112,
+      "thumbnail_url": "https://i.ytimg.com/vi/qJiGxFfstmI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "7zM3IQNghxY",
       "title": "Ngủ Say 3000 Năm - Từ Thiếu Chủ Phế Vật Hệ Thống Buff Ngay Thành Đại Đế Bất Bại",
@@ -681,20 +933,6 @@
       ]
     },
     {
-      "id": "Pogj76ZeV7c",
-      "title": "Mẹ Đơn Thân Cứu Bà Chia Cơm, Nào Ngờ Bà Là Mẹ CEO Nắm 36% Cổ Phần, Còn Âm Thầm Chọn Cô Làm Con Dâu",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-29T09:45:04Z",
-      "duration_seconds": 4629,
-      "thumbnail_url": "https://i.ytimg.com/vi/Pogj76ZeV7c/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "VkhA7JbUFUA",
       "title": "Phệ Linh Thần Ngọc - Tạp Dịch Ngũ Linh Căn - Linh Căn Phế Vật Của Hắn Mới Là Át Chủ Bài",
       "channel": "movies",
@@ -931,20 +1169,6 @@
       ]
     },
     {
-      "id": "W1Rd3G_ULTA",
-      "title": "Vị Hôn Thê Bỏ Võ Sĩ Nghèo Theo CEO, Nào Ngờ Anh Là Người Thừa Kế Thật Của Hào Môn Mất Tích 20 Năm",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-29T02:00:06Z",
-      "duration_seconds": 5460,
-      "thumbnail_url": "https://i.ytimg.com/vi/W1Rd3G_ULTA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "nR1qznPJSn8",
       "title": "14 GIỜ THỎA MÃN | Linh Ma Song Tu - Ta Tu Luyện Cả Tiên Pháp Và Ma Công - Phế Vật Trảm Thần",
       "channel": "movies",
@@ -970,20 +1194,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "SwpDfxjWG9Q",
-      "title": "Cô Gái Bị Lừa Hôn Suốt 5 Năm, Nào Ngờ Cha Ruột Hai Con Là Tổng Đội Trưởng Đưa Lễ Vật Đến Hỏi Cưới",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-29T00:00:07Z",
-      "duration_seconds": 8229,
-      "thumbnail_url": "https://i.ytimg.com/vi/SwpDfxjWG9Q/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -1099,20 +1309,6 @@
       ]
     },
     {
-      "id": "yRUKDMLRg58",
-      "title": "Chồng Giả Chết 5 Năm Rồi Dẫn Nhân Tình Về Cướp Tiệm, Nào Ngờ Vợ Vạch Trần Và Đưa Anh Vào Tù 7 Năm",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T12:00:02Z",
-      "duration_seconds": 5175,
-      "thumbnail_url": "https://i.ytimg.com/vi/yRUKDMLRg58/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "aQaxFMpg-PQ",
       "title": "3,5 GIỜ | Tạp Dịch Phế Linh Căn - Trở Thành Thiên Tài Luyện Đan Nhờ Kiến Thức Khoa Học",
       "channel": "movies",
@@ -1152,20 +1348,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "JgK_Fz7HUkQ",
-      "title": "Nữ Chủ Tịch Giả Nghèo Đi Họp Lớp Sau 30 Năm, Bị Bạn Học Coi Thường, Nào Ngờ Cả Nhóm Phải Cầu Xin Bà",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T11:00:27Z",
-      "duration_seconds": 7145,
-      "thumbnail_url": "https://i.ytimg.com/vi/JgK_Fz7HUkQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -1239,20 +1421,6 @@
       ]
     },
     {
-      "id": "bBZ324QfgrE",
-      "title": "Tỷ Phú Giả Nghèo Nợ 1,5 Triệu Tệ Thử Lòng Người Thân, Nào Ngờ Tình Địch Phải Cầu Xin Anh Cứu Công Ty",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T09:00:18Z",
-      "duration_seconds": 7129,
-      "thumbnail_url": "https://i.ytimg.com/vi/bBZ324QfgrE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "Kq9ldu7kTsg",
       "title": "4,5 GIỜ | Hệ Thống Triệu Hồi Mỗi Ngày 1 Đại Đế - Thánh Tử Phế Vật Bị Các Thiên Kiêu Coi Thường",
       "channel": "movies",
@@ -1306,20 +1474,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "ydyRWSg74rQ",
-      "title": "Hai Chị Em Cùng Trọng Sinh, Chị Bỏ Suất Đại Học Để Làm Giàu, Ai Ngờ Em Cùng Chồng Mở Xưởng Trang Sức",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T07:00:13Z",
-      "duration_seconds": 7040,
-      "thumbnail_url": "https://i.ytimg.com/vi/ydyRWSg74rQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -1390,20 +1544,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "RPHPmTtX9t4",
-      "title": "Cha Nhận 10 Nghìn Tệ Ép Con Gái Bỏ Học Lấy Chồng, Nào Ngờ Mẹ Mất 12 Năm Hiện Hồn Giúp Cô Đỗ Đại Học",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T05:00:03Z",
-      "duration_seconds": 4202,
-      "thumbnail_url": "https://i.ytimg.com/vi/RPHPmTtX9t4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -1519,20 +1659,6 @@
       ]
     },
     {
-      "id": "Z5FunarL-V4",
-      "title": "Chàng Trai Xem Mắt Bị Chê Nghèo,Ai Ngờ Nữ CEO Thuê Anh Làm Bạn Trai Mà Không Biết Anh Là Siêu Tỷ Phú",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T03:00:28Z",
-      "duration_seconds": 4817,
-      "thumbnail_url": "https://i.ytimg.com/vi/Z5FunarL-V4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "mrkha3pfQhM",
       "title": "Full | Tận Thế Giáng Xuống Cướp Thiên Phú SSS Trở Thành Bá Chủ Nhờ Hệ Thống Phản Diện Thiên Mệnh",
       "channel": "movies6",
@@ -1589,20 +1715,6 @@
       ]
     },
     {
-      "id": "Wa_m0lFAJdY",
-      "title": "Ông Nội Xóa Cả Nhà Con Trưởng Khỏi Ảnh Mừng Thọ,Nào Ngờ Cháu Trai CEO Vạch Trần Chú Hai Lừa Dân Làng",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-28T01:00:34Z",
-      "duration_seconds": 7059,
-      "thumbnail_url": "https://i.ytimg.com/vi/Wa_m0lFAJdY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "346QYtHAwQc",
       "title": "PHẦN 6 - TẬP 1 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
       "channel": "movies",
@@ -1614,20 +1726,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "dZqBm3BlPB8",
-      "title": "Chàng Trai Bị Ép Mua Đá Phế Liệu Giá 100 Triệu Tệ,Ai Ngờ Mắt Thần Giúp Anh Cắt Ra Huyết Ngọc 1 Tỷ Tệ",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T23:00:22Z",
-      "duration_seconds": 8136,
-      "thumbnail_url": "https://i.ytimg.com/vi/dZqBm3BlPB8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -1813,20 +1911,6 @@
       ]
     },
     {
-      "id": "BdQ0NXgMnZA",
-      "title": "Cô Phục Vụ Bị Đuổi Việc Vì Giúp Ông Lão, Nào Ngờ Con Trai Ông Là CEO Đã Tìm Cô Suốt 12 Năm Để Cưới",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T11:00:11Z",
-      "duration_seconds": 4618,
-      "thumbnail_url": "https://i.ytimg.com/vi/BdQ0NXgMnZA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "UWhEL_nJacc",
       "title": "4,5 GIỜ | Thôn Phệ Mọi Loại Đan Dược - Hệ Thống Khí Vận Chi Nữ - Đêm Tân Hôn Ta Tăng 2 Đại Cảnh Giới",
       "channel": "movies",
@@ -1883,20 +1967,6 @@
       ]
     },
     {
-      "id": "pCyLfC6jlyE",
-      "title": "Cô Gái Nhờ CEO Trông Cặp Song Sinh 7 Ngày, Nào Ngờ Anh Hủy Hôn Với Thiên Kim Rồi Cầu Hôn Mẹ Hai Bé",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T09:30:19Z",
-      "duration_seconds": 4974,
-      "thumbnail_url": "https://i.ytimg.com/vi/pCyLfC6jlyE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "xBReS5eu3Bw",
       "title": "Cung Thủ Cấp SSS+ Hấp Thụ Sức Mạnh Vạn Vật - Ta Hạ Mọi Đối Thủ Chỉ Bằng 1 Mũi Tên",
       "channel": "movies",
@@ -1922,20 +1992,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "h7a_7QeUT3Q",
-      "title": "Shipper Bị Vợ Ngoại Tình Ép Ly Hôn, Nào Ngờ Anh Cứu Ông Nội Nữ CEO Rồi Cưới Cô, Vợ Cũ Phải Cầu Xin",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T07:00:22Z",
-      "duration_seconds": 4086,
-      "thumbnail_url": "https://i.ytimg.com/vi/h7a_7QeUT3Q/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -2016,20 +2072,6 @@
       "published_at": "2026-11-27T04:00:33Z",
       "duration_seconds": 5857,
       "thumbnail_url": "https://i.ytimg.com/vi/RauCakgcrz8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "WNA0cbBJ3jU",
-      "title": "Bà Thím 50 Tuổi Nhập Hồn Thành Thiên Kim Hào Môn, Nào Ngờ Bà Vạch Trần Chú Ruột Và Đưa Hắn Vào Tù",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T04:00:25Z",
-      "duration_seconds": 4791,
-      "thumbnail_url": "https://i.ytimg.com/vi/WNA0cbBJ3jU/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -2135,20 +2177,6 @@
       ]
     },
     {
-      "id": "lG5uVwI2Jmo",
-      "title": "CEO Giả Nghèo Làm Shipper Lừa Bạn Gái 1 Năm, Nào Ngờ Cô Là Thiên Kim Và Cưới CEO Đã Yêu Cô 15 Năm",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T02:00:05Z",
-      "duration_seconds": 5311,
-      "thumbnail_url": "https://i.ytimg.com/vi/lG5uVwI2Jmo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "WEbeSJ_xH1c",
       "title": "Cứu Lão Ăn Mày Nhận Ngay Giáng Long Thập Bát Chưởng - Hệ Thống Kỳ Duyên Một Bước Thành Vô Địch",
       "channel": "movies",
@@ -2160,34 +2188,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "3h8ZXkirjFI",
-      "title": "Con Rể Chê Mẹ Vợ Trồng Rau, Nào Ngờ Bà Thu Hồi 17 Bằng Sáng Chế Khiến Anh Phải Bồi Thường 10 Tỷ Đồng",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-27T00:00:08Z",
-      "duration_seconds": 6179,
-      "thumbnail_url": "https://i.ytimg.com/vi/3h8ZXkirjFI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "8020Czljwe4",
-      "title": "CEO Tỷ Phú Giả Nghèo 3 Năm Thử Lòng Vợ, Nào Ngờ Khi Mang 99 Xe Cưới Đến Đón, Cô Đã Qua Đời Vì Bệnh",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-26T22:45:25Z",
-      "duration_seconds": 5524,
-      "thumbnail_url": "https://i.ytimg.com/vi/8020Czljwe4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -2415,20 +2415,6 @@
       ]
     },
     {
-      "id": "rBvV8fNGyeo",
-      "title": "Cô Gái Nhận Nhầm Người Yêu Qua Mạng Rồi Cưới Người Lạ, Nào Ngờ Chồng Là CEO Của Tập Đoàn Nghìn Tỷ",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-26T09:00:08Z",
-      "duration_seconds": 8159,
-      "thumbnail_url": "https://i.ytimg.com/vi/rBvV8fNGyeo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "IXbDAonucPk",
       "title": "KẺ SĂN LÙNG SIÊU PHÀM GIẢ | FULL TẬP 20-21 | HOẠT HÌNH 3D TRUNG QUỐC #fulltap #reviewphim #anime",
       "channel": "movies9",
@@ -2466,20 +2452,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "Jw-J2dI92U0",
-      "title": "Cô Gái Chê Đối Tượng Xem Mắt Là Ông Chú Già, Nào Ngờ Anh Là CEO Đẹp Trai Luôn Âm Thầm Bảo Vệ Cho Cô",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-26T07:00:32Z",
-      "duration_seconds": 9274,
-      "thumbnail_url": "https://i.ytimg.com/vi/Jw-J2dI92U0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -2522,20 +2494,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "fcgXkaeZwQc",
-      "title": "Nữ Bác Sĩ Đi Xem Mắt Rồi Cưới Nhầm Người Ngay Trong Một Ngày, Nào Ngờ Chồng Là Thiên Tài Ngoại Tim",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-26T05:00:00Z",
-      "duration_seconds": 7135,
-      "thumbnail_url": "https://i.ytimg.com/vi/fcgXkaeZwQc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -2635,20 +2593,6 @@
       ]
     },
     {
-      "id": "oIyNinLuORw",
-      "title": "Nữ Phiên Dịch Cưới Người Xem Mắt Để Mẹ Bệnh Yên Lòng, Nào Ngờ Anh Là Chủ Tịch Tập Đoàn Cô Làm Việc",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-26T03:00:03Z",
-      "duration_seconds": 7766,
-      "thumbnail_url": "https://i.ytimg.com/vi/oIyNinLuORw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "8em7CgIPWM4",
       "title": "17 GIỜ THỎA MÃN | Đại Hoàng Tử Bị Hãm Hại - Trùng Sinh Lấy Lại Tất Cả Những Gì Đã Mất",
       "channel": "movies",
@@ -2688,34 +2632,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "HioBCGZ3RoU",
-      "title": "Tình Đầu Bỏ CEO Vì Tiền Bỗng Quay Lại, Nào Ngờ Anh Chỉ Yêu Cô Vợ Nghèo Cưới Theo Hợp Đồng 3 Tháng",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-26T01:00:05Z",
-      "duration_seconds": 8364,
-      "thumbnail_url": "https://i.ytimg.com/vi/HioBCGZ3RoU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "-bDxLY3LMl8",
-      "title": "Nữ Kiểm Soát Không Lưu Cưới Cơ Trưởng Từng Yêu Thầm Nhiều Năm, Nào Ngờ Tình Địch Vu Oan Cướp Chồng",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-25T23:00:22Z",
-      "duration_seconds": 9207,
-      "thumbnail_url": "https://i.ytimg.com/vi/-bDxLY3LMl8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -2873,20 +2789,6 @@
       ]
     },
     {
-      "id": "N-LfXhxLk4A",
-      "title": "Bạn Trai Cưới Người Khác, Cô Gái Lấy Cha Nuôi Của Anh Để Trả Đũa, Nào Ngờ Mình Là Tiểu Thư Hào Môn",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-25T11:08:34Z",
-      "duration_seconds": 8674,
-      "thumbnail_url": "https://i.ytimg.com/vi/N-LfXhxLk4A/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "p7r6RD7g8cU",
       "title": "P1-2 | 8 GIỜ THỎA MÃN | Vừa Bị Vợ Ly Hôn - Thiếu Gia Phế Vật Lột Xác Thành Thiên Tài Số 1 Kinh Thành",
       "channel": "movies",
@@ -2940,20 +2842,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "BnsydUkpupk",
-      "title": "Chủ Tịch Đuổi Nữ Thiên Tài AI Sau Khi Gọi Vốn 10 Tỷ, Nào Ngờ Hơn 30 Bằng Sáng Chế Đều Thuộc Về Cô",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-25T10:00:37Z",
-      "duration_seconds": 6689,
-      "thumbnail_url": "https://i.ytimg.com/vi/BnsydUkpupk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -3221,20 +3109,6 @@
       ]
     },
     {
-      "id": "RWoEwdyml4o",
-      "title": "Bị Thiếu Gia Phản Bội, Nữ Luật Sư Cưới Ngay Người Chú Hơn 12 Tuổi, Nào Ngờ Anh Là CEO Yêu Thầm Cô",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-25T02:00:16Z",
-      "duration_seconds": 7696,
-      "thumbnail_url": "https://i.ytimg.com/vi/RWoEwdyml4o/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "YDjoVHZe-2I",
       "title": "Full | Toàn Server Sinh Tồn: Tôi Rút Trúng Khinh Khí Cầu Cũ Nát Nhưng Lại Mở Khóa Hệ Thống Thần Cấp",
       "channel": "movies6",
@@ -3263,20 +3137,6 @@
       ]
     },
     {
-      "id": "C05y8U80abg",
-      "title": "Chồng Coi Vợ 30 Năm Chỉ Là Sống Tạm Bợ, Nào Ngờ Bà Xách Vali Đi Du Lịch Một Mình Khiến Ông Đổi Khác",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-25T00:00:24Z",
-      "duration_seconds": 6607,
-      "thumbnail_url": "https://i.ytimg.com/vi/C05y8U80abg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "w3ugQUpRdbg",
       "title": "Xuyên Không Làm Thái Giám Giả, Ta Dùng Hệ Thống Vạn Hoa Nắm Quyền Đông Xưởng!",
       "channel": "movies7",
@@ -3288,20 +3148,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "Ccrx1gRQsLA",
-      "title": "Bố Mẹ Bán Chị Gái Lấy 8 Vạn Tệ, Nào Ngờ 10 Năm Sau Em Gái Cứu Chị Và Phát Hiện Vòng Ngọc 13 Triệu Đô",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-24T22:45:38Z",
-      "duration_seconds": 4596,
-      "thumbnail_url": "https://i.ytimg.com/vi/Ccrx1gRQsLA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -3431,20 +3277,6 @@
       ]
     },
     {
-      "id": "np1erEjDvvE",
-      "title": "Yêu Thầm 8 Năm Bị Thiếu Gia Đem Ra Cá Cược, Cô Gái Cưới Ngay CEO Tỷ Phú Đã Âm Thầm Chờ Cô Từ Lâu",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-24T11:30:03Z",
-      "duration_seconds": 8629,
-      "thumbnail_url": "https://i.ytimg.com/vi/np1erEjDvvE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "0BxOCuZMAHk",
       "title": "Phần 32: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
       "channel": "movies3",
@@ -3526,20 +3358,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "dcxgu-q6zBU",
-      "title": "Chồng Bỏ Mặc Vợ Mang Thai Để Cứu Cô Gái Khác, Nào Ngờ Vợ Ly Hôn Rồi Một Mình Nhận Nuôi Bé Gái Nhỏ",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-24T09:30:14Z",
-      "duration_seconds": 5194,
-      "thumbnail_url": "https://i.ytimg.com/vi/dcxgu-q6zBU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -3697,20 +3515,6 @@
       ]
     },
     {
-      "id": "yjoH21Vwuxk",
-      "title": "Cô Gái Chờ Hôn Ước 20 Năm Bị Em Gái Chê Chồng Nghèo Hèn, Nào Ngờ Anh Là Chủ Tịch Tập Đoàn Tỷ Phú",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-24T04:00:23Z",
-      "duration_seconds": 4270,
-      "thumbnail_url": "https://i.ytimg.com/vi/yjoH21Vwuxk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "-Y6rNOmDWzg",
       "title": "Ông nội ép Tổng Tài kết hôn tưởng anh khó chịu, ai ngờ anh vừa gặp đã mê Cô Vợ Nhỏ, cưng hết mực!",
       "channel": "drama",
@@ -3767,20 +3571,6 @@
       ]
     },
     {
-      "id": "E1ilHKDEqps",
-      "title": "Chị Gái Chê Chàng Trai Nghèo Nên Đẩy Em Đi Gả Thay, Nào Ngờ Anh Là CEO Tỷ Phú Khiến Cả Nhà Hối Hận",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-24T02:00:09Z",
-      "duration_seconds": 8418,
-      "thumbnail_url": "https://i.ytimg.com/vi/E1ilHKDEqps/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "tR2W6TacQbI",
       "title": "PHẦN 5 - TẬP 5 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
       "channel": "movies",
@@ -3806,34 +3596,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "J7e4qghdg8M",
-      "title": "Con Trai Bắt Mẹ Nghèo Ngủ Ngoài Hành Lang, Nào Ngờ Bà Là Chủ Tịch Tập Đoàn Chục Tỷ Giấu Thân Phận",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-24T00:00:02Z",
-      "duration_seconds": 12674,
-      "thumbnail_url": "https://i.ytimg.com/vi/J7e4qghdg8M/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "9dyV4EV7TtQ",
-      "title": "Nàng Dâu 5 Triệu Fan Muốn Chiếm Gia Sản Trăm Tỷ, Nào Ngờ Mẹ Chồng 55 Tuổi Bèn Đòi Sinh Con Thứ Hai",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T22:30:15Z",
-      "duration_seconds": 6673,
-      "thumbnail_url": "https://i.ytimg.com/vi/9dyV4EV7TtQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4005,20 +3767,6 @@
       ]
     },
     {
-      "id": "2ZC_quAzm5Y",
-      "title": "Vị Hôn Thê Đập Xe 15 Triệu Tệ Rồi Ép Chủ Xe Quỳ Xin, Nào Ngờ Đó Là Mẹ CEO Khiến Cô Bị Hủy Hôn Ngay",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T11:30:30Z",
-      "duration_seconds": 5104,
-      "thumbnail_url": "https://i.ytimg.com/vi/2ZC_quAzm5Y/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "K_d0CPuR_2I",
       "title": "Nữ ăn mày bước lên võ đài bị cười nhạo, ai ngờ là nữ Chiến thần 1 chiêu hạ gục tất cả",
       "channel": "drama7",
@@ -4117,20 +3865,6 @@
       ]
     },
     {
-      "id": "a-eW0HBfUzY",
-      "title": "Bà Lao Công Nuôi Con 10 Năm Bị Ép Sang Tên Nhà, Nào Ngờ Hai Con Ruột Là Lãnh Đạo Tập Đoàn Tỷ Phú",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T10:45:12Z",
-      "duration_seconds": 5138,
-      "thumbnail_url": "https://i.ytimg.com/vi/a-eW0HBfUzY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "3HUAtx4ZwxY",
       "title": "Full Mùa 2 |Toàn Cầu Biến Dị Thành Quái Vật Ta Gom Đồ Kích Hoạt Vòng Quay Thần Cấp Càn Quét Mạt Thế",
       "channel": "movies6",
@@ -4170,20 +3904,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "izeZe1FlZdk",
-      "title": "Bạn Gái Phản Bội Chàng Shipper Để Theo Sếp Giàu, Nào Ngờ Vé Số Họ Ném Cho Anh Trúng 200 Triệu Tệ",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T09:45:32Z",
-      "duration_seconds": 7213,
-      "thumbnail_url": "https://i.ytimg.com/vi/izeZe1FlZdk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4240,20 +3960,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "7YvJQA4mxPU",
-      "title": "Nữ CEO Đem Chồng Ra Cá Cược Ly Hôn Suốt 8 Năm Với Bạn Bè, Ai Ngờ Anh Ký Thật Và Kiện Cô Mất Cả Nhà",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T05:00:37Z",
-      "duration_seconds": 4478,
-      "thumbnail_url": "https://i.ytimg.com/vi/7YvJQA4mxPU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4353,20 +4059,6 @@
       ]
     },
     {
-      "id": "l2aE9btDJ1E",
-      "title": "Chị Gái Chê Thiếu Gia Béo Xấu Đẩy Em Đi Gả Thay, Nào Ngờ Anh Là CEO Đẹp Trai Khiến Chị Hối Hận Mãi",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T04:00:06Z",
-      "duration_seconds": 7876,
-      "thumbnail_url": "https://i.ytimg.com/vi/l2aE9btDJ1E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "eB0fNOHdgW0",
       "title": "[FULL 6H] TẠP DỊCH QUÈN CHINH PHỤC NỮ ĐẾ | LY VIETSUB 3564",
       "channel": "movies4",
@@ -4437,20 +4129,6 @@
       ]
     },
     {
-      "id": "NiaF-qbThVY",
-      "title": "Bị Hôn Phu Bỏ Rơi Ngày Cầu Hôn, Cô Gái Cưới Anh Thợ Bốc Gạch, Nào Ngờ Anh Là CEO Tỷ Phú Yêu Thầm",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T02:00:09Z",
-      "duration_seconds": 6163,
-      "thumbnail_url": "https://i.ytimg.com/vi/NiaF-qbThVY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "UyXGfgk0OWw",
       "title": "11 GIỜ THỎA MÃN | Xuyên Về Nhà Đường Làm Tốt Thí - Hệ Thống Chiến Lực Vô Song Bất Khả Chiến Bại",
       "channel": "movies",
@@ -4462,20 +4140,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "RFMhZ-EGHBI",
-      "title": "Nữ Chủ Tịch Nuôi Nhầm Con Trai Suốt 18 Năm, Nào Ngờ Chồng Và Người Giúp Việc Đã Tráo Con Gái Ruột!",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T01:00:35Z",
-      "duration_seconds": 5098,
-      "thumbnail_url": "https://i.ytimg.com/vi/RFMhZ-EGHBI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4504,20 +4168,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "v-LbmlDIIr8",
-      "title": "Tay Đua Vô Địch Mất Ngủ 3 Năm Thuê Cô Gái Làm Gối Ôm, Nào Ngờ Cô Chính Là Ân Nhân Từ 20 Năm Trước",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-23T00:00:20Z",
-      "duration_seconds": 5179,
-      "thumbnail_url": "https://i.ytimg.com/vi/v-LbmlDIIr8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4686,20 +4336,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "HaitvRHoo0k",
-      "title": "Cô Gái Cưới Nhân Viên Bình Thường Theo Hợp Đồng, Nào Ngờ Chồng Là CEO Mạnh Thị Vẫn Giấu Thân Phận",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-22T09:45:31Z",
-      "duration_seconds": 7940,
-      "thumbnail_url": "https://i.ytimg.com/vi/HaitvRHoo0k/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -4967,20 +4603,6 @@
       ]
     },
     {
-      "id": "bFRdVFafLz0",
-      "title": "Cô Gái Đi Xem Mắt Ngồi Nhầm Bàn Rồi Cưới Luôn Người Lạ, Nào Ngờ Anh Là CEO Thầm Yêu Cô Hơn 10 Năm",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-22T02:00:27Z",
-      "duration_seconds": 7400,
-      "thumbnail_url": "https://i.ytimg.com/vi/bFRdVFafLz0/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
       "id": "mOp8us9W_Ks",
       "title": "3 GIỜ | 10 Vạn Kim Đan - Đệ Tử 500 Không Phá Cảnh - Nào Ngờ Hắn Đã Vô Địch Từ Lâu Trấn Áp Thiên Đạo",
       "channel": "movies",
@@ -4992,20 +4614,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "lMVf6PJ0N0I",
-      "title": "Mẹ Đơn Thân Bị Bạn Trai Bỏ Rơi Ngày Đăng Ký Kết Hôn, Nào Ngờ Cưới Người Lạ Là CEO, Bố Ruột Của Con",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-22T00:00:12Z",
-      "duration_seconds": 7288,
-      "thumbnail_url": "https://i.ytimg.com/vi/lMVf6PJ0N0I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -5128,20 +4736,6 @@
       "published_at": "2026-11-21T12:00:20Z",
       "duration_seconds": 4516,
       "thumbnail_url": "https://i.ytimg.com/vi/6_l9eRz9MpI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "K7YjfsbS7gA",
-      "title": "Vợ Ép Chồng Đưa 3 Triệu Tệ Cho Tình Địch, Nào Ngờ Anh Trọng Sinh Mua 10 Căn Nhà Cũ Tăng Giá Gấp Đôi",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-21T12:00:12Z",
-      "duration_seconds": 5604,
-      "thumbnail_url": "https://i.ytimg.com/vi/K7YjfsbS7gA/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -7120,20 +6714,6 @@
       "published_at": "2026-11-17T16:06:12Z",
       "duration_seconds": 28073,
       "thumbnail_url": "https://i.ytimg.com/vi/Us6oNnHd-IE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "nIiMJwjUd5Y",
-      "title": "3 GIỜ | Lão Tổ Ngủ Say Triệu Năm Với Tu Vi Vô Địch - Trấn Áp Cả Đại Đế Giải Cứu Cả Gia Tộc",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-17T12:57:33Z",
-      "duration_seconds": 9624,
-      "thumbnail_url": "https://i.ytimg.com/vi/nIiMJwjUd5Y/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -19763,7 +19343,7 @@
       "channel": "drama3",
       "channel_title": "Drama Huyết Chiến",
       "published_at": "2026-10-24T11:00:13Z",
-      "duration_seconds": 10272,
+      "duration_seconds": 10150,
       "thumbnail_url": "https://i.ytimg.com/vi/4R6n4Oza9ao/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
@@ -64452,6 +64032,20 @@
       "published_at": "2026-01-15T03:30:01Z",
       "duration_seconds": 6420,
       "thumbnail_url": "https://i.ytimg.com/vi/1OXm7UXHUdI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "_aJrpMPhWpQ",
+      "title": "Tái sinh về ngày bị vu oan, Tôi bỏ trốn sang nhà hàng xóm \"hốt\" luôn Chồng Tỷ Phú hết mực cưng chiều",
+      "channel": "drama7",
+      "channel_title": "Nghiện Hoa Ngữ",
+      "published_at": "2026-01-14T11:34:29Z",
+      "duration_seconds": 8063,
+      "thumbnail_url": "https://i.ytimg.com/vi/_aJrpMPhWpQ/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
