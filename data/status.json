@@ -1,30 +1,30 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-02T08:50:58Z",
-  "last_full_refresh_at": "2026-11-30T23:41:44Z",
+  "last_success_at": "2026-12-02T09:12:50Z",
+  "last_full_refresh_at": "2026-12-02T09:12:50Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3084,
-    "drama": 2018,
+    "cartoon": 3445,
+    "drama": 2017,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3084
+    "movies": 3445
   },
   "source_counts": {
     "music": 575,
-    "movies": 428,
+    "movies": 427,
     "movies2": 173,
-    "movies3": 290,
-    "movies4": 57,
-    "movies5": 159,
-    "movies6": 666,
-    "movies7": 608,
+    "movies3": 287,
+    "movies4": 53,
+    "movies5": 600,
+    "movies6": 600,
+    "movies7": 600,
     "movies8": 559,
     "movies9": 162,
     "drama": 133,
-    "drama2": 319,
+    "drama2": 318,
     "drama3": 133,
     "drama4": 326,
     "drama5": 333,
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 428,
+      "video_count": 427,
       "sync_status": "ok",
       "error": ""
     },
@@ -54,31 +54,31 @@
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 290,
+      "video_count": 287,
       "sync_status": "ok",
       "error": ""
     },
     "movies4": {
       "handle": "@LyVietSub",
-      "video_count": 57,
+      "video_count": 53,
       "sync_status": "ok",
       "error": ""
     },
     "movies5": {
-      "handle": "@linhsanvietsub.official",
-      "video_count": 159,
-      "sync_status": "error",
-      "error": "YouTube API playlistItems returned HTTP 404: playlistNotFound"
+      "handle": "@2KSUB2000",
+      "video_count": 600,
+      "sync_status": "ok",
+      "error": ""
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 666,
+      "video_count": 600,
       "sync_status": "ok",
       "error": ""
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 608,
+      "video_count": 600,
       "sync_status": "ok",
       "error": ""
     },
@@ -102,7 +102,7 @@
     },
     "drama2": {
       "handle": "@SoraDub28",
-      "video_count": 319,
+      "video_count": 318,
       "sync_status": "ok",
       "error": ""
     },
