@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T09:12:50Z",
+  "generated_at": "2026-12-02T11:19:00Z",
   "last_full_refresh_at": "2026-12-02T09:12:50Z",
   "channels": {
     "music": {
@@ -148,6 +148,160 @@
     }
   },
   "videos": [
+    {
+      "id": "QCMJP_X19RY",
+      "title": "3 GIỜ | Phế Vật Tham Gia Khảo Hạch - Kích Hoạt Hệ Thống Điểm Danh Nhận Ngay Hỗn Độn Thần Thể",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-02T11:03:20Z",
+      "duration_seconds": 11323,
+      "thumbnail_url": "https://i.ytimg.com/vi/QCMJP_X19RY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "SMrm3t_0mDE",
+      "title": "💕Cô Gái Quê Có Thần Lực Cứu Tổng Tài Tỷ Phú, Bị Cả Đám Chế Giễu Liền Được Anh Cưng Chiều!",
+      "channel": "drama8",
+      "channel_title": "Nhà Hát Drama Alice",
+      "published_at": "2026-12-02T11:00:29Z",
+      "duration_seconds": 8347,
+      "thumbnail_url": "https://i.ytimg.com/vi/SMrm3t_0mDE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "P0qxU_usYjQ",
+      "title": "31 GIỜ 30 THỎA MÃN | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-02T11:00:29Z",
+      "duration_seconds": 113968,
+      "thumbnail_url": "https://i.ytimg.com/vi/P0qxU_usYjQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Gh6lV3pQ8ic",
+      "title": "Tận Thế Sương Đen: Có Hệ Thống Vật Tư Vô Hạn  Và Dàn Dị Năng Hack Não | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-02T11:00:28Z",
+      "duration_seconds": 27442,
+      "thumbnail_url": "https://i.ytimg.com/vi/Gh6lV3pQ8ic/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "IsBW64hQr8k",
+      "title": "Chàng nghèo ám sát cô gái mù, cô lại yêu anh! Cô là tiểu thư giàu, trao cả gia tài chỉ mong lấy anh!",
+      "channel": "drama3",
+      "channel_title": "Drama Huyết Chiến",
+      "published_at": "2026-12-02T11:00:24Z",
+      "duration_seconds": 9380,
+      "thumbnail_url": "https://i.ytimg.com/vi/IsBW64hQr8k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "WyS8WDTijLw",
+      "title": "3 GIỜ | Chàng Rể Bị Hủy Hôn - Nào Ngờ Là Con Trai Thiên Đế Ẩn Danh - Kích Hoạt Cổ Linh Thần Tháp",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-02T10:31:44Z",
+      "duration_seconds": 10321,
+      "thumbnail_url": "https://i.ytimg.com/vi/WyS8WDTijLw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "enfUzJLi_pU",
+      "title": "Sinh Tồn Trên Tàu Điện Cùng 5 Mỹ Nữ Xinh Đẹp | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-02T10:00:36Z",
+      "duration_seconds": 8769,
+      "thumbnail_url": "https://i.ytimg.com/vi/enfUzJLi_pU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "mqywGrx6leM",
+      "title": "15 GIỜ 20 THỎA MÃN | Tu Tiên Hài Hước: Đệ Tử Phế Nghịch Thiên, Dùng Khoa Học Cải Tạo Linh Căn!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-02T10:00:31Z",
+      "duration_seconds": 55245,
+      "thumbnail_url": "https://i.ytimg.com/vi/mqywGrx6leM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "8uCqOQvZSIo",
+      "title": "Xưa cô chịu oan bị giam 3 năm cầu xin 1 cái nhìn,giờ đứng thẳng nói: Gia đình này tôi không cần nữa!",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-02T10:00:15Z",
+      "duration_seconds": 6936,
+      "thumbnail_url": "https://i.ytimg.com/vi/8uCqOQvZSIo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "TddFDyOhmDc",
+      "title": "Nam Quản Lý Cứu Kho Thuốc Bị Giáng Chức Vì Đi Muộn 15 Phút, Nào Ngờ Anh Phát Hiện Vụ Mất 3 Triệu Tệ",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-02T10:00:05Z",
+      "duration_seconds": 4578,
+      "thumbnail_url": "https://i.ytimg.com/vi/TddFDyOhmDc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "ENwFjTNXurQ",
+      "title": "P1-3 | 8,5 GIỜ | Thiếu Gia Nhà Võ Tướng Phá Gia Chi Tử - Dùng Tài Năng Thay Đổi Vận Mệnh Quốc Gia",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-02T09:38:49Z",
+      "duration_seconds": 29943,
+      "thumbnail_url": "https://i.ytimg.com/vi/ENwFjTNXurQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "R7uhfVajvWE",
       "title": "14 GIỜ THỎA MÃN | Ngự Thú: Thức Tỉnh Siêu Hạn Cộng Hưởng, Khế Ước Rồng Chinh Phục Đấu Trường!",

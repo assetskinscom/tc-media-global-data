@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-02T09:12:50Z",
+  "last_success_at": "2026-12-02T11:19:00Z",
   "last_full_refresh_at": "2026-12-02T09:12:50Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3445,
-    "drama": 2017,
+    "cartoon": 3452,
+    "drama": 2021,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3445
+    "movies": 3452
   },
   "source_counts": {
     "music": 575,
-    "movies": 427,
+    "movies": 430,
     "movies2": 173,
     "movies3": 287,
     "movies4": 53,
-    "movies5": 600,
-    "movies6": 600,
+    "movies5": 602,
+    "movies6": 602,
     "movies7": 600,
     "movies8": 559,
     "movies9": 162,
     "drama": 133,
     "drama2": 318,
-    "drama3": 133,
-    "drama4": 326,
+    "drama3": 134,
+    "drama4": 327,
     "drama5": 333,
     "drama6": 223,
     "drama7": 291,
-    "drama8": 329,
-    "drama9": 94
+    "drama8": 330,
+    "drama9": 95
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 427,
+      "video_count": 430,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,13 +66,13 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 600,
+      "video_count": 602,
       "sync_status": "ok",
       "error": ""
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 600,
+      "video_count": 602,
       "sync_status": "ok",
       "error": ""
     },
@@ -108,13 +108,13 @@
     },
     "drama3": {
       "handle": "@PHC-q3q",
-      "video_count": 133,
+      "video_count": 134,
       "sync_status": "ok",
       "error": ""
     },
     "drama4": {
       "handle": "@CiCix-drama",
-      "video_count": 326,
+      "video_count": 327,
       "sync_status": "ok",
       "error": ""
     },
@@ -138,13 +138,13 @@
     },
     "drama8": {
       "handle": "@SignLanguageoumei7",
-      "video_count": 329,
+      "video_count": 330,
       "sync_status": "ok",
       "error": ""
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 94,
+      "video_count": 95,
       "sync_status": "ok",
       "error": ""
     }
