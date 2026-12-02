@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-01T12:13:55Z",
+  "last_success_at": "2026-12-02T08:50:58Z",
   "last_full_refresh_at": "2026-11-30T23:41:44Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3082,
-    "drama": 2017,
+    "cartoon": 3084,
+    "drama": 2018,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3082
+    "movies": 3084
   },
   "source_counts": {
     "music": 575,
-    "movies": 429,
-    "movies2": 180,
-    "movies3": 285,
+    "movies": 428,
+    "movies2": 173,
+    "movies3": 290,
     "movies4": 57,
     "movies5": 159,
-    "movies6": 662,
-    "movies7": 607,
+    "movies6": 666,
+    "movies7": 608,
     "movies8": 559,
     "movies9": 162,
     "drama": 133,
     "drama2": 319,
     "drama3": 133,
-    "drama4": 325,
+    "drama4": 326,
     "drama5": 333,
-    "drama6": 228,
+    "drama6": 223,
     "drama7": 291,
     "drama8": 329,
-    "drama9": 88
+    "drama9": 94
   },
   "sources": {
     "music": {
@@ -42,19 +42,19 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 429,
+      "video_count": 428,
       "sync_status": "ok",
       "error": ""
     },
     "movies2": {
       "handle": "@ngukiemtv",
-      "video_count": 180,
+      "video_count": 173,
       "sync_status": "ok",
       "error": ""
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 285,
+      "video_count": 290,
       "sync_status": "ok",
       "error": ""
     },
@@ -67,18 +67,18 @@
     "movies5": {
       "handle": "@linhsanvietsub.official",
       "video_count": 159,
-      "sync_status": "ok",
-      "error": ""
+      "sync_status": "error",
+      "error": "YouTube API playlistItems returned HTTP 404: playlistNotFound"
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 662,
+      "video_count": 666,
       "sync_status": "ok",
       "error": ""
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 607,
+      "video_count": 608,
       "sync_status": "ok",
       "error": ""
     },
@@ -114,7 +114,7 @@
     },
     "drama4": {
       "handle": "@CiCix-drama",
-      "video_count": 325,
+      "video_count": 326,
       "sync_status": "ok",
       "error": ""
     },
@@ -126,7 +126,7 @@
     },
     "drama6": {
       "handle": "@ccapdramas",
-      "video_count": 228,
+      "video_count": 223,
       "sync_status": "ok",
       "error": ""
     },
@@ -144,7 +144,7 @@
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 88,
+      "video_count": 94,
       "sync_status": "ok",
       "error": ""
     }
