@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-03T13:51:20Z",
-  "last_full_refresh_at": "2026-12-03T13:51:20Z",
+  "last_success_at": "2026-12-03T14:28:03Z",
+  "last_full_refresh_at": "2026-12-03T14:28:03Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3431,
-    "drama": 2036,
+    "cartoon": 3380,
+    "drama": 2035,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3431
+    "movies": 3380
   },
   "source_counts": {
     "music": 575,
-    "movies": 367,
+    "movies": 364,
     "movies2": 173,
-    "movies3": 286,
+    "movies3": 281,
     "movies4": 53,
-    "movies5": 629,
-    "movies6": 613,
-    "movies7": 601,
+    "movies5": 600,
+    "movies6": 600,
+    "movies7": 600,
     "movies8": 559,
     "movies9": 166,
     "drama": 134,
@@ -31,7 +31,7 @@
     "drama6": 224,
     "drama7": 293,
     "drama8": 331,
-    "drama9": 102
+    "drama9": 101
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 367,
+      "video_count": 364,
       "sync_status": "ok",
       "error": ""
     },
@@ -54,7 +54,7 @@
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 286,
+      "video_count": 281,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,19 +66,19 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 629,
+      "video_count": 600,
       "sync_status": "ok",
       "error": ""
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 613,
+      "video_count": 600,
       "sync_status": "ok",
       "error": ""
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 601,
+      "video_count": 600,
       "sync_status": "ok",
       "error": ""
     },
@@ -144,7 +144,7 @@
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 102,
+      "video_count": 101,
       "sync_status": "ok",
       "error": ""
     }

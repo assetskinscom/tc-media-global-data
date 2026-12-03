@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T13:51:20Z",
-  "last_full_refresh_at": "2026-12-03T13:51:20Z",
+  "generated_at": "2026-12-03T14:28:03Z",
+  "last_full_refresh_at": "2026-12-03T14:28:03Z",
   "channels": {
     "music": {
       "id": "UC4WZoFBNn6s-_mnMblVjuVg",
@@ -2921,20 +2921,6 @@
       ]
     },
     {
-      "id": "drYiypO7q3I",
-      "title": "12 GIỜ THỎA MÃN | Đệ Tử Tạp Dịch Phế Linh Căn - Hệ Thống Khí Vận Thần Cấp - Ta Luôn Luôn Gặp May",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-30T04:31:40Z",
-      "duration_seconds": 42783,
-      "thumbnail_url": "https://i.ytimg.com/vi/drYiypO7q3I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "sItZFEAO03Y",
       "title": "Full Mùa 3 | Sinh Tồn Tận Thế: Ta Nuôi Binh Đoàn Goblin Thành Đội Quân Bất Bại | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -3292,20 +3278,6 @@
       "published_at": "2026-11-29T12:00:06Z",
       "duration_seconds": 9079,
       "thumbnail_url": "https://i.ytimg.com/vi/7WzWnqFhozQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "nkAJzu2Zdhw",
-      "title": "Phần 7-P3: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-29T11:32:20Z",
-      "duration_seconds": 1367,
-      "thumbnail_url": "https://i.ytimg.com/vi/nkAJzu2Zdhw/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -3703,20 +3675,6 @@
       ]
     },
     {
-      "id": "MccM_wEuoOQ",
-      "title": "14 GIỜ 30 THỎA MÃN | Mạt Thế: Trọng Sinh Trước 3 Tháng, Ta Tích Trữ Vật Tư Bảo Vệ Con Gái!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-29T03:00:38Z",
-      "duration_seconds": 52218,
-      "thumbnail_url": "https://i.ytimg.com/vi/MccM_wEuoOQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "vTwfMI_HsO8",
       "title": "P1-2 | 5,5 GIỜ | Thiếu Gia Hầu Phủ Đã Bất Bại Từ Lâu - Hệ Thống Trảm Yêu Cộng Điểm Thuộc Tính Vô Hạn",
       "channel": "movies",
@@ -3843,34 +3801,6 @@
       ]
     },
     {
-      "id": "p2l7NyYfSSw",
-      "title": "9 GIỜ THỎA MÃN | Thần Trộm Vô Địch - Kỹ Năng Ẩn SSS+ Trộm 100% Thành Công - Ta Trở Thành Vô Địch",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-28T12:44:34Z",
-      "duration_seconds": 32654,
-      "thumbnail_url": "https://i.ytimg.com/vi/p2l7NyYfSSw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "wnTsWnm3cKs",
-      "title": "5  GIỜ 30 | ĐÔ THỊ QUỶ DỊ | Chỉ Làm Bảo Vệ Chung Cư, Nào Ngờ Cư Dân Đều Là Quỷ Cấp SSS!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-28T12:30:36Z",
-      "duration_seconds": 19370,
-      "thumbnail_url": "https://i.ytimg.com/vi/wnTsWnm3cKs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "8KLcR_zm_lU",
       "title": "Trôi Dạt Đảo Dị Thế: Tôi Mang Hệ Thống Thống Trị Đảo Hoang | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -3920,20 +3850,6 @@
       "published_at": "2026-11-28T11:26:26Z",
       "duration_seconds": 34331,
       "thumbnail_url": "https://i.ytimg.com/vi/3DYl1muPDDI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "l-XeB5mK4_w",
-      "title": "Phần 7-P2: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-28T11:05:22Z",
-      "duration_seconds": 1472,
-      "thumbnail_url": "https://i.ytimg.com/vi/l-XeB5mK4_w/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4116,20 +4032,6 @@
       "published_at": "2026-11-28T07:00:10Z",
       "duration_seconds": 50839,
       "thumbnail_url": "https://i.ytimg.com/vi/K0i0JopTwQo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "i8hhU9-FO9g",
-      "title": "SS4 | Đêm Vĩnh Hằng: Thức Tỉnh Chuỗi Thôn Phệ, Ta Nuốt Titan Để Tiến Hóa!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-28T06:00:37Z",
-      "duration_seconds": 64391,
-      "thumbnail_url": "https://i.ytimg.com/vi/i8hhU9-FO9g/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4417,20 +4319,6 @@
       ]
     },
     {
-      "id": "XiKgucfAbNM",
-      "title": "SS15 | TỤ BẢO BỒN: CƯỜNG HÓA VẠN VẬT THÀNH CỰC PHẨM, TỪ TU CHÂN GIỚI PHI THĂNG TIÊN GIỚI",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-27T14:30:32Z",
-      "duration_seconds": 10610,
-      "thumbnail_url": "https://i.ytimg.com/vi/XiKgucfAbNM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "FWVWEwhnb3A",
       "title": "Phần 3: Hàn Môn Tu Tiên Ký",
       "channel": "movies3",
@@ -4452,20 +4340,6 @@
       "published_at": "2026-11-27T14:00:23Z",
       "duration_seconds": 15252,
       "thumbnail_url": "https://i.ytimg.com/vi/5HM54_cXCoI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "b_6847vu5nU",
-      "title": "10 GIỜ 45 THỎA MÃN | Trọng Sinh Chuyển Chức Cấp SSS, Ta Trộm Sạch Thần Khí Của Chư Thần!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-27T13:15:18Z",
-      "duration_seconds": 38757,
-      "thumbnail_url": "https://i.ytimg.com/vi/b_6847vu5nU/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4655,20 +4529,6 @@
       ]
     },
     {
-      "id": "Gr_iZSPpa2Q",
-      "title": "11 GIỜ 30 THỎA MÃN | Đô Thị Dị Năng: Bị Nữ Sát Thủ Truy Sát, Ta Thức Tỉnh 3 Siêu Năng Lực!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-27T10:15:25Z",
-      "duration_seconds": 41518,
-      "thumbnail_url": "https://i.ytimg.com/vi/Gr_iZSPpa2Q/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "JdK80yGuYxU",
       "title": "Thức Tỉnh Năng Lực Biến Dị: Thu Phục Quái Vật Bá Chủ Đảo Hoang | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -4746,20 +4606,6 @@
       "published_at": "2026-11-27T08:15:22Z",
       "duration_seconds": 67765,
       "thumbnail_url": "https://i.ytimg.com/vi/t68dQrR6OMc/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "ykbzSdUN5zI",
-      "title": "SS3 | Đêm Vĩnh Hằng: Thức Tỉnh Chuỗi Thôn Phệ, Ta Nuốt Titan Để Tiến Hóa!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-27T07:15:22Z",
-      "duration_seconds": 68638,
-      "thumbnail_url": "https://i.ytimg.com/vi/ykbzSdUN5zI/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -4949,20 +4795,6 @@
       ]
     },
     {
-      "id": "qea0dwnMBfY",
-      "title": "Phần 7-P1: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-27T03:14:41Z",
-      "duration_seconds": 14274,
-      "thumbnail_url": "https://i.ytimg.com/vi/qea0dwnMBfY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "WTcgE2y9BUM",
       "title": "SS4 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
       "channel": "movies5",
@@ -5012,20 +4844,6 @@
       "published_at": "2026-11-26T13:30:18Z",
       "duration_seconds": 55890,
       "thumbnail_url": "https://i.ytimg.com/vi/mSqKjAuY2Fk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "Wv99x0WJR3M",
-      "title": "9 GIỜ | Xuyên Không Cổ Đại: Bị Coi Là Tai Tinh, Ta Đỗ Khoa Cử Trở Thành Thiên Tài Quan Trường!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T13:00:20Z",
-      "duration_seconds": 31867,
-      "thumbnail_url": "https://i.ytimg.com/vi/Wv99x0WJR3M/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -5089,20 +4907,6 @@
       ]
     },
     {
-      "id": "QJybmzHAywI",
-      "title": "6 GIỜ 30 THỎA MÃN | Toàn Dân Leo Tháp: Thức Tỉnh Thiên Phú Cấp X, Phú Năng Vạn Vật Thành Thần Khí!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T12:00:11Z",
-      "duration_seconds": 23804,
-      "thumbnail_url": "https://i.ytimg.com/vi/QJybmzHAywI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "gCd10iP0_vE",
       "title": "Tỷ phú giàu nhất giả tàn tật tìm vợ, bị 100 người đẹp coi thường, chỉ mình cô gái này chịu cưới!",
       "channel": "drama5",
@@ -5159,20 +4963,6 @@
       ]
     },
     {
-      "id": "OOFqAxrZia4",
-      "title": "19 GIỜ THỎA MÃN | Cổ Đại Cung Đấu: Nữ Tướng Và Hoàng Đế Bị Trói Chung Một Thân Xác!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T11:00:00Z",
-      "duration_seconds": 68722,
-      "thumbnail_url": "https://i.ytimg.com/vi/OOFqAxrZia4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "eI5MQ_NSO8k",
       "title": "3 GIỜ | Từ Tên Quét Rác Tông Môn Trở Thành Đại Đế - Hệ Thống Vạn Lần Nhân Quả Phản Chuyển",
       "channel": "movies",
@@ -5187,20 +4977,6 @@
       ]
     },
     {
-      "id": "rF5LMZpCgIQ",
-      "title": "30 GIỜ THỎA MÃN | Đêm Vĩnh Hằng: Thức Tỉnh Chuỗi Thôn Phệ, Ta Nuốt Titan Để Tiến Hóa!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T10:00:28Z",
-      "duration_seconds": 107864,
-      "thumbnail_url": "https://i.ytimg.com/vi/rF5LMZpCgIQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "DpNx1LO31-s",
       "title": "Sinh Tồn Trên Đảo Hoang Quái Vật Biến Dị | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -5208,20 +4984,6 @@
       "published_at": "2026-11-26T10:00:14Z",
       "duration_seconds": 9656,
       "thumbnail_url": "https://i.ytimg.com/vi/DpNx1LO31-s/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "6l-sTqUKQzY",
-      "title": "16 GIỜ 20 THỎA MÃN | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T09:00:10Z",
-      "duration_seconds": 58927,
-      "thumbnail_url": "https://i.ytimg.com/vi/6l-sTqUKQzY/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -5297,20 +5059,6 @@
       ]
     },
     {
-      "id": "C-OxJ1ll7-I",
-      "title": "10 GIỜ 30 THỎA MÃN | Đô Thị Tu Tiên: Cao Thủ Xuống Núi Bị Ép Hủy Hôn, Dùng Đạo Pháp Trấn Áp Hào Môn!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T06:00:29Z",
-      "duration_seconds": 37936,
-      "thumbnail_url": "https://i.ytimg.com/vi/C-OxJ1ll7-I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "x2kLh0nuaDA",
       "title": "FULL TẬP 25-27 | ĐẤU LA – CHÉM TA LIỀN RƠI ĐỒ, CÁC NÀNG NGHIỆN RỒI! | HOẠT HÌNH 3D",
       "channel": "movies9",
@@ -5363,20 +5111,6 @@
       "embeddable": true,
       "kind": "short",
       "categories": []
-    },
-    {
-      "id": "mxYln0I_qGw",
-      "title": "6 GIỜ |Mạt Thế Quỷ Dị: Thức Tỉnh Hệ Thống Thần Đồ, Khế Ước Đồng Đội Nhận Sức Mạnh Vô Hạn!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-26T04:00:31Z",
-      "duration_seconds": 22082,
-      "thumbnail_url": "https://i.ytimg.com/vi/mxYln0I_qGw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
     },
     {
       "id": "N0MgfhEjycc",
@@ -5484,20 +5218,6 @@
       "published_at": "2026-11-25T23:00:16Z",
       "duration_seconds": 16028,
       "thumbnail_url": "https://i.ytimg.com/vi/B13f2DWWbM8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "J7AL7PZCXgk",
-      "title": "SS4 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-25T17:58:00Z",
-      "duration_seconds": 23844,
-      "thumbnail_url": "https://i.ytimg.com/vi/J7AL7PZCXgk/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -5750,20 +5470,6 @@
       "published_at": "2026-11-25T09:28:13Z",
       "duration_seconds": 29264,
       "thumbnail_url": "https://i.ytimg.com/vi/wsEtUthrYSg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "gK6QtnlZJZI",
-      "title": "Phần 49: Phàm Nhân Tu Tiên: Không Có Linh Căn Vẫn Có Thể Tu Tiên",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-25T09:19:59Z",
-      "duration_seconds": 7260,
-      "thumbnail_url": "https://i.ytimg.com/vi/gK6QtnlZJZI/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -6119,20 +5825,6 @@
       ]
     },
     {
-      "id": "r1W6q_LfB4A",
-      "title": "14 GIỜ THỎA MÃN | Mạt Thế: Thức Tỉnh Song Thiên Phú, Săn Zombie Hấp Thụ Tinh Hạch Tiến Hóa!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-24T12:00:25Z",
-      "duration_seconds": 49333,
-      "thumbnail_url": "https://i.ytimg.com/vi/r1W6q_LfB4A/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "CblTIsDuxuk",
       "title": "Anh Lính Xuất Ngũ Lật Kèo Làm Vua Đảo Hoang | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -6168,20 +5860,6 @@
       "published_at": "2026-11-24T11:41:32Z",
       "duration_seconds": 13113,
       "thumbnail_url": "https://i.ytimg.com/vi/EA-jZK-ya_g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "0BxOCuZMAHk",
-      "title": "Phần 32: Không Có Chút Tu Vi, Ta Tưởng Mình Là Phế Vật Cho Đến Khi Lão Tổ Gọi Ta Tiền Bối",
-      "channel": "movies3",
-      "channel_title": "Não Phẳng Tu Tiên",
-      "published_at": "2026-11-24T11:23:54Z",
-      "duration_seconds": 9357,
-      "thumbnail_url": "https://i.ytimg.com/vi/0BxOCuZMAHk/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -6259,20 +5937,6 @@
       ]
     },
     {
-      "id": "y5UVmN9XMQk",
-      "title": "15 GIỜ THỎA MÃN | Xuyên Không Tu Tiên, Hệ Thống Bị Lỗi, Ta Ẩn Tu Tích Khí Vận Thành Vô Địch!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-24T10:00:15Z",
-      "duration_seconds": 53442,
-      "thumbnail_url": "https://i.ytimg.com/vi/y5UVmN9XMQk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "dhfgiflqKcE",
       "title": "Hệ Thống 10 Vạn Lần Hoàn Trả - Đệ Tử Ngũ Linh Căn Mới Là Kẻ Mạnh Nhất Tông Môn",
       "channel": "movies",
@@ -6280,34 +5944,6 @@
       "published_at": "2026-11-24T09:19:06Z",
       "duration_seconds": 8934,
       "thumbnail_url": "https://i.ytimg.com/vi/dhfgiflqKcE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "5GeeOdYJ-qE",
-      "title": "13 GIỜ THỎA MÃN | Xuyên Không Tam Quốc, Mang Kiến Thức Hiện Đại Giúp Tào Tháo Tranh Bá Thiên Hạ!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-24T09:00:28Z",
-      "duration_seconds": 48106,
-      "thumbnail_url": "https://i.ytimg.com/vi/5GeeOdYJ-qE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "r3psP8Eb6pY",
-      "title": "8 GIỜ 30 | Tu Tiên Hài Hước: Không Có Linh Căn, Ta Tự Sửa Công Pháp Luyện Thành Cao Thủ!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-24T08:30:21Z",
-      "duration_seconds": 30383,
-      "thumbnail_url": "https://i.ytimg.com/vi/r3psP8Eb6pY/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -6903,20 +6539,6 @@
       ]
     },
     {
-      "id": "cVLUUkU6s-g",
-      "title": "3 GIỜ | Xuyên Không Thành Thái Tử Đã Bị Lưu Đày - Hệ Thống Triệu Hồi Thần Tướng Cùng Vạn Kỵ Binh",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-11-23T06:40:07Z",
-      "duration_seconds": 10908,
-      "thumbnail_url": "https://i.ytimg.com/vi/cVLUUkU6s-g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "a-rvvlD_f0Y",
       "title": "KHẮC TINH TÀ HỒN SƯ – THIÊN ĐẠO LƯU XUYÊN QUA VẠN NĂM SAU | FULL TẬP 1–59 | HOẠT HÌNH 3D",
       "channel": "movies9",
@@ -7125,20 +6747,6 @@
       ]
     },
     {
-      "id": "NWP5p-xhhPk",
-      "title": "15 GIỜ THỎA MÃN | Nữ Cường Mạt Thế Xuyên Thư Thành Mẹ Trùm Phản Diện, Quyết Tâm Đổi Số Phận!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-22T13:46:04Z",
-      "duration_seconds": 54660,
-      "thumbnail_url": "https://i.ytimg.com/vi/NWP5p-xhhPk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "v3WBU19wo7E",
       "title": "Sinh Tồn Khu Dân Cư: Xây Nơi Trú Ẩn Bằng Từ Khóa | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -7146,20 +6754,6 @@
       "published_at": "2026-11-22T12:00:37Z",
       "duration_seconds": 13448,
       "thumbnail_url": "https://i.ytimg.com/vi/v3WBU19wo7E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "OdcFO6TTXQs",
-      "title": "10 GIỜ THỎA MÃN | Vợ Chồng Mang Dị Năng Mạt Thế Xuyên Không Cổ Đại, Lập Tông Môn Xưng Bá!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-22T12:00:17Z",
-      "duration_seconds": 36391,
-      "thumbnail_url": "https://i.ytimg.com/vi/OdcFO6TTXQs/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -7293,20 +6887,6 @@
       ]
     },
     {
-      "id": "pRQ747IqhfU",
-      "title": "10 GIỜ THỎA MÃN | Hệ Thống Trăm Nghề: Shipper Nghèo Đổi Nghề Liên Tục, Làm Gì Cũng Thành Cao Thủ!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-22T07:00:39Z",
-      "duration_seconds": 35183,
-      "thumbnail_url": "https://i.ytimg.com/vi/pRQ747IqhfU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "6MGl9Ol3y9E",
       "title": "FULL TẬP 1-24 | XUYÊN KHÔNG ĐẤU LA – NHẬN ĐƯỢC KỊCH BẢN CỦA ĐẠI SƯ, BỈ BỈ ĐÔNG CHUYỂN QUA SỦNG TA!",
       "channel": "movies9",
@@ -7328,20 +6908,6 @@
       "published_at": "2026-11-22T05:00:34Z",
       "duration_seconds": 904,
       "thumbnail_url": "https://i.ytimg.com/vi/IDo5thWM4tg/sddefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "3GQPWIvgiBA",
-      "title": "10 GIỜ THỎA MÃN | Mạt Thế Không Hệ Thống, Chàng Trai Gặp Nữ Zombie Có Trí Tuệ!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-22T05:00:17Z",
-      "duration_seconds": 37204,
-      "thumbnail_url": "https://i.ytimg.com/vi/3GQPWIvgiBA/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -7863,20 +7429,6 @@
       ]
     },
     {
-      "id": "dloNJjwMOuY",
-      "title": "14 GIỜ THỎA MÃN | Xuyên Không Về Đại Đường, Mang Kiến Thức Hiện Đại Làm Giàu Khiến Hoàng Đế Nể Phục!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-21T08:00:28Z",
-      "duration_seconds": 49614,
-      "thumbnail_url": "https://i.ytimg.com/vi/dloNJjwMOuY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "ZfNsQJXokco",
       "title": "Vừa Sinh Ra Ta Đã Có Sức Mạnh Của Cổ Thần - Tất Cả Chủng Tộc Đều Phải Cúi Đầu",
       "channel": "movies",
@@ -7912,20 +7464,6 @@
       "published_at": "2026-11-21T07:00:06Z",
       "duration_seconds": 40070,
       "thumbnail_url": "https://i.ytimg.com/vi/iRcdmP66xNQ/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "wkBFlkGcKJ8",
-      "title": "SS5 | Hệ Thống Mỗi Năm Tăng 1 Cảnh Giới, Ta Từ Chối Đại Đế Để Tu Luyện Vô Hạn!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-21T06:00:12Z",
-      "duration_seconds": 7979,
-      "thumbnail_url": "https://i.ytimg.com/vi/wkBFlkGcKJ8/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -8255,20 +7793,6 @@
       ]
     },
     {
-      "id": "0_TdGO5XlS4",
-      "title": "17 GIỜ THỎA MÃN | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-20T12:00:32Z",
-      "duration_seconds": 61598,
-      "thumbnail_url": "https://i.ytimg.com/vi/0_TdGO5XlS4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "YQVmMBIBgcY",
       "title": "Giả Câm 18 Năm Tôi Vừa Mở Miệng Đã Thành Thần Nơi Tận Thế | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -8470,20 +7994,6 @@
       "published_at": "2026-11-20T08:29:02Z",
       "duration_seconds": 9762,
       "thumbnail_url": "https://i.ytimg.com/vi/OIvEoblxkoY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "qJhAJhw6u0g",
-      "title": "14 GIỜ THỎA MÃN | Xuyên Không Thành Bắc Lương Thế Tử, Triệu Hồi Mã Siêu Và Ngàn Tinh Binh!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-20T08:00:06Z",
-      "duration_seconds": 51995,
-      "thumbnail_url": "https://i.ytimg.com/vi/qJhAJhw6u0g/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -8755,20 +8265,6 @@
       ]
     },
     {
-      "id": "jdPhWAKHWno",
-      "title": "8 GIỜ | Kích Hoạt Phản Tổ Hệ Thống, Tôi Nuôi Gà Hắc Ngọc Hóa Đại Nhật Kim Ô!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-19T14:00:38Z",
-      "duration_seconds": 28542,
-      "thumbnail_url": "https://i.ytimg.com/vi/jdPhWAKHWno/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "Kqdd4DpyVZ8",
       "title": "Trùng Sinh Thành Vật Thí Nghiệm Số 1 Phá Nát Căn Cứ Một Mình Đồ Sát Cả Học Viện | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -8986,20 +8482,6 @@
       "published_at": "2026-11-19T08:32:20Z",
       "duration_seconds": 14646,
       "thumbnail_url": "https://i.ytimg.com/vi/A3XkjHAVvcE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "pWuODcV47rc",
-      "title": "5 GIỜ 20 | Mạt Thế Quỷ Dị, La Lâm Thức Tỉnh Đạo Cụ Sư Kỳ Tích, Biến Cung Tên Thành Bảo Vật!",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-11-19T08:00:32Z",
-      "duration_seconds": 19594,
-      "thumbnail_url": "https://i.ytimg.com/vi/pWuODcV47rc/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -12762,20 +12244,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "jGRUk5Ptj0I",
-      "title": "Con Dâu Chê Mẹ Chồng Ngồi Tù 25 Năm, Đòi 880 Nghìn Tệ Sính Lễ, Nào Ngờ Bà Là Cổ Đông Lớn Tập Đoàn",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-11-12T11:00:16Z",
-      "duration_seconds": 7574,
-      "thumbnail_url": "https://i.ytimg.com/vi/jGRUk5Ptj0I/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -71749,20 +71217,6 @@
       ]
     },
     {
-      "id": "96ukHzOg3K8",
-      "title": "FULL END | Đi Làm Nội Gián 5 Năm, Ta Lỡ Tay Trở Thành Ma Tôn Lúc Nào Không Hay",
-      "channel": "movies7",
-      "channel_title": "tại hạ Lệ Phi Dũng",
-      "published_at": "2025-12-30T04:00:10Z",
-      "duration_seconds": 1788,
-      "thumbnail_url": "https://i.ytimg.com/vi/96ukHzOg3K8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "a_WSFCv9YT4",
       "title": "Cô gái tính nóng như kem hóa ra là vợ CEO, thẳng tay đập ả Tiểu tam hống hách nhập viện. Chấn động!",
       "channel": "drama7",
@@ -85639,20 +85093,6 @@
       ]
     },
     {
-      "id": "jAwBOK4ZNII",
-      "title": "Tập 1-6 │ Tội Phạm Xuyên Quốc Gia │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-20T09:58:25Z",
-      "duration_seconds": 2662,
-      "thumbnail_url": "https://i.ytimg.com/vi/jAwBOK4ZNII/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "48qfUv5ognw",
       "title": "hỗn độn kim ô : trọng sinh main thành chí cường giả hoang cổ nhờ lươn văn lẹo I ThánhTăng",
       "channel": "movies8",
@@ -85681,20 +85121,6 @@
       ]
     },
     {
-      "id": "3mhnx0_bIqI",
-      "title": "Thần Ma Hoả Diễm │ Tập 1 │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-19T00:56:58Z",
-      "duration_seconds": 590,
-      "thumbnail_url": "https://i.ytimg.com/vi/3mhnx0_bIqI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "-CdV09bu8zY",
       "title": "tu tiên giả cuối cùng : đánh bại dị thú tiên thiên phần 5 I ThánhTăng",
       "channel": "movies8",
@@ -85702,62 +85128,6 @@
       "published_at": "2024-11-18T10:01:43Z",
       "duration_seconds": 3501,
       "thumbnail_url": "https://i.ytimg.com/vi/-CdV09bu8zY/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "wMyiGENF8Qk",
-      "title": "Tập 13 │ Tái Sinh Ăn Bám Phú Bà │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-18T04:00:35Z",
-      "duration_seconds": 223,
-      "thumbnail_url": "https://i.ytimg.com/vi/wMyiGENF8Qk/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "mkwAjB2GX98",
-      "title": "Cửa Hàng Tạp Hoá Âm Dương │ Tập 1 │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-17T23:00:29Z",
-      "duration_seconds": 355,
-      "thumbnail_url": "https://i.ytimg.com/vi/mkwAjB2GX98/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "j-ZtXSACa80",
-      "title": "Tập 28 │ Bé 3 Tuổi Dễ Thương Có 5 Anh Trai Tranh Sủng │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-17T12:42:44Z",
-      "duration_seconds": 279,
-      "thumbnail_url": "https://i.ytimg.com/vi/j-ZtXSACa80/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "yWDwRGJ67R0",
-      "title": "Tập  1 - 5 │ Hệ Thống Điểm Danh Học Bá │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-17T11:20:31Z",
-      "duration_seconds": 1301,
-      "thumbnail_url": "https://i.ytimg.com/vi/yWDwRGJ67R0/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -85793,34 +85163,6 @@
       ]
     },
     {
-      "id": "Xog7JowBUbs",
-      "title": "Tập 13 │ Giang Hồ Bạch Nhược Diệp │  Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-17T04:00:20Z",
-      "duration_seconds": 395,
-      "thumbnail_url": "https://i.ytimg.com/vi/Xog7JowBUbs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "FnC_4yajrfM",
-      "title": "Tập 4 │ Streamer Và Cô Dâu Ma │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-16T12:47:01Z",
-      "duration_seconds": 327,
-      "thumbnail_url": "https://i.ytimg.com/vi/FnC_4yajrfM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "UwIwCxNKgps",
       "title": "Chủ tịch nghìn tỷ giả người nghèo để thử lòng để thử thách tình cảm của cô gái.",
       "channel": "drama4",
@@ -85831,76 +85173,6 @@
       "embeddable": true,
       "kind": "short",
       "categories": []
-    },
-    {
-      "id": "6r4HDrQw_js",
-      "title": "Tập 12 │ Tái Sinh Ăn Bám Phú Bà │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-16T03:00:05Z",
-      "duration_seconds": 199,
-      "thumbnail_url": "https://i.ytimg.com/vi/6r4HDrQw_js/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "rUojq1FRPww",
-      "title": "Tập 12 │ Giang Hồ Bạch Nhược Diệp │  Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-15T10:00:52Z",
-      "duration_seconds": 386,
-      "thumbnail_url": "https://i.ytimg.com/vi/rUojq1FRPww/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "3E8Y0qd-G0Q",
-      "title": "Thiếu Gia Phá Sản │ Tập 1 │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-14T15:24:28Z",
-      "duration_seconds": 282,
-      "thumbnail_url": "https://i.ytimg.com/vi/3E8Y0qd-G0Q/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "eovNWs67Trg",
-      "title": "Tập 1+2: Tận Thế Nóng Tôi Kích  Hoạt Nơi Trú Ẩn Cấp SSS │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-14T14:30:02Z",
-      "duration_seconds": 1123,
-      "thumbnail_url": "https://i.ytimg.com/vi/eovNWs67Trg/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "cYgoHfanMOE",
-      "title": "Hệ Thống Điểm Danh Học Bá │ Tập 4 │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-14T11:37:09Z",
-      "duration_seconds": 334,
-      "thumbnail_url": "https://i.ytimg.com/vi/cYgoHfanMOE/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
     },
     {
       "id": "d6DQfOCTD_8",
