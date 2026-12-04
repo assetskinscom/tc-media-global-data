@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T14:28:03Z",
-  "last_full_refresh_at": "2026-12-03T14:28:03Z",
+  "generated_at": "2026-12-04T03:29:52Z",
+  "last_full_refresh_at": "2026-12-04T03:29:52Z",
   "channels": {
     "music": {
       "id": "UC4WZoFBNn6s-_mnMblVjuVg",
@@ -148,6 +148,314 @@
     }
   },
   "videos": [
+    {
+      "id": "gmUNxVQDCI4",
+      "title": "3 GIỜ | Tạp Dịch Bến Tàu - Hệ Thống Tích Lũy Cường Hóa Võ Thuật - Âm Thầm Trở Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T03:06:33Z",
+      "duration_seconds": 10660,
+      "thumbnail_url": "https://i.ytimg.com/vi/gmUNxVQDCI4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dV6pYLWByHI",
+      "title": "Full | Thức Tỉnh Thiên Phú Thôn Phệ Ở Dị Giới: Săn Quái Hấp Thụ Tinh Hạch Sinh Tồn Trên Đảo Hoang",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-04T03:00:37Z",
+      "duration_seconds": 12963,
+      "thumbnail_url": "https://i.ytimg.com/vi/dV6pYLWByHI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "BcuFTbHfoNU",
+      "title": "Thiếu Gia Thật Cố Tình Phá Gia Sản Để Bị Đuổi Khỏi Nhà, Nào Ngờ Càng Gây Chuyện Càng Được Yêu Chiều",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-04T03:00:10Z",
+      "duration_seconds": 3983,
+      "thumbnail_url": "https://i.ytimg.com/vi/BcuFTbHfoNU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "obrVJf-ZaCs",
+      "title": "SS4 | Cao Võ: Thức Tỉnh Trảm Long Kiếm SSS, Ta Một Bước Thành Thiên Tài!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-04T03:00:02Z",
+      "duration_seconds": 13419,
+      "thumbnail_url": "https://i.ytimg.com/vi/obrVJf-ZaCs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "i9xsDKN_Afk",
+      "title": "Phần 3: Mặc Nhiễm Giang Hồ – Thiên Hạ Quy Tâm",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-04T02:37:53Z",
+      "duration_seconds": 6855,
+      "thumbnail_url": "https://i.ytimg.com/vi/i9xsDKN_Afk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "48AzGM4cHVg",
+      "title": "Cô Gái Xuyên Không Thành Người Yêu CEO Đã Chết 3 Năm, Nào Ngờ Phải Ngăn Anh Hắc Hóa Để Cứu Thế Giới",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-04T02:00:26Z",
+      "duration_seconds": 5538,
+      "thumbnail_url": "https://i.ytimg.com/vi/48AzGM4cHVg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "wy88UhXM2X8",
+      "title": "SS2 | Đô Thị Cao Thủ Xuống Núi, Mắc Nợ Mỹ Nhân Nên Đi Làm Bảo Vệ!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-04T02:00:05Z",
+      "duration_seconds": 11738,
+      "thumbnail_url": "https://i.ytimg.com/vi/wy88UhXM2X8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "bOe7pBs3ixc",
+      "title": "22 GIỜ THỎA MÃN | Thái Cổ Cửu Long Quyết - 3 Năm Làm Phế Vật - Sau 1 Đêm Thành Tuyệt Thế Thiên Tài.",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T01:57:31Z",
+      "duration_seconds": 77678,
+      "thumbnail_url": "https://i.ytimg.com/vi/bOe7pBs3ixc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "JqKoflYoSFs",
+      "title": "PHẦN 6 - TẬP 7 | VẠN ĐẠO TIÊN BÌNH - Đệ Tử Ngũ Linh Căn Dùng Bình Thần Âm Thầm Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T01:26:09Z",
+      "duration_seconds": 6647,
+      "thumbnail_url": "https://i.ytimg.com/vi/JqKoflYoSFs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "rmN8zTjdofw",
+      "title": "Kỹ Sư Bị Sếp Vu Oan Đuổi Việc, Nào Ngờ Anh Lập Công Ty Khiến Sếp Cũ Phải Bỏ 500 Nghìn Tệ Mời Anh Về",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-04T01:00:31Z",
+      "duration_seconds": 4435,
+      "thumbnail_url": "https://i.ytimg.com/vi/rmN8zTjdofw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "izpjUXGGgAI",
+      "title": "SS3 PART 3 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-04T01:00:25Z",
+      "duration_seconds": 7093,
+      "thumbnail_url": "https://i.ytimg.com/vi/izpjUXGGgAI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "9Xp9D4_dUcg",
+      "title": "PHẦN 2 - TẬP 6 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T00:25:36Z",
+      "duration_seconds": 4314,
+      "thumbnail_url": "https://i.ytimg.com/vi/9Xp9D4_dUcg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "UPLiofJYI2U",
+      "title": "SS6 PART 6 | Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp | Hà Vô Tà Tu Tiên Ký",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-04T00:00:29Z",
+      "duration_seconds": 6981,
+      "thumbnail_url": "https://i.ytimg.com/vi/UPLiofJYI2U/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "l7H9v78m6pA",
+      "title": "Chàng Trai Xuyên Không Vào Bộ Lạc Miêu Linh, Dạy Họ Săn Bắn Và Làm Muối Rồi Trở Thành Thầy Phù Thủy",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-04T00:00:06Z",
+      "duration_seconds": 10502,
+      "thumbnail_url": "https://i.ytimg.com/vi/l7H9v78m6pA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "EfPA_bqqS9s",
+      "title": "Chàng Trai Trọng Sinh Về 10 Năm Trước, Nào Ngờ Cứu Được Hoa Khôi Lạnh Lùng Khiến Cô Muốn Theo Anh",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-03T23:00:25Z",
+      "duration_seconds": 7484,
+      "thumbnail_url": "https://i.ytimg.com/vi/EfPA_bqqS9s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "ZMhsSe7vwEg",
+      "title": "Cô Gái Biết Mình Là Nữ Phụ Có Kết Cục Buồn Nên Đòi Chia Tay, Nào Ngờ CEO Thú Nhận Đã Yêu Cô Từ Lâu!",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-03T22:00:02Z",
+      "duration_seconds": 5932,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZMhsSe7vwEg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "5aAn1hX2uXU",
+      "title": "Phần 1:  Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T18:28:51Z",
+      "duration_seconds": 23972,
+      "thumbnail_url": "https://i.ytimg.com/vi/5aAn1hX2uXU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "kjfvEsWSR80",
+      "title": "Phần 2: Kẻ Bị Ruồng Bỏ Vấn Thiên, Viết Nên Đời Ma Thần",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T18:27:38Z",
+      "duration_seconds": 26009,
+      "thumbnail_url": "https://i.ytimg.com/vi/kjfvEsWSR80/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dkkXXq66RMk",
+      "title": "Phần 3-P2: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T18:05:54Z",
+      "duration_seconds": 10278,
+      "thumbnail_url": "https://i.ytimg.com/vi/dkkXXq66RMk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "36kHuLjNbvg",
+      "title": "Phần 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T17:58:05Z",
+      "duration_seconds": 12343,
+      "thumbnail_url": "https://i.ytimg.com/vi/36kHuLjNbvg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "aynJpaKmxiI",
+      "title": "Phần 2- 2:  Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T17:56:53Z",
+      "duration_seconds": 10185,
+      "thumbnail_url": "https://i.ytimg.com/vi/aynJpaKmxiI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ddzOLZwMBJ4",
+      "title": "Phần 2- 1: Trảm Thần Quan Thân Thể Mang Thần Tai",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-12-03T17:52:57Z",
+      "duration_seconds": 9696,
+      "thumbnail_url": "https://i.ytimg.com/vi/ddzOLZwMBJ4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "_OuLc3ENU9U",
       "title": "Tên vệ sĩ quèn hóa ra là Chiến Thần Vô Song, đến nữ CEO xinh đẹp nhất cũng đòi sinh con cho anh ta",
@@ -26586,20 +26894,6 @@
       "kind": "regular",
       "categories": [
         "music"
-      ]
-    },
-    {
-      "id": "45NZQh9ueQs",
-      "title": "Vừa Bị Sa Thải Đã Trúng 120 Triệu Tệ, Cô Giấu Cả Gia Đình Tham Lam Rồi Vạch Trần Bộ Mặt Thật Của Họ",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-10-20T00:00:23Z",
-      "duration_seconds": 9344,
-      "thumbnail_url": "https://i.ytimg.com/vi/45NZQh9ueQs/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
@@ -60719,20 +61013,6 @@
       ]
     },
     {
-      "id": "L60Bp5vjiTI",
-      "title": "Tập 85 | Vãn Thu - Tông Môn Thượng Cổ  | 2K Sub",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-05-14T05:21:30Z",
-      "duration_seconds": 868,
-      "thumbnail_url": "https://i.ytimg.com/vi/L60Bp5vjiTI/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "zO7c3C077II",
       "title": "Bị hôn phu phản bội và ruồng bỏ, tôi xuất hiện bên Tổng tài quyền lực khiến anh ta sững sờ!",
       "channel": "drama",
@@ -60754,20 +61034,6 @@
       "published_at": "2026-05-14T04:00:05Z",
       "duration_seconds": 10505,
       "thumbnail_url": "https://i.ytimg.com/vi/6GmXtdJi9hU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "0DYV1mbtrOk",
-      "title": "Tập 134-135 | Đệ Đệ Vãn Thu - Hệ Thống Bắt Ta Phải Đi Chết | 2K Sub",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-05-14T03:40:33Z",
-      "duration_seconds": 575,
-      "thumbnail_url": "https://i.ytimg.com/vi/0DYV1mbtrOk/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -60842,20 +61108,6 @@
       "kind": "regular",
       "categories": [
         "drama"
-      ]
-    },
-    {
-      "id": "PWSPaliF-DM",
-      "title": "( Tổng Hợp ) FULL Tập 1-110 | Xuyên Không Thành Hoạ Thánh Giấu Nghề | 2K Sub",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-05-13T10:00:17Z",
-      "duration_seconds": 30454,
-      "thumbnail_url": "https://i.ytimg.com/vi/PWSPaliF-DM/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
       ]
     },
     {
@@ -60978,20 +61230,6 @@
       "published_at": "2026-05-11T23:00:59Z",
       "duration_seconds": 2724,
       "thumbnail_url": "https://i.ytimg.com/vi/zq5jzhtJ32g/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "KkTb1QXThB4",
-      "title": "Tập 80 | Bộ Tứ Phá Hoại - Tu Tiên Giới | 2K Sub",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2026-05-11T12:45:47Z",
-      "duration_seconds": 400,
-      "thumbnail_url": "https://i.ytimg.com/vi/KkTb1QXThB4/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -85058,20 +85296,6 @@
       "published_at": "2024-11-21T04:00:15Z",
       "duration_seconds": 581,
       "thumbnail_url": "https://i.ytimg.com/vi/Yxihxbs9Z00/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "o1QCSMCfFFI",
-      "title": "Tập 1 - 5 │ Streamer Và Cô Dâu Ma │ Đậu Đậu Vietsub",
-      "channel": "movies6",
-      "channel_title": "Đậu Đậu Vietsub",
-      "published_at": "2024-11-20T11:20:12Z",
-      "duration_seconds": 1590,
-      "thumbnail_url": "https://i.ytimg.com/vi/o1QCSMCfFFI/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
