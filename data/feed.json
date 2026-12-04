@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T13:52:08Z",
+  "generated_at": "2026-12-04T21:54:41Z",
   "last_full_refresh_at": "2026-12-04T03:29:52Z",
   "channels": {
     "music": {
@@ -149,6 +149,62 @@
   },
   "videos": [
     {
+      "id": "WWV1sN-N3Z0",
+      "title": "PHẦN 2 - TẬP 7 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-04T15:33:53Z",
+      "duration_seconds": 2967,
+      "thumbnail_url": "https://i.ytimg.com/vi/WWV1sN-N3Z0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vVszoCYEVNE",
+      "title": "6 GIỜ 40 | Hóa Thân Mèo Đen, Ta Thôn Phệ Dị Thường Tiến Hóa Thành Dạ Vương Cấp S!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-04T15:00:22Z",
+      "duration_seconds": 24059,
+      "thumbnail_url": "https://i.ytimg.com/vi/vVszoCYEVNE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "9koNSMnwebs",
+      "title": "7 GIỜ 40  | Thức Tỉnh Đôi Mắt Nhìn Thấu, Từ Nhà Gỗ Rách Đến Bá Chủ Ngự Thú!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-04T14:00:17Z",
+      "duration_seconds": 27624,
+      "thumbnail_url": "https://i.ytimg.com/vi/9koNSMnwebs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "4Vz23qO0iqo",
+      "title": "Cô Gái Nhặt Được CEO Mất Ví Tiền, Nào Ngờ Anh Trả Gấp Đôi Tiền Thuê Nhà Còn Nấu Cơm Để Theo Đuổi Cô",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-04T14:00:17Z",
+      "duration_seconds": 5001,
+      "thumbnail_url": "https://i.ytimg.com/vi/4Vz23qO0iqo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
       "id": "JdMK6Le7TJ4",
       "title": "Nữ Minh Tinh Trọng Sinh Có Hệ Thống Sao Chép Từ Bị Hãm Hại Đến Thống Lĩnh Mạt Thế | Đậu Đậu Vietsub",
       "channel": "movies6",
@@ -210,7 +266,7 @@
       "channel": "drama7",
       "channel_title": "Nghiện Hoa Ngữ",
       "published_at": "2026-12-04T12:24:39Z",
-      "duration_seconds": 8487,
+      "duration_seconds": 8449,
       "thumbnail_url": "https://i.ytimg.com/vi/Pkn4_FECO9o/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
