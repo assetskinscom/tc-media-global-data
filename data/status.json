@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-05T13:09:41Z",
+  "last_success_at": "2026-12-05T21:50:10Z",
   "last_full_refresh_at": "2026-12-05T03:30:06Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3457,
-    "drama": 2065,
+    "cartoon": 3465,
+    "drama": 2066,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3457
+    "movies": 3465
   },
   "source_counts": {
     "music": 575,
     "movies": 392,
     "movies2": 173,
-    "movies3": 292,
+    "movies3": 299,
     "movies4": 53,
-    "movies5": 624,
+    "movies5": 625,
     "movies6": 613,
     "movies7": 600,
     "movies8": 559,
@@ -26,7 +26,7 @@
     "drama": 135,
     "drama2": 318,
     "drama3": 137,
-    "drama4": 329,
+    "drama4": 330,
     "drama5": 336,
     "drama6": 224,
     "drama7": 295,
@@ -54,7 +54,7 @@
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 292,
+      "video_count": 299,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 624,
+      "video_count": 625,
       "sync_status": "ok",
       "error": ""
     },
@@ -114,7 +114,7 @@
     },
     "drama4": {
       "handle": "@CiCix-drama",
-      "video_count": 329,
+      "video_count": 330,
       "sync_status": "ok",
       "error": ""
     },
