@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-04T21:54:41Z",
-  "last_full_refresh_at": "2026-12-04T03:29:52Z",
+  "last_success_at": "2026-12-05T03:30:06Z",
+  "last_full_refresh_at": "2026-12-05T03:30:06Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3424,
-    "drama": 2056,
+    "cartoon": 3432,
+    "drama": 2059,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3424
+    "movies": 3432
   },
   "source_counts": {
     "music": 575,
-    "movies": 379,
+    "movies": 383,
     "movies2": 173,
-    "movies3": 291,
+    "movies3": 292,
     "movies4": 53,
-    "movies5": 612,
-    "movies6": 606,
+    "movies5": 614,
+    "movies6": 607,
     "movies7": 600,
     "movies8": 559,
     "movies9": 167,
-    "drama": 134,
+    "drama": 135,
     "drama2": 318,
     "drama3": 136,
     "drama4": 329,
@@ -31,7 +31,7 @@
     "drama6": 224,
     "drama7": 294,
     "drama8": 332,
-    "drama9": 117
+    "drama9": 119
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 379,
+      "video_count": 383,
       "sync_status": "ok",
       "error": ""
     },
@@ -54,7 +54,7 @@
     },
     "movies3": {
       "handle": "@nao-phang",
-      "video_count": 291,
+      "video_count": 292,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,13 +66,13 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 612,
+      "video_count": 614,
       "sync_status": "ok",
       "error": ""
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 606,
+      "video_count": 607,
       "sync_status": "ok",
       "error": ""
     },
@@ -96,7 +96,7 @@
     },
     "drama": {
       "handle": "@nangngotdrama",
-      "video_count": 134,
+      "video_count": 135,
       "sync_status": "ok",
       "error": ""
     },
@@ -144,7 +144,7 @@
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 117,
+      "video_count": 119,
       "sync_status": "ok",
       "error": ""
     }
