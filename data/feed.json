@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T21:43:29Z",
+  "generated_at": "2026-12-07T03:13:47Z",
   "last_full_refresh_at": "2026-12-06T13:08:01Z",
   "channels": {
     "music": {
@@ -148,6 +148,174 @@
     }
   },
   "videos": [
+    {
+      "id": "Gx7erenHQwI",
+      "title": "SS2 PART 2 | Phàm Nhân Tu Tiên: Nhặt Hồ Lô Thần Bí, Trồng Linh Dược Đột Phá Trúc Cơ!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-07T03:00:32Z",
+      "duration_seconds": 5344,
+      "thumbnail_url": "https://i.ytimg.com/vi/Gx7erenHQwI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "KcuYAF4tF6w",
+      "title": "FULL 62- 67 | Đấu La : Võ Hồn Tà Hỏa Phượng Hoàng bắt đầu cưỡng ép Thủy Băng Nhi.",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-07T03:00:26Z",
+      "duration_seconds": 1379,
+      "thumbnail_url": "https://i.ytimg.com/vi/KcuYAF4tF6w/sddefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "a-bs7QYrSqE",
+      "title": "Sống Sót Giữa Tận Thế: Từ Kẻ Tính Xác Suất Đến Thủ Lĩnh Cầm Mạch Sinh Tồn | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-12-07T03:00:19Z",
+      "duration_seconds": 9389,
+      "thumbnail_url": "https://i.ytimg.com/vi/a-bs7QYrSqE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "XIYLZhmOoQk",
+      "title": "P1-5 | 10 GIỜ THỎA MÃN | Vạn Pháp Sao Chép - Đệ Tử Tạp Linh Căn Nhập Môn Sao Chép Mọi Kỹ Năng",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-07T02:38:47Z",
+      "duration_seconds": 36935,
+      "thumbnail_url": "https://i.ytimg.com/vi/XIYLZhmOoQk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Oo3LP4g62jo",
+      "title": "Thỏ Tiên Cung Quảng Hàn Hạ Phàm Thành Bé Gái, Dùng Thần Thông Giúp Bà Nội Cứu Tiệm Chè Sắp Phá Sản",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-07T02:00:28Z",
+      "duration_seconds": 8298,
+      "thumbnail_url": "https://i.ytimg.com/vi/Oo3LP4g62jo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "TI2I2hVPV5M",
+      "title": "SS2 | Tự Ý Sửa Đổi Công Pháp: Không Có Linh Căn Vẫn Có Thể Tu Tiên",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-07T02:00:07Z",
+      "duration_seconds": 10973,
+      "thumbnail_url": "https://i.ytimg.com/vi/TI2I2hVPV5M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ppzvoG6xq68",
+      "title": "Phần 2 - Tập 2 | Tạo Hóa Linh Hồ - Phàm Nhân Vấn Đạo - Phế Vật Cũng Có Thể Tu Thành Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-07T01:38:45Z",
+      "duration_seconds": 5345,
+      "thumbnail_url": "https://i.ytimg.com/vi/ppzvoG6xq68/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "kOM1XNQHAfs",
+      "title": "SS3 PART 4 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-07T01:00:27Z",
+      "duration_seconds": 6323,
+      "thumbnail_url": "https://i.ytimg.com/vi/kOM1XNQHAfs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "e_xNOCzKm3Y",
+      "title": "P1-3 | 10 GIỜ THỎA MÃN | Mạt Thế Băng Hà - Hệ Thống Cường Hóa Vạn Vật Chống Lại Quỷ Dị Giáng Lâm",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-07T00:59:37Z",
+      "duration_seconds": 34790,
+      "thumbnail_url": "https://i.ytimg.com/vi/e_xNOCzKm3Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5xKi7YSugYM",
+      "title": "Lạc Tiên Nhân: Từ Tiểu Khất Cái Đến Thống Lĩnh Tam Quân! | Tại hạ Lệ Phi Dũng",
+      "channel": "movies7",
+      "channel_title": "tại hạ Lệ Phi Dũng",
+      "published_at": "2026-12-07T00:11:10Z",
+      "duration_seconds": 27875,
+      "thumbnail_url": "https://i.ytimg.com/vi/5xKi7YSugYM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "agPqWLCEUVE",
+      "title": "Xuyên Về Cổ Đại, Cô Cùng Bạn Thân Mở Đường Giao Dịch Cổ Kim Qua Chiếc Trâm Gỗ Nuôi Chồng Con",
+      "channel": "drama9",
+      "channel_title": "Triệu Vy Review",
+      "published_at": "2026-12-07T00:00:39Z",
+      "duration_seconds": 7762,
+      "thumbnail_url": "https://i.ytimg.com/vi/agPqWLCEUVE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "SIsCiIXGicY",
+      "title": "SS6 PART 7 | Bị Nguyền Chết Tuổi 40, Ta Kết 3 Đan Vượt Tam Sắc Lôi Kiếp | Hà Vô Tà Tu Tiên Ký",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-07T00:00:02Z",
+      "duration_seconds": 6388,
+      "thumbnail_url": "https://i.ytimg.com/vi/SIsCiIXGicY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "JorQyw6NNRM",
       "title": "7 GIỜ 30 THỎA MÃN | Xuyên Không Về Năm Mất Mùa, Ta Thức Tỉnh Hệ Thống Săn Thú Làm Giàu!",
@@ -890,7 +1058,7 @@
     },
     {
       "id": "EFJLJvbvwfc",
-      "title": "Chồng sắp cưới cho tiểu tam 8,88 triệu sính lễ,cô chỉ nhận 88 tệ,lập tức hủy hôn và âm thầm báo thù!",
+      "title": "Nhà trai ép cô trả tiệc, nào ngờ cô livestream vạch trần hôn phu biển thủ 8,88 triệu nuôi tiểu tam!",
       "channel": "drama4",
       "channel_title": "Câu Chuyện Tình Yêu",
       "published_at": "2026-12-05T13:40:21Z",

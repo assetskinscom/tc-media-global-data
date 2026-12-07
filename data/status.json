@@ -1,28 +1,28 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-06T21:43:29Z",
+  "last_success_at": "2026-12-07T03:13:47Z",
   "last_full_refresh_at": "2026-12-06T13:08:01Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3500,
-    "drama": 2074,
+    "cartoon": 3510,
+    "drama": 2076,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3500
+    "movies": 3510
   },
   "source_counts": {
     "music": 575,
-    "movies": 405,
+    "movies": 408,
     "movies2": 173,
     "movies3": 299,
     "movies4": 53,
-    "movies5": 638,
-    "movies6": 619,
-    "movies7": 600,
+    "movies5": 642,
+    "movies6": 620,
+    "movies7": 601,
     "movies8": 559,
-    "movies9": 171,
+    "movies9": 172,
     "drama": 135,
     "drama2": 318,
     "drama3": 138,
@@ -31,7 +31,7 @@
     "drama6": 224,
     "drama7": 295,
     "drama8": 334,
-    "drama9": 126
+    "drama9": 128
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 405,
+      "video_count": 408,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,19 +66,19 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 638,
+      "video_count": 642,
       "sync_status": "ok",
       "error": ""
     },
     "movies6": {
       "handle": "@daudau.vietsub",
-      "video_count": 619,
+      "video_count": 620,
       "sync_status": "ok",
       "error": ""
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 600,
+      "video_count": 601,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,7 +90,7 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 171,
+      "video_count": 172,
       "sync_status": "ok",
       "error": ""
     },
@@ -144,7 +144,7 @@
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 126,
+      "video_count": 128,
       "sync_status": "ok",
       "error": ""
     }
