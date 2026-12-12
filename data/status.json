@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-11T14:38:13Z",
+  "last_success_at": "2026-12-12T07:33:35Z",
   "last_full_refresh_at": "2026-12-11T14:38:13Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3337,
-    "drama": 2102,
+    "cartoon": 3355,
+    "drama": 2106,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3337
+    "movies": 3355
   },
   "source_counts": {
     "music": 575,
-    "movies": 391,
+    "movies": 396,
     "movies2": 173,
     "movies3": 26,
     "movies4": 53,
-    "movies5": 715,
+    "movies5": 725,
     "movies6": 654,
     "movies7": 600,
     "movies8": 559,
-    "movies9": 191,
-    "drama": 137,
+    "movies9": 194,
+    "drama": 138,
     "drama2": 318,
     "drama3": 143,
     "drama4": 333,
@@ -31,7 +31,7 @@
     "drama6": 224,
     "drama7": 298,
     "drama8": 339,
-    "drama9": 132
+    "drama9": 135
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 391,
+      "video_count": 396,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 715,
+      "video_count": 725,
       "sync_status": "ok",
       "error": ""
     },
@@ -85,18 +85,18 @@
     "movies8": {
       "handle": "@ThanhTang-RV",
       "video_count": 559,
-      "sync_status": "ok",
-      "error": ""
+      "sync_status": "error",
+      "error": "Could not resolve YouTube handle: @ThanhTang-RV"
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 191,
+      "video_count": 194,
       "sync_status": "ok",
       "error": ""
     },
     "drama": {
       "handle": "@nangngotdrama",
-      "video_count": 137,
+      "video_count": 138,
       "sync_status": "ok",
       "error": ""
     },
@@ -144,7 +144,7 @@
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 132,
+      "video_count": 135,
       "sync_status": "ok",
       "error": ""
     }
