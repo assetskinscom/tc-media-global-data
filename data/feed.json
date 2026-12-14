@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T04:19:29Z",
+  "generated_at": "2026-12-14T22:13:29Z",
   "last_full_refresh_at": "2026-12-11T14:38:13Z",
   "channels": {
     "music": {
@@ -95,7 +95,7 @@
     },
     "drama9": {
       "id": "UCyEd4S5GDGQ5xb0-Sb5HXrg",
-      "title": "Triệu Vy Review",
+      "title": "Jake Sully ",
       "handle": "@trieuvyreview"
     }
   },
@@ -149,6 +149,454 @@
   },
   "videos": [
     {
+      "id": "gufQg-WlB0Y",
+      "title": "A Man Hears Antiques Speak and Discovers a Solid Gold Imperial Birdcage Inside an 80-Yuan Old Cage",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-14T21:00:35Z",
+      "duration_seconds": 3354,
+      "thumbnail_url": "https://i.ytimg.com/vi/gufQg-WlB0Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "E_BtrSfwIH0",
+      "title": "A Poor Man Uses His Divine Eyes to Find an Antique Diamond Ring Worth 12 Million Yuan in Old Junk",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-14T19:00:33Z",
+      "duration_seconds": 3940,
+      "thumbnail_url": "https://i.ytimg.com/vi/E_BtrSfwIH0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "8L549y4ahb0",
+      "title": "A Jobless Man Awakens Divine Eyes and Turns a Cheap 500-Yuan Rock into Jade Worth 1.2 Million Yuan",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-14T16:23:11Z",
+      "duration_seconds": 6874,
+      "thumbnail_url": "https://i.ytimg.com/vi/8L549y4ahb0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "BUz8H5qxngQ",
+      "title": "KẺ BÁO THÙ | FULL TẬP 18-19 | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-14T16:00:00Z",
+      "duration_seconds": 845,
+      "thumbnail_url": "https://i.ytimg.com/vi/BUz8H5qxngQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Cpfs3sYA0zk",
+      "title": "TỘI ÁC THIÊN SƯ | FULL TẬP 1–6 | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-14T14:45:29Z",
+      "duration_seconds": 1547,
+      "thumbnail_url": "https://i.ytimg.com/vi/Cpfs3sYA0zk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vR8AsX7HTmI",
+      "title": "A Poor Man Awakens Divine Eyes and Discovers a Pair of Antique Cups Worth 5 Million Yuan in Total",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-14T14:00:18Z",
+      "duration_seconds": 10400,
+      "thumbnail_url": "https://i.ytimg.com/vi/vR8AsX7HTmI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "0PgIYhKMdTc",
+      "title": "30 GIỜ 23 THỎA MÃN | Ngư Phu Cứu Nữ Nhân Gặp Nạn, Không Ngờ Lại Là Nữ Đế Tây Tần",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T14:00:00Z",
+      "duration_seconds": 109393,
+      "thumbnail_url": "https://i.ytimg.com/vi/0PgIYhKMdTc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "YxnsqTlfnSo",
+      "title": "Kẻ tầm thường bị coi là ăn hại không ngờ là đặc nhiệm siêu đẳng, 1 tay quét sạch thế lực ngầm!",
+      "channel": "drama7",
+      "channel_title": "Nghiện Hoa Ngữ",
+      "published_at": "2026-12-14T13:19:32Z",
+      "duration_seconds": 15179,
+      "thumbnail_url": "https://i.ytimg.com/vi/YxnsqTlfnSo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "pPRdmG7wggI",
+      "title": "3 GIỜ | Tạp Dịch Đan Phòng - Ta Có Tiên Lô Tinh Luyện Phế Đan - Từ Phàm Nhân Lên Đỉnh Cao Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T13:16:12Z",
+      "duration_seconds": 9977,
+      "thumbnail_url": "https://i.ytimg.com/vi/pPRdmG7wggI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "kNPGvNj5Dyc",
+      "title": "16 GIỜ 13 THỎA MÃN | Xuyên Không Thành Tà Tu, Thức Tỉnh Hệ Thống Trở Thành Đại Sư Huynh Chính Đạo!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T13:00:38Z",
+      "duration_seconds": 58383,
+      "thumbnail_url": "https://i.ytimg.com/vi/kNPGvNj5Dyc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "yGVurXWsufw",
+      "title": "PHẦN 6 - TẬP 3 | 33 PHÚT BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T12:51:45Z",
+      "duration_seconds": 1971,
+      "thumbnail_url": "https://i.ytimg.com/vi/yGVurXWsufw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "tPlBOJrXmLc",
+      "title": "A Poor Apprentice Uses His Divine Eyes to Find 3 Million Yuan in Gold Hidden Inside a Cheap Statue",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-14T12:00:27Z",
+      "duration_seconds": 3279,
+      "thumbnail_url": "https://i.ytimg.com/vi/tPlBOJrXmLc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "avopN5a2PFo",
+      "title": "8 GIỜ 08 | Xuyên Không Thành Hỏa Đầu Binh - Thức Tỉnh Hệ Thống Ẩm Thực, Một Bát Canh Dê Phong Tước!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T12:00:00Z",
+      "duration_seconds": 29326,
+      "thumbnail_url": "https://i.ytimg.com/vi/avopN5a2PFo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "TnLOwUeVmWE",
+      "title": "16,5 GIỜ THỎA MÃN | Đại Sư Huynh Nhập Môn - Hệ Thống Tà Tu Vô Địch Nhận Thưởng Vạn Tà Công",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T11:50:32Z",
+      "duration_seconds": 58381,
+      "thumbnail_url": "https://i.ytimg.com/vi/TnLOwUeVmWE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zfvQTcfO-EY",
+      "title": "Cô gái bị đuổi khỏi hào môn hóa ra là phúc tinh! Các nhà tỷ phú tranh cầu cô về nuôi!",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2026-12-14T11:30:22Z",
+      "duration_seconds": 6856,
+      "thumbnail_url": "https://i.ytimg.com/vi/zfvQTcfO-EY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "HESnQwncU_A",
+      "title": "Võ sư khiêu khích tổng tài, nào ngờ vợ \"bình hoa\" là Nữ Chiến Thần, tay không hạ gục tất cả!",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-14T11:08:46Z",
+      "duration_seconds": 6448,
+      "thumbnail_url": "https://i.ytimg.com/vi/HESnQwncU_A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "B9uFiH4C1CE",
+      "title": "Chàng nghèo bị người yêu cũ sỉ nhục,anh mối tình đầu của nữ CEO—cô cầu hôn với hàng chục triệu vàng!",
+      "channel": "drama3",
+      "channel_title": "Drama Huyết Chiến",
+      "published_at": "2026-12-14T11:00:37Z",
+      "duration_seconds": 3316,
+      "thumbnail_url": "https://i.ytimg.com/vi/B9uFiH4C1CE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "HZasJwCCaYg",
+      "title": "🔥Bị em nuôi hại chết, cô hồi sinh có sức mạnh ma quỷ, trả thù cả nhà và được CEO si tình bảo vệ!",
+      "channel": "drama8",
+      "channel_title": "Nhà Hát Drama Alice",
+      "published_at": "2026-12-14T11:00:29Z",
+      "duration_seconds": 6517,
+      "thumbnail_url": "https://i.ytimg.com/vi/HZasJwCCaYg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "2UO3MIuCVas",
+      "title": "14 GIỜ 25 THỎA MÃN | Người Khác Chật Vật Sinh Tồn, Ta Dùng Hệ Thống Thu Phục Lệ Quỷ Làm Đàn Em!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T11:00:00Z",
+      "duration_seconds": 51954,
+      "thumbnail_url": "https://i.ytimg.com/vi/2UO3MIuCVas/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "25CCFY3kCzI",
+      "title": "3 GIỜ | Xuyên Vào Giới Tu Tiên - Hệ Thống Lựa Chọn Kích Hoạt - Nhận Ngay Tu Vi Thái Ất Kim Tiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T10:34:43Z",
+      "duration_seconds": 10515,
+      "thumbnail_url": "https://i.ytimg.com/vi/25CCFY3kCzI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "QJc0RZDFVZE",
+      "title": "8 GIỜ 07 | Trọng Sinh Về Mạt Thế, Thức Tỉnh Dãy Số Ẩn - Ăn Thần Minh Để Mạnh Lên!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T10:00:00Z",
+      "duration_seconds": 29269,
+      "thumbnail_url": "https://i.ytimg.com/vi/QJc0RZDFVZE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "HiTndxNlC4w",
+      "title": "3,5 GIỜ | Hà Đồ Lạc Thư - Thiếu Chủ Bị Coi Như Tạp Dịch - Vô Tình Gặp Cơ Duyên Nghịch Thiên Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T09:33:33Z",
+      "duration_seconds": 11592,
+      "thumbnail_url": "https://i.ytimg.com/vi/HiTndxNlC4w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nckQkn7gS-Q",
+      "title": "23 GIỜ 27 THỎA MÃN | Trọng Sinh Trước Mạt Thế 15 Ngày, Nữ Chính Tích Trữ Vật Tư Sở Hữu Dị Năng",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T09:00:27Z",
+      "duration_seconds": 84441,
+      "thumbnail_url": "https://i.ytimg.com/vi/nckQkn7gS-Q/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Z1XqIOXdu3E",
+      "title": "4 GIỜ | Tạp Dịch Vấn Đỉnh Tiên Đế - Tạp Dịch Không Đo Được Linh Căn Nhưng Lại Tu Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T08:33:42Z",
+      "duration_seconds": 14294,
+      "thumbnail_url": "https://i.ytimg.com/vi/Z1XqIOXdu3E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nNTE-JI_vds",
+      "title": "9 GIỜ 17 | Xuyên Qua Hai Thế Giới - Một Bình Nước Đổi Cơ Giáp, Dùng Vật Tư Thu Phục Cường Giả!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T08:00:16Z",
+      "duration_seconds": 33456,
+      "thumbnail_url": "https://i.ytimg.com/vi/nNTE-JI_vds/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Y-Be49Vvz_4",
+      "title": "ĐẤU LA – KIẾM TRẢM THƯƠNG KHUNG | FULL TẬP 1–26 | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-14T08:00:13Z",
+      "duration_seconds": 6147,
+      "thumbnail_url": "https://i.ytimg.com/vi/Y-Be49Vvz_4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "PoHbQLT9slA",
+      "title": "12 GIỜ THỎA MÃN | Cửu Dương Thần Lô - Đệ Tử Phế Vật Nhờ Cơ Duyên Thành Đại Đế Luyện Khí Sư",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T07:28:51Z",
+      "duration_seconds": 41986,
+      "thumbnail_url": "https://i.ytimg.com/vi/PoHbQLT9slA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "SYZgOlMaR-M",
+      "title": "13 GIỜ 38 THỎA MÃN | Thợ Cơ Khí Nhặt Được Công Nghệ Ngoài Hành Tinh, Xây Đế Quốc Công Nghiệp",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T07:00:10Z",
+      "duration_seconds": 49135,
+      "thumbnail_url": "https://i.ytimg.com/vi/SYZgOlMaR-M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "LBFesoq05so",
+      "title": "4 GIỜ | Đệ Nhất Đế Sư - Từ Sư Phụ Phế Vật Nhờ Đệ Tử Nhận Quà Bạo Kích Hoàn Trả Vô Hạn",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-14T06:30:10Z",
+      "duration_seconds": 13643,
+      "thumbnail_url": "https://i.ytimg.com/vi/LBFesoq05so/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "u6EzFMkpTTk",
+      "title": "9 GIỜ 11 | Thời Đại Cao Võ Tinh Tế - Thiếu Niên Sở Hữu Bảng Độ Thuần Thục, Phá Vỡ Giới Hạn!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T06:00:21Z",
+      "duration_seconds": 33069,
+      "thumbnail_url": "https://i.ytimg.com/vi/u6EzFMkpTTk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "4mAYLoXJ6xU",
+      "title": "KẺ SĂN LÙNG SIÊU PHÀM GIẢ | FULL TẬP 37-43 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-14T05:00:23Z",
+      "duration_seconds": 2071,
+      "thumbnail_url": "https://i.ytimg.com/vi/4mAYLoXJ6xU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "VZJ7r8bUHes",
+      "title": "15 GIỜ 33 THỎA MÃN | Game Giáng Lâm, Trọng Sinh Thức Tỉnh Mana Vô Hạn - Trở Thành Chí Cao Pháp Thần",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-14T05:00:01Z",
+      "duration_seconds": 56019,
+      "thumbnail_url": "https://i.ytimg.com/vi/VZJ7r8bUHes/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
       "id": "HcNdpbOLoUQ",
       "title": "5 GIỜ | Tạp Dịch Ngũ Linh Căn - Ta Có Lục Bình Thần Kỳ Gấp 100 Lần Tốc Độ Trồng Linh Dược",
       "channel": "movies",
@@ -194,7 +642,7 @@
       "id": "zjGoJQLTLK8",
       "title": "A Poor Man Hears Antiques Speak and Finds Jade Worth 360 Million Yuan Inside a Cheap 800-Yuan Rock",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-14T04:00:25Z",
       "duration_seconds": 2627,
       "thumbnail_url": "https://i.ytimg.com/vi/zjGoJQLTLK8/maxresdefault.jpg",
@@ -306,7 +754,7 @@
       "id": "SWFdq8ztjTs",
       "title": "A Man Uses His Divine Eyes to Find a Hidden Painting Worth 100 Million Yuan and Stun Antique Experts",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-13T21:00:17Z",
       "duration_seconds": 6677,
       "thumbnail_url": "https://i.ytimg.com/vi/SWFdq8ztjTs/maxresdefault.jpg",
@@ -320,7 +768,7 @@
       "id": "1tluaYmSm2c",
       "title": "A Student Awakens Divine Eyes and Discovers Imperial Jade Worth 200 Million Yuan at a Stone Market",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-13T18:00:30Z",
       "duration_seconds": 3893,
       "thumbnail_url": "https://i.ytimg.com/vi/1tluaYmSm2c/maxresdefault.jpg",
@@ -334,7 +782,7 @@
       "id": "uhtiMAP2PhA",
       "title": "A Poor Man Hears Antiques Speak and Finds a Gold Dog Worth 28 Million Yuan Inside a Rusty Iron Dog",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-13T16:33:00Z",
       "duration_seconds": 2554,
       "thumbnail_url": "https://i.ytimg.com/vi/uhtiMAP2PhA/maxresdefault.jpg",
@@ -740,7 +1188,7 @@
       "id": "x2BUgUUiOsc",
       "title": "A Poor Scrap Collector Uses His Divine Eyes to Find a Ming Dynasty Censer Worth 18 Million Yuan!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-13T04:00:10Z",
       "duration_seconds": 4083,
       "thumbnail_url": "https://i.ytimg.com/vi/x2BUgUUiOsc/maxresdefault.jpg",
@@ -852,7 +1300,7 @@
       "id": "-iwle5O4jP4",
       "title": "A Poor Courier Uses His Divine Eyes to Find a Tang Dynasty Buddha and Sells It for 280 Million Yuan",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-12T21:00:13Z",
       "duration_seconds": 2429,
       "thumbnail_url": "https://i.ytimg.com/vi/-iwle5O4jP4/maxresdefault.jpg",
@@ -866,7 +1314,7 @@
       "id": "zQ5SuuXtcp0",
       "title": "A Poor Laborer Uses His Divine Eyes to Find a Qing Dynasty Vase and Sells It for 260 Million Yuan",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-12T18:35:34Z",
       "duration_seconds": 4146,
       "thumbnail_url": "https://i.ytimg.com/vi/zQ5SuuXtcp0/maxresdefault.jpg",
@@ -880,7 +1328,7 @@
       "id": "FDG36ut4V-8",
       "title": "A Master Antique Appraiser Was Framed by His Boss, but He Exposed Her Fraud at a Live Auction Event",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-12T16:00:35Z",
       "duration_seconds": 3753,
       "thumbnail_url": "https://i.ytimg.com/vi/FDG36ut4V-8/maxresdefault.jpg",
@@ -922,7 +1370,7 @@
       "id": "O53JKx34DiE",
       "title": "A Poor Man Gains X-Ray Vision from an Ancient Jade Pendant and Discovers Treasures Worth Millions",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-12T14:00:04Z",
       "duration_seconds": 11908,
       "thumbnail_url": "https://i.ytimg.com/vi/O53JKx34DiE/maxresdefault.jpg",
@@ -1482,7 +1930,7 @@
       "id": "Mgd_Z6qLcPE",
       "title": "A Poor Man Unlocks a Divine Appraisal System and Finds Hidden Treasures Worth Millions at a Market",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-11T20:00:05Z",
       "duration_seconds": 8497,
       "thumbnail_url": "https://i.ytimg.com/vi/Mgd_Z6qLcPE/maxresdefault.jpg",
@@ -1510,7 +1958,7 @@
       "id": "H76FLv8Vbzc",
       "title": "A Poor Man Hears Antiques Speak and Finds Imperial Jade Worth 500 Million Yuan Inside a Cheap Rock",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-11T18:00:24Z",
       "duration_seconds": 3476,
       "thumbnail_url": "https://i.ytimg.com/vi/H76FLv8Vbzc/maxresdefault.jpg",
@@ -1552,7 +2000,7 @@
       "id": "ymxnlpKf2BY",
       "title": "A Young Man Uses His X-Ray Vision to Discover Hidden Antiques and Rare Jade Worth Millions of Yuan",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-12-11T15:36:15Z",
       "duration_seconds": 6992,
       "thumbnail_url": "https://i.ytimg.com/vi/ymxnlpKf2BY/maxresdefault.jpg",
@@ -19849,7 +20297,7 @@
       "id": "R-r0br0-CrI",
       "title": "Tiểu Thư Giả Quẹt Thẻ Thất Bại Sau Bữa Tiệc 300 Nghìn Tệ, Nào Ngờ Chủ Quán Vạch Trần Mọi Âm Mưu!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-04T13:00:25Z",
       "duration_seconds": 5171,
       "thumbnail_url": "https://i.ytimg.com/vi/R-r0br0-CrI/maxresdefault.jpg",
@@ -20241,7 +20689,7 @@
       "id": "_HRKhIqalhs",
       "title": "Cha Tỷ Phú Giả Làm Shipper Thử Lòng Con Trai Thất Lạc 20 Năm, Nào Ngờ Nhà Gái Ép Quỳ Ngay Đám Cưới!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-04T07:00:13Z",
       "duration_seconds": 6813,
       "thumbnail_url": "https://i.ytimg.com/vi/_HRKhIqalhs/maxresdefault.jpg",
@@ -20507,7 +20955,7 @@
       "id": "znnnlrkFf6g",
       "title": "Em Gái Cướp Hôn Ước Hào Môn, Đẩy Chị Về Quê Lấy Chồng, Nào Ngờ Mẹ Chồng Tặng Vòng Báu 120 Triệu Tệ!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-03T23:00:03Z",
       "duration_seconds": 5177,
       "thumbnail_url": "https://i.ytimg.com/vi/znnnlrkFf6g/maxresdefault.jpg",
@@ -20661,7 +21109,7 @@
       "id": "oANKk-jDDVg",
       "title": "Bác Cả Mở Tiệc 420 Nghìn Tệ Mừng Con Đỗ Đại Học Rồi Ép Cháu Gái Trả, Nào Ngờ Cô Quản Lý Khách Sạn!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-03T12:00:09Z",
       "duration_seconds": 6082,
       "thumbnail_url": "https://i.ytimg.com/vi/oANKk-jDDVg/maxresdefault.jpg",
@@ -20927,7 +21375,7 @@
       "id": "P7aqy2oZ0EE",
       "title": "Bạn Gái Tát Anh Để Theo Thiếu Gia Nhà Giàu, Nào Ngờ Mẹ Anh Giả Làm Bảo Mẫu Là Chủ Tịch Nghìn Tỷ!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-03T07:00:31Z",
       "duration_seconds": 9217,
       "thumbnail_url": "https://i.ytimg.com/vi/P7aqy2oZ0EE/maxresdefault.jpg",
@@ -21193,7 +21641,7 @@
       "id": "8iiKBsnedsc",
       "title": "Chồng Đòi Ly Hôn Để Cưới Nhân Tình, Nào Ngờ Mẹ Ruột Trao 6,68 Triệu Tệ Cho Con Dâu Đang Mang Bầu!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-02T23:00:25Z",
       "duration_seconds": 4719,
       "thumbnail_url": "https://i.ytimg.com/vi/8iiKBsnedsc/maxresdefault.jpg",
@@ -21263,7 +21711,7 @@
       "id": "I0zYXh9LQTs",
       "title": "Bà Làm 3 Việc Nuôi Bạn Trai Hôn Mê Suốt 3 Năm, Nào Ngờ Ông Tỉnh Dậy Là Chủ Tịch Tập Đoàn Trăm Tỷ!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-02T13:00:26Z",
       "duration_seconds": 8152,
       "thumbnail_url": "https://i.ytimg.com/vi/I0zYXh9LQTs/maxresdefault.jpg",
@@ -21683,7 +22131,7 @@
       "id": "VYOAv6fgOC8",
       "title": "Bạn Thân Gửi Em Trai Đến Ở Nhờ, Nào Ngờ Chàng Trai Đã Thầm Yêu Cô Suốt 5 Năm, Quyết Tâm Theo Đuổi!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-02T05:00:12Z",
       "duration_seconds": 6382,
       "thumbnail_url": "https://i.ytimg.com/vi/VYOAv6fgOC8/maxresdefault.jpg",
@@ -22047,7 +22495,7 @@
       "id": "6pN6ZXSVI6o",
       "title": "Chồng Chờ Vợ Bệnh Nặng Qua Đời Để Chiếm Nhà, Nào Ngờ Cô Ly Hôn Rồi Mở Hơn 100 Cửa Hàng Đồ Kho Lớn!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-11-01T11:00:06Z",
       "duration_seconds": 9367,
       "thumbnail_url": "https://i.ytimg.com/vi/6pN6ZXSVI6o/maxresdefault.jpg",
@@ -23141,7 +23589,7 @@
       "id": "epgwQN1t-ok",
       "title": "Mẹ Chồng Đuổi Bố Vợ Sau 19 Năm Chăm Cháu, Nào Ngờ Nhà Đứng Tên Con Dâu Và Cô Bán Nhà Đuổi Nhà Chồng",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-30T11:00:17Z",
       "duration_seconds": 4594,
       "thumbnail_url": "https://i.ytimg.com/vi/epgwQN1t-ok/maxresdefault.jpg",
@@ -23295,7 +23743,7 @@
       "id": "Cj3yZjNdrcA",
       "title": "Chị Gái Cướp Người Yêu, Mẹ Ép Cô Gả Thay Để Giữ Sính Lễ, Nào Ngờ Cô Đến Từ Thế Kỷ 21 Và Tự Làm Giàu",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-30T07:00:17Z",
       "duration_seconds": 14446,
       "thumbnail_url": "https://i.ytimg.com/vi/Cj3yZjNdrcA/maxresdefault.jpg",
@@ -23547,7 +23995,7 @@
       "id": "AdHmkn47m1s",
       "title": "Chồng Giấu Tiền Mặc Con Gái Bệnh Nặng, Nào Ngờ Vợ Ký Hợp Đồng Cưới Tổng Tài Khiến Anh Hối Hận Muộn",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-30T02:00:26Z",
       "duration_seconds": 7798,
       "thumbnail_url": "https://i.ytimg.com/vi/AdHmkn47m1s/maxresdefault.jpg",
@@ -23561,7 +24009,7 @@
       "id": "WPzg2z9NVps",
       "title": "Trọng Sinh Về Năm 2013, Anh Ngăn Họ Hàng Cướp Tiền Đền Bù Và Giúp Cha Mẹ Đổi Đời Thật Ngoạn Mục",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-29T22:00:25Z",
       "duration_seconds": 11989,
       "thumbnail_url": "https://i.ytimg.com/vi/WPzg2z9NVps/maxresdefault.jpg",
@@ -24625,7 +25073,7 @@
       "id": "vn0mk5s_S-s",
       "title": "Nữ Thiết Kế Bế Con Gái Đến Giao Cho Tổng Tài, Nào Ngờ Anh Phát Hiện Mình Đã Làm Cha Suốt 5 Năm Trời",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-28T04:00:01Z",
       "duration_seconds": 3945,
       "thumbnail_url": "https://i.ytimg.com/vi/vn0mk5s_S-s/maxresdefault.jpg",
@@ -24737,7 +25185,7 @@
       "id": "Zga7VEIV_r4",
       "title": "Mẹ Ngồi Tù Oan 6 Năm Vì Con Dâu, Ngày Trở Về Bị Con Trai Ruột Chối Bỏ, Nào Ngờ Tổng Tài Đến Báo Ân",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-28T02:00:06Z",
       "duration_seconds": 7981,
       "thumbnail_url": "https://i.ytimg.com/vi/Zga7VEIV_r4/maxresdefault.jpg",
@@ -24751,7 +25199,7 @@
       "id": "DbqXY76FIlQ",
       "title": "Sếp Sa Thải Anh Ngay Ngày Ký Hợp Đồng 28 Tỷ, Nào Ngờ Đối Tác Tuyên Bố Không Có Anh Sẽ Hủy Cả Dự Án",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-28T00:00:32Z",
       "duration_seconds": 5287,
       "thumbnail_url": "https://i.ytimg.com/vi/DbqXY76FIlQ/maxresdefault.jpg",
@@ -25046,7 +25494,7 @@
       "id": "4tl2gEUhqvI",
       "title": "Bị Nhà Gái Đòi 2 Triệu Tệ Tiền Cưới, Chàng Trai Nghèo Bỗng Nghe Được Đồ Cổ Nói Và Đổi Đời Ngoạn Mục",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-27T07:00:03Z",
       "duration_seconds": 15767,
       "thumbnail_url": "https://i.ytimg.com/vi/4tl2gEUhqvI/maxresdefault.jpg",
@@ -25228,7 +25676,7 @@
       "id": "y7WYgOMj_XI",
       "title": "Bị Chồng Đuổi Khỏi Tiệc Thọ, Nữ Tổng Tài Giấu Thân Phận Rút 300 Triệu Tệ Khiến Nhà Chồng Sụp Đổ",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-27T00:00:18Z",
       "duration_seconds": 6547,
       "thumbnail_url": "https://i.ytimg.com/vi/y7WYgOMj_XI/maxresdefault.jpg",
@@ -25915,7 +26363,7 @@
       "id": "ngkcnowZdNo",
       "title": "Vợ Phát Hiện Chồng Qua Lại Với Tình Cũ, Cô Đòi Ly Hôn Nhưng Tổng Tài Đòi Một Tỷ Mới Chịu Buông Tay",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-25T11:00:27Z",
       "duration_seconds": 15378,
       "thumbnail_url": "https://i.ytimg.com/vi/ngkcnowZdNo/maxresdefault.jpg",
@@ -26967,7 +27415,7 @@
       "id": "q24qbHkPgAs",
       "title": "Tổng Tài Về Nhà Thấy Giúp Việc Đánh Vợ Mang Thai, Anh Điều Tra Khiến Mẹ Ruột Và Cả Gia Tộc Trả Giá",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-23T12:00:21Z",
       "duration_seconds": 4375,
       "thumbnail_url": "https://i.ytimg.com/vi/q24qbHkPgAs/maxresdefault.jpg",
@@ -27359,7 +27807,7 @@
       "id": "iZf2WaNEfL0",
       "title": "Chồng Bỏ Đại Học Đi Làm Nuôi Vợ Học Thạc Sĩ, Nào Ngờ Ngày Tốt Nghiệp Cô Đòi Ly Hôn Vì Chê Anh Nghèo",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-23T01:00:25Z",
       "duration_seconds": 7256,
       "thumbnail_url": "https://i.ytimg.com/vi/iZf2WaNEfL0/maxresdefault.jpg",
@@ -27709,7 +28157,7 @@
       "id": "zh10CkFZo50",
       "title": "Ông Lão Ăn Mặc Rách Rưới Bị Đuổi Khỏi Showroom Xe Sang, Nào Ngờ Con Trai Là Tổng Tài Tập Đoàn Lớn",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-22T01:00:24Z",
       "duration_seconds": 7772,
       "thumbnail_url": "https://i.ytimg.com/vi/zh10CkFZo50/maxresdefault.jpg",
@@ -28520,7 +28968,7 @@
       "id": "9-vDHzI1SnA",
       "title": "Tổng Tài Trăm Tỷ Giả Làm Ăn Mày Đi Tìm Vị Hôn Thê Sau 15 Năm, Bị Cả Nhà Khinh Nhưng Cô Vẫn Chọn Anh",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-20T11:00:03Z",
       "duration_seconds": 4410,
       "thumbnail_url": "https://i.ytimg.com/vi/9-vDHzI1SnA/maxresdefault.jpg",
@@ -29151,7 +29599,7 @@
       "id": "THcs1caf4ks",
       "title": "Bố Trao Cả Chuỗi Nhà Hàng Cho Em Trai, Cô Dẫn Chồng Từ Chức Khiến Gia Đình Lao Đao Vì Mất Bí Quyết",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-19T09:00:10Z",
       "duration_seconds": 5339,
       "thumbnail_url": "https://i.ytimg.com/vi/THcs1caf4ks/maxresdefault.jpg",
@@ -29179,7 +29627,7 @@
       "id": "Ji9XVo8zY-M",
       "title": "Mẹ Chồng Ép Nộp Thẻ Lương, Nàng Dâu Giả Thất Nghiệp Rồi Tung Đơn Nghỉ Việc Khiến Bà Hoảng Hốt Ngay",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-19T08:00:39Z",
       "duration_seconds": 4835,
       "thumbnail_url": "https://i.ytimg.com/vi/Ji9XVo8zY-M/maxresdefault.jpg",
@@ -29235,7 +29683,7 @@
       "id": "GjlBXJuZvz4",
       "title": "Mẹ Ruột Sai Giúp Việc Hành Hạ Con Dâu Suốt 7 Năm, Tổng Tài Phát Hiện Bí Mật Động Trời Khi Vợ Có Bầu",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-19T05:00:01Z",
       "duration_seconds": 5216,
       "thumbnail_url": "https://i.ytimg.com/vi/GjlBXJuZvz4/maxresdefault.jpg",
@@ -29305,7 +29753,7 @@
       "id": "qfK5VF62LUE",
       "title": "Bị Vợ Vu Oan Trộm Đồ Rồi Đuổi Khỏi Nhà, Chàng Rể Lộ Thân Phận Thiếu Chủ Khiến Cô Hối Hận Muộn Màng",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-19T03:00:05Z",
       "duration_seconds": 3620,
       "thumbnail_url": "https://i.ytimg.com/vi/qfK5VF62LUE/maxresdefault.jpg",
@@ -29543,7 +29991,7 @@
       "id": "1vNchxD5wfI",
       "title": "Mẹ Chồng Chiếm Nhà Con Dâu, Tháo Giường Cháu Gái Nào Ngờ Cô Đòi Lại Nhà Khiến Cả Họ Bị Kiện Ra Tòa",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-18T08:00:08Z",
       "duration_seconds": 5900,
       "thumbnail_url": "https://i.ytimg.com/vi/1vNchxD5wfI/maxresdefault.jpg",
@@ -29683,7 +30131,7 @@
       "id": "xWlsB0qupVI",
       "title": "Chồng Ép Vợ Nhường Phòng Ngủ Cho Tám Người Nhà Chị Gái, Nào Ngờ Cô Bỏ Đi Khiến Cả Nhà Hỗn Loạn",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-18T03:00:00Z",
       "duration_seconds": 5126,
       "thumbnail_url": "https://i.ytimg.com/vi/xWlsB0qupVI/maxresdefault.jpg",
@@ -29781,7 +30229,7 @@
       "id": "QTmaQiH2J-c",
       "title": "Cô Gái Đến Chăm Chó Cho Tổng Tài Ngồi Xe Lăn,Nào Ngờ Giúp Anh Đứng Dậy Khiến Cả Gia Tộc Phải Sững Sờ",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-17T13:00:02Z",
       "duration_seconds": 4550,
       "thumbnail_url": "https://i.ytimg.com/vi/QTmaQiH2J-c/maxresdefault.jpg",
@@ -30243,7 +30691,7 @@
       "id": "uxMMRSaD6t8",
       "title": "Nhà Chồng Bắt Cô Phục Vụ Chị Gái Ở Cữ, Nào Ngờ Cô Nghỉ Phép Ba Tháng Để Họ Tự Chịu Hậu Quả Cay Đắng",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-17T01:00:38Z",
       "duration_seconds": 5397,
       "thumbnail_url": "https://i.ytimg.com/vi/uxMMRSaD6t8/maxresdefault.jpg",
@@ -30285,7 +30733,7 @@
       "id": "c1o0ILpuoiQ",
       "title": "Bốn Đứa Trẻ Thiên Tài Bí Mật Trốn Xuống Núi Tìm Cha, Nào Ngờ Bố Ruột Là Tổng Tài Giàu Có Khét Tiếng",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-16T23:00:13Z",
       "duration_seconds": 5715,
       "thumbnail_url": "https://i.ytimg.com/vi/c1o0ILpuoiQ/maxresdefault.jpg",
@@ -30607,7 +31055,7 @@
       "id": "OQWt3mL9mps",
       "title": "Chồng Bắt Vợ Tự Đi Taxi Để Tình Đầu Ngồi Xe, Ai Ngờ Cô Là Chủ Nhà Và Đại Tiểu Thư Tài Phiệt Giàu Có",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-16T04:00:22Z",
       "duration_seconds": 6032,
       "thumbnail_url": "https://i.ytimg.com/vi/OQWt3mL9mps/maxresdefault.jpg",
@@ -31701,7 +32149,7 @@
       "id": "7oxOCCect6c",
       "title": "Trọng Sinh Về Năm 2014, Chàng Trai Đội Sổ Được Hoa Khôi Tỏ Tình Rồi Quyết Lật Ngược Số Phận",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-13T13:00:31Z",
       "duration_seconds": 7565,
       "thumbnail_url": "https://i.ytimg.com/vi/7oxOCCect6c/maxresdefault.jpg",
@@ -31953,7 +32401,7 @@
       "id": "7nuOGdTzkaE",
       "title": "Nữ Chủ Tịch Giả Nghèo Đi Tìm Con Trai Thất Lạc 25 Năm, Nào Ngờ Phát Hiện Anh Đang Bị Ức Hiếp",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-13T04:00:13Z",
       "duration_seconds": 5114,
       "thumbnail_url": "https://i.ytimg.com/vi/7nuOGdTzkaE/maxresdefault.jpg",
@@ -34717,7 +35165,7 @@
       "id": "GCyvuwSh1N4",
       "title": "Nữ Chủ Tịch Giả Làm Lao Công Đi Xem Mắt, Chỉ Ông Bán Cá Không Chê Rồi Bất Ngờ Được Cô Cưới",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-06T03:00:03Z",
       "duration_seconds": 7511,
       "thumbnail_url": "https://i.ytimg.com/vi/GCyvuwSh1N4/maxresdefault.jpg",
@@ -35081,7 +35529,7 @@
       "id": "XLgT96EeoYY",
       "title": "Tổng tài giả nghèo làm ăn mày thử lòng người đời, ai ngờ cô gái quê không chê còn lấy anh làm Chồng",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-10-05T12:00:21Z",
       "duration_seconds": 5558,
       "thumbnail_url": "https://i.ytimg.com/vi/XLgT96EeoYY/maxresdefault.jpg",
@@ -36793,7 +37241,7 @@
       "id": "o0F7KrUZL-M",
       "title": "Mẹ Biệt Tích 13 Năm Vì Dự Án Quốc Gia, Ngày Trở Về Mới Biết Các Con Đều Thành Doanh Nhân Thành Đạt",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-09-29T23:00:02Z",
       "duration_seconds": 8895,
       "thumbnail_url": "https://i.ytimg.com/vi/o0F7KrUZL-M/maxresdefault.jpg",
@@ -37087,7 +37535,7 @@
       "id": "1WriA7zsc0Q",
       "title": "Xin Làm Bảo Vệ Quèn, Anh Cứu Nữ Tổng Tài Rồi Lộ Thân Phận Diêm Vương Khiến Cả Công Ty Sững Sờ!",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-09-28T23:00:15Z",
       "duration_seconds": 20321,
       "thumbnail_url": "https://i.ytimg.com/vi/1WriA7zsc0Q/maxresdefault.jpg",
@@ -37734,7 +38182,7 @@
       "id": "pOaXHFPvBp4",
       "title": "Vợ Mới Đuổi Bà Nội Ra Khỏi Nhà, Cháu Trai Còn Bênh Vợ, Nào Ngờ Biệt Thự Và Gia Sản Đều Là Của Bà",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-09-26T05:00:13Z",
       "duration_seconds": 7636,
       "thumbnail_url": "https://i.ytimg.com/vi/pOaXHFPvBp4/maxresdefault.jpg",
@@ -37972,7 +38420,7 @@
       "id": "h9-CCfpn8Lo",
       "title": "Cả Nhà Chồng Bị Họ Hàng Ức Hiếp 20 Năm, Nào Ngờ Cưới Được Nàng Dâu Bá Đạo Khiến Cả Họ Khiếp Sợ",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-09-25T07:00:13Z",
       "duration_seconds": 5345,
       "thumbnail_url": "https://i.ytimg.com/vi/h9-CCfpn8Lo/maxresdefault.jpg",
@@ -40548,7 +40996,7 @@
       "id": "mJ12E0LyFNI",
       "title": "Ra Mắt Bị Nhà Gái Khinh Nghèo,anh bất ngờ thức tỉnh hệ thống, từ tay trắng khiến Tất Cả Phải Cúi Đầu",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-09-17T07:00:27Z",
       "duration_seconds": 4243,
       "thumbnail_url": "https://i.ytimg.com/vi/mJ12E0LyFNI/maxresdefault.jpg",
@@ -40832,20 +41280,6 @@
       "published_at": "2026-09-16T10:00:36Z",
       "duration_seconds": 8437,
       "thumbnail_url": "https://i.ytimg.com/vi/EHJ_7Sz9DHU/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
-      ]
-    },
-    {
-      "id": "YPldFlu2Erw",
-      "title": "Cô gái trẻ 25 Tuổi Tuyệt Vọng Tìm Đến Cái Chết, cô lên Đông Bắc, nào ngờ được người lạ Nhận Làm Con",
-      "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
-      "published_at": "2026-09-16T10:00:27Z",
-      "duration_seconds": 7988,
-      "thumbnail_url": "https://i.ytimg.com/vi/YPldFlu2Erw/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
@@ -43334,7 +43768,7 @@
       "id": "0HN7JF1qDks",
       "title": "Cha mẹ tìm lại con gái ruột nhưng vẫn cưng thiên kim giả,ai ngờ nàng vừa nhìn đã biết cả nhà gặp họa",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-09-09T02:00:24Z",
       "duration_seconds": 6718,
       "thumbnail_url": "https://i.ytimg.com/vi/0HN7JF1qDks/maxresdefault.jpg",
@@ -46512,7 +46946,7 @@
       "id": "EXzdBRhGYSg",
       "title": "Nữ tổng tài cưới chú lao công bị con cái ruồng bỏ, nào ngờ thân phận thật khiến tất cả cúi đầu",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-08-28T01:00:20Z",
       "duration_seconds": 5137,
       "thumbnail_url": "https://i.ytimg.com/vi/EXzdBRhGYSg/maxresdefault.jpg",
@@ -46778,7 +47212,7 @@
       "id": "Omi9J1uhno4",
       "title": "Tổng tài tưởng vợ chỉ dọa ly hôn, nào ngờ cô bỏ cả tài sản lẫn chức vụ khiến anh chỉ biết sợ mất cô",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-08-26T02:00:36Z",
       "duration_seconds": 3700,
       "thumbnail_url": "https://i.ytimg.com/vi/Omi9J1uhno4/maxresdefault.jpg",
@@ -46932,7 +47366,7 @@
       "id": "0_ZvsxpZ45w",
       "title": "Tỉnh dậy thành cô vợ béo xấu xí, nàng ngày đêm chữa chân cho chồng rồi được anh yêu hết mực",
       "channel": "drama9",
-      "channel_title": "Triệu Vy Review",
+      "channel_title": "Jake Sully ",
       "published_at": "2026-08-25T00:00:30Z",
       "duration_seconds": 7658,
       "thumbnail_url": "https://i.ytimg.com/vi/0_ZvsxpZ45w/maxresdefault.jpg",
@@ -74718,6 +75152,34 @@
       "published_at": "2025-09-21T07:30:50Z",
       "duration_seconds": 1388,
       "thumbnail_url": "https://i.ytimg.com/vi/NZjPcBmMy6I/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "fHKe-FB5iT4",
+      "title": "Hệ Thống Thất Đức, Kiếm Tu Chứng Đạo | Tập 1-10 | tại hạ Lệ Phi Dũng",
+      "channel": "movies7",
+      "channel_title": "tại hạ Lệ Phi Dũng",
+      "published_at": "2025-09-21T04:00:59Z",
+      "duration_seconds": 3367,
+      "thumbnail_url": "https://i.ytimg.com/vi/fHKe-FB5iT4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "bmCDfovcIZo",
+      "title": "Xuyên Không Dị Giới Ta Có Hệ Thống Hoàn Trả | Tập 21,22,23,24,25,26 | tại hạ Lệ Phi Dũng",
+      "channel": "movies7",
+      "channel_title": "tại hạ Lệ Phi Dũng",
+      "published_at": "2025-09-20T23:06:00Z",
+      "duration_seconds": 1602,
+      "thumbnail_url": "https://i.ytimg.com/vi/bmCDfovcIZo/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
