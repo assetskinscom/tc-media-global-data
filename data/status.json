@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-15T16:37:02Z",
-  "last_full_refresh_at": "2026-12-11T14:38:13Z",
+  "last_success_at": "2026-12-16T07:56:23Z",
+  "last_full_refresh_at": "2026-12-16T07:56:23Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 3355,
-    "drama": 2042,
+    "cartoon": 3372,
+    "drama": 2045,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 3355
+    "movies": 3372
   },
   "source_counts": {
     "music": 575,
-    "movies": 320,
+    "movies": 326,
     "movies2": 173,
     "movies3": 26,
     "movies4": 53,
-    "movies5": 785,
+    "movies5": 793,
     "movies6": 654,
     "movies7": 600,
     "movies8": 559,
-    "movies9": 210,
-    "drama": 140,
-    "drama2": 318,
+    "movies9": 213,
+    "drama": 141,
+    "drama2": 317,
     "drama3": 147,
     "drama4": 335,
-    "drama5": 344,
+    "drama5": 345,
     "drama6": 224,
-    "drama7": 300,
+    "drama7": 298,
     "drama8": 343,
-    "drama9": 54
+    "drama9": 58
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 320,
+      "video_count": 326,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 785,
+      "video_count": 793,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,21 +90,21 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 210,
+      "video_count": 213,
       "sync_status": "ok",
       "error": ""
     },
     "drama": {
       "handle": "@nangngotdrama",
-      "video_count": 140,
+      "video_count": 141,
       "sync_status": "ok",
       "error": ""
     },
     "drama2": {
       "handle": "@SoraDub28",
-      "video_count": 318,
-      "sync_status": "error",
-      "error": "Could not resolve YouTube handle: @SoraDub28"
+      "video_count": 317,
+      "sync_status": "ok",
+      "error": ""
     },
     "drama3": {
       "handle": "@PHC-q3q",
@@ -120,7 +120,7 @@
     },
     "drama5": {
       "handle": "@ccapsayhi",
-      "video_count": 344,
+      "video_count": 345,
       "sync_status": "ok",
       "error": ""
     },
@@ -132,7 +132,7 @@
     },
     "drama7": {
       "handle": "@nghienhoangu",
-      "video_count": 300,
+      "video_count": 298,
       "sync_status": "ok",
       "error": ""
     },
@@ -144,7 +144,7 @@
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 54,
+      "video_count": 58,
       "sync_status": "ok",
       "error": ""
     }
