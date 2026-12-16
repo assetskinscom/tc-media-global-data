@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T07:56:23Z",
+  "generated_at": "2026-12-16T18:50:21Z",
   "last_full_refresh_at": "2026-12-16T07:56:23Z",
   "channels": {
     "music": {
@@ -148,6 +148,496 @@
     }
   },
   "videos": [
+    {
+      "id": "Ca0Sd04Ovkc",
+      "title": "A Poor Security Guard Feeds an Old Man, Gains Divine Eyes and Finds Antiques Worth Millions of Yuan",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-16T18:00:08Z",
+      "duration_seconds": 6732,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ca0Sd04Ovkc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "LCu0Gbm1-vU",
+      "title": "6 GIỜ 27 | Mạt Thế Biến Thành Tang Thi, Ta Thức Tỉnh Hệ Thống Thôn Phệ, Thống Ngự Đại Quân!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T15:00:30Z",
+      "duration_seconds": 23252,
+      "thumbnail_url": "https://i.ytimg.com/vi/LCu0Gbm1-vU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "NSIMH8FsQas",
+      "title": "A Poor Man Uses His Divine Eyes to Find Imperial Jade Worth 60 Million Yuan Inside a 200-Yuan Rock",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-16T15:00:25Z",
+      "duration_seconds": 6337,
+      "thumbnail_url": "https://i.ytimg.com/vi/NSIMH8FsQas/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "VyXORBK1B0s",
+      "title": "14 GIỜ 42 THỎA MÃN | Xuyên Không Cao Võ, Ta Nằm Chơi Mà Công Pháp Tự Động Đột Phá!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T14:00:17Z",
+      "duration_seconds": 52978,
+      "thumbnail_url": "https://i.ytimg.com/vi/VyXORBK1B0s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "mDVHOnMGheo",
+      "title": "Bạo quân vi hành nhặt cô bé ăn mày về nuôi, nào ngờ là Thần Tài nhỏ giúp đổi vận cả giang sơn!",
+      "channel": "drama7",
+      "channel_title": "Nghiện Hoa Ngữ",
+      "published_at": "2026-12-16T13:11:56Z",
+      "duration_seconds": 7268,
+      "thumbnail_url": "https://i.ytimg.com/vi/mDVHOnMGheo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "mOjcO7kf_XM",
+      "title": "NỘ LÔI TRẢM YÊU | FULL TẬP 1–15 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-16T13:00:34Z",
+      "duration_seconds": 2216,
+      "thumbnail_url": "https://i.ytimg.com/vi/mOjcO7kf_XM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "i5sHK-f6Prw",
+      "title": "11 GIỜ 08 THỎA MÃN | Bị Người Thân Đưa Đi Thí Nghiệm, Nữ Chính Trọng Sinh Tích Trữ Vật Tư Xưng Vương",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T13:00:34Z",
+      "duration_seconds": 40125,
+      "thumbnail_url": "https://i.ytimg.com/vi/i5sHK-f6Prw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "GVJRdWZv_bY",
+      "title": "4 GIỜ | Thần Hào Tu Tiên - Xuyên Làm Tạp Dịch Tông Môn - Hệ Thống Càng Tiêu Linh Thạch Càng Mạnh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T12:20:35Z",
+      "duration_seconds": 13714,
+      "thumbnail_url": "https://i.ytimg.com/vi/GVJRdWZv_bY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "0wN0lPoCncs",
+      "title": "11 GIỜ 04 THỎA MÃN | Cực Hàn Mạt Thế, Ta Dung Hợp Vạn Vật, Sửa Đổi Cái Giá Thức Tỉnh Dị Năng!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T12:00:12Z",
+      "duration_seconds": 39885,
+      "thumbnail_url": "https://i.ytimg.com/vi/0wN0lPoCncs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "d9dhvVOXiJo",
+      "title": "PHẦN 6 - TẬP 5 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T11:15:09Z",
+      "duration_seconds": 1900,
+      "thumbnail_url": "https://i.ytimg.com/vi/d9dhvVOXiJo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "cylhCrkyQmk",
+      "title": "Chàng nghèo sắp chết cưới ba vợ, họ đều là con gái tỷ phú — một đêm khỏi bệnh,thành người giàu nhất!",
+      "channel": "drama3",
+      "channel_title": "Drama Huyết Chiến",
+      "published_at": "2026-12-16T11:00:38Z",
+      "duration_seconds": 7959,
+      "thumbnail_url": "https://i.ytimg.com/vi/cylhCrkyQmk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "dDEiKJYoDLQ",
+      "title": "6 GIỜ 40 | Streamer Nghèo Thức Tỉnh Hệ Thống, Livestream Gặp Giao Long Khám Phá Thần Thoại!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T11:00:17Z",
+      "duration_seconds": 24021,
+      "thumbnail_url": "https://i.ytimg.com/vi/dDEiKJYoDLQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "wWYNQRyWgxQ",
+      "title": "💕Cứu bà cụ giàu, cô bị gả cho CEO lạnh lùng, hôn nhân hợp đồng hóa ngọt ngào, còn mang thai ba bé!",
+      "channel": "drama8",
+      "channel_title": "Nhà Hát Drama Alice",
+      "published_at": "2026-12-16T11:00:16Z",
+      "duration_seconds": 8399,
+      "thumbnail_url": "https://i.ytimg.com/vi/wWYNQRyWgxQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "igcRa95r36w",
+      "title": "DỊ ĐOAN SÁNG THẾ | FULL TẬP 1-21  | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-16T11:00:04Z",
+      "duration_seconds": 6931,
+      "thumbnail_url": "https://i.ytimg.com/vi/igcRa95r36w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "UdYIVep0dGU",
+      "title": "P1-2 | 14,5 GIỜ Thỏa Mãn | Vô Hạn Mana - Cứ Ngỡ Thuộc Tính F Nào Ngờ Là Cấp Thần SSS Mana Vô Hạn",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T10:30:14Z",
+      "duration_seconds": 51782,
+      "thumbnail_url": "https://i.ytimg.com/vi/UdYIVep0dGU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "BfIrCLXXiow",
+      "title": "Vì sinh ba con gái mà bị ép ly dị, không ngờ các con là Thần Tài, giúp cô đạt đỉnh cao cuộc đời.",
+      "channel": "drama4",
+      "channel_title": "Câu Chuyện Tình Yêu",
+      "published_at": "2026-12-16T10:00:39Z",
+      "duration_seconds": 4900,
+      "thumbnail_url": "https://i.ytimg.com/vi/BfIrCLXXiow/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "9wtaf5LxnQI",
+      "title": "21 GIỜ 06 THỎA MÃN | Xuyên Không Thành Thiếu Gia Ăn Chơi, Hệ Thống Ban Kim Chung Trạo Mãn Cấp!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T10:00:20Z",
+      "duration_seconds": 76002,
+      "thumbnail_url": "https://i.ytimg.com/vi/9wtaf5LxnQI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dBDplPtx_FM",
+      "title": "11,5 GIỜ THỎA MÃN | Phá Vỡ Thiên Mệnh - Thiếu Chủ Hủy Hôn - Kích Hoạt Gấp 1 Vạn Lần Thiên Phú",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T09:32:25Z",
+      "duration_seconds": 40374,
+      "thumbnail_url": "https://i.ytimg.com/vi/dBDplPtx_FM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "72jE36ya1u4",
+      "title": "8 GIỜ 51 | Toàn Dân Thức Tỉnh, Ta Sở Hữu Nghề Quay Thưởng Siêu Thần, Nhận Lợi Ích Gấp Trăm Lần!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T09:00:36Z",
+      "duration_seconds": 31916,
+      "thumbnail_url": "https://i.ytimg.com/vi/72jE36ya1u4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "th-QknorRr4",
+      "title": "CHÍ TỬ PHƯƠNG HƯU | FULL TẬP 1–11 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-16T09:00:17Z",
+      "duration_seconds": 2024,
+      "thumbnail_url": "https://i.ytimg.com/vi/th-QknorRr4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vOB8YHnv75k",
+      "title": "Phần 13: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:52:17Z",
+      "duration_seconds": 19887,
+      "thumbnail_url": "https://i.ytimg.com/vi/vOB8YHnv75k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "1LsBAPrCw-w",
+      "title": "Phần 11: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:52:12Z",
+      "duration_seconds": 19969,
+      "thumbnail_url": "https://i.ytimg.com/vi/1LsBAPrCw-w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "yPAy3XUVCkk",
+      "title": "Phần 10: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:52:05Z",
+      "duration_seconds": 19558,
+      "thumbnail_url": "https://i.ytimg.com/vi/yPAy3XUVCkk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "GCEsREzy2ls",
+      "title": "Phần 9: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:52:00Z",
+      "duration_seconds": 19735,
+      "thumbnail_url": "https://i.ytimg.com/vi/GCEsREzy2ls/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nPNTho9s50M",
+      "title": "Phần 8: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:55Z",
+      "duration_seconds": 19677,
+      "thumbnail_url": "https://i.ytimg.com/vi/nPNTho9s50M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "oWzZqgwIWqs",
+      "title": "Phần 7: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:49Z",
+      "duration_seconds": 19558,
+      "thumbnail_url": "https://i.ytimg.com/vi/oWzZqgwIWqs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "jN3QliKtiBY",
+      "title": "Phần 6: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:45Z",
+      "duration_seconds": 19512,
+      "thumbnail_url": "https://i.ytimg.com/vi/jN3QliKtiBY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "DfgY49E6S9I",
+      "title": "Phần 5: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:41Z",
+      "duration_seconds": 19685,
+      "thumbnail_url": "https://i.ytimg.com/vi/DfgY49E6S9I/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "5GGNh_5o78Y",
+      "title": "Phần 4: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:36Z",
+      "duration_seconds": 19967,
+      "thumbnail_url": "https://i.ytimg.com/vi/5GGNh_5o78Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Md2Hdlsm8GI",
+      "title": "Phần 3: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:30Z",
+      "duration_seconds": 19672,
+      "thumbnail_url": "https://i.ytimg.com/vi/Md2Hdlsm8GI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "s5FetxHo20Q",
+      "title": "Phần 2: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:25Z",
+      "duration_seconds": 20281,
+      "thumbnail_url": "https://i.ytimg.com/vi/s5FetxHo20Q/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7Uj9gfLl5QM",
+      "title": "Phần 1: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:51:18Z",
+      "duration_seconds": 23228,
+      "thumbnail_url": "https://i.ytimg.com/vi/7Uj9gfLl5QM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "CcS6TjhU4iM",
+      "title": "3,5 GIỜ | Vạn Pháp Quy Nhất Quyết - Thiếu Gia Phế Vật Nhờ Ngọc Thần Dung Hợp Mọi Công Pháp Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-16T08:48:12Z",
+      "duration_seconds": 12982,
+      "thumbnail_url": "https://i.ytimg.com/vi/CcS6TjhU4iM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "B26MFUKOeOU",
+      "title": "Phần 12: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-16T08:32:55Z",
+      "duration_seconds": 19954,
+      "thumbnail_url": "https://i.ytimg.com/vi/B26MFUKOeOU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "WPv8dKn1ckw",
+      "title": "6 GIỜ 19 | Thiếu Niên Thiên Tài Cơ Khí, Tu Luyện Siêu Phàm Bước Lên Con Đường Cơ Giáp!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-16T08:00:16Z",
+      "duration_seconds": 22789,
+      "thumbnail_url": "https://i.ytimg.com/vi/WPv8dKn1ckw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "YuXL1tgDLq0",
       "title": "3,5 GIỜ | Hắc Tiên Châu - Tạp Dịch Ngũ Linh Căn Cường Hóa Độc Đan Tu Thành Đại Đế",
@@ -19604,6 +20094,20 @@
       "kind": "regular",
       "categories": [
         "cartoon"
+      ]
+    },
+    {
+      "id": "mHyj6XIl7LU",
+      "title": "Full Version l Cô Vợ Nhỏ Được Vua Sói Nuôi Từ Bé l Sora Dub",
+      "channel": "drama2",
+      "channel_title": "Sora Dub",
+      "published_at": "2026-11-06T12:07:32Z",
+      "duration_seconds": 5677,
+      "thumbnail_url": "https://i.ytimg.com/vi/mHyj6XIl7LU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
       ]
     },
     {
