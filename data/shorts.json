@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-17T07:00:17Z",
+  "generated_at": "2026-12-17T14:58:56Z",
   "videos": [
+    {
+      "id": "LYgYx6wCpnA",
+      "title": "Một Sắc Áo, Một Khúc Rumba",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-17T13:48:26Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/LYgYx6wCpnA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "KX2T-AsDKJs",
+      "title": "Sinh Nhật Trong Đèn Disco",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-17T11:56:14Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/KX2T-AsDKJs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "FC6BhUznGDQ",
+      "title": "Đợi Respawn Giữa Thành Phố",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-17T11:45:35Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/FC6BhUznGDQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
     {
       "id": "_n1pbxi8geI",
       "title": "心窗的一盞光 (Official)",

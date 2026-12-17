@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-17T07:00:17Z",
-  "last_full_refresh_at": "2026-12-16T07:56:23Z",
+  "last_success_at": "2026-12-17T14:58:56Z",
+  "last_full_refresh_at": "2026-12-17T14:58:56Z",
   "video_counts": {
-    "music": 222,
+    "music": 227,
     "edm": 38,
-    "shorts": 353,
-    "cartoon": 3416,
-    "drama": 2055,
-    "music_shorts": 353,
+    "shorts": 356,
+    "cartoon": 3400,
+    "drama": 2058,
+    "music_shorts": 356,
     "music_long": 38,
-    "movies": 3416
+    "movies": 3400
   },
   "source_counts": {
-    "music": 575,
+    "music": 583,
     "movies": 337,
     "movies2": 173,
     "movies3": 39,
     "movies4": 53,
-    "movies5": 806,
+    "movies5": 815,
     "movies6": 654,
-    "movies7": 600,
+    "movies7": 575,
     "movies8": 559,
     "movies9": 220,
     "drama": 141,
     "drama2": 318,
-    "drama3": 148,
+    "drama3": 149,
     "drama4": 336,
     "drama5": 346,
     "drama6": 224,
-    "drama7": 299,
-    "drama8": 344,
+    "drama7": 300,
+    "drama8": 345,
     "drama9": 62
   },
   "sources": {
     "music": {
       "handle": "@TCMusicGlobal",
-      "video_count": 575,
+      "video_count": 583,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 806,
+      "video_count": 815,
       "sync_status": "ok",
       "error": ""
     },
@@ -78,7 +78,7 @@
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 600,
+      "video_count": 575,
       "sync_status": "ok",
       "error": ""
     },
@@ -108,7 +108,7 @@
     },
     "drama3": {
       "handle": "@PHC-q3q",
-      "video_count": 148,
+      "video_count": 149,
       "sync_status": "ok",
       "error": ""
     },
@@ -132,13 +132,13 @@
     },
     "drama7": {
       "handle": "@nghienhoangu",
-      "video_count": 299,
+      "video_count": 300,
       "sync_status": "ok",
       "error": ""
     },
     "drama8": {
       "handle": "@SignLanguageoumei7",
-      "video_count": 344,
+      "video_count": 345,
       "sync_status": "ok",
       "error": ""
     },
