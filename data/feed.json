@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T14:58:56Z",
+  "generated_at": "2026-12-17T19:40:46Z",
   "last_full_refresh_at": "2026-12-17T14:58:56Z",
   "channels": {
     "music": {
@@ -148,6 +148,48 @@
     }
   },
   "videos": [
+    {
+      "id": "lqBb764zAtI",
+      "title": "Phần 14: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-17T18:44:57Z",
+      "duration_seconds": 19516,
+      "thumbnail_url": "https://i.ytimg.com/vi/lqBb764zAtI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "CongjvC2co8",
+      "title": "A Man Awakens Divine Eyes Through an Ancient Bronze Mirror and Discovers Treasures Worth Millions",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-17T17:00:03Z",
+      "duration_seconds": 5728,
+      "thumbnail_url": "https://i.ytimg.com/vi/CongjvC2co8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "Nh71bnWwDrU",
+      "title": "5 GIỜ 48 | Xuyên Vào Quy Tắc Quái Đàm, Ta Dùng Đa Nhân Cách Phát Huy Thiên Phú Cấp SS!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-17T15:00:10Z",
+      "duration_seconds": 20913,
+      "thumbnail_url": "https://i.ytimg.com/vi/Nh71bnWwDrU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "c0fPd86YDH8",
       "title": "Neon Nieuw Begin — 5 energieke EDM-tracks uit Nederland",
@@ -1074,7 +1116,7 @@
     },
     {
       "id": "vOB8YHnv75k",
-      "title": "Phần 13: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 13: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:52:17Z",
@@ -1088,7 +1130,7 @@
     },
     {
       "id": "1LsBAPrCw-w",
-      "title": "Phần 11: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 11: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:52:12Z",
@@ -1102,7 +1144,7 @@
     },
     {
       "id": "yPAy3XUVCkk",
-      "title": "Phần 10: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 10: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:52:05Z",
@@ -1116,7 +1158,7 @@
     },
     {
       "id": "GCEsREzy2ls",
-      "title": "Phần 9: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 9: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:52:00Z",
@@ -1130,7 +1172,7 @@
     },
     {
       "id": "nPNTho9s50M",
-      "title": "Phần 8: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 8: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:55Z",
@@ -1144,7 +1186,7 @@
     },
     {
       "id": "oWzZqgwIWqs",
-      "title": "Phần 7: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 7: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:49Z",
@@ -1158,7 +1200,7 @@
     },
     {
       "id": "jN3QliKtiBY",
-      "title": "Phần 6: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 6: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:45Z",
@@ -1172,7 +1214,7 @@
     },
     {
       "id": "DfgY49E6S9I",
-      "title": "Phần 5: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 5: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:41Z",
@@ -1186,7 +1228,7 @@
     },
     {
       "id": "5GGNh_5o78Y",
-      "title": "Phần 4: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 4: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:36Z",
@@ -1200,7 +1242,7 @@
     },
     {
       "id": "Md2Hdlsm8GI",
-      "title": "Phần 3: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 3: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:30Z",
@@ -1214,7 +1256,7 @@
     },
     {
       "id": "s5FetxHo20Q",
-      "title": "Phần 2: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 2: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:25Z",
@@ -1228,7 +1270,7 @@
     },
     {
       "id": "7Uj9gfLl5QM",
-      "title": "Phần 1: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 1: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:51:18Z",
@@ -1256,7 +1298,7 @@
     },
     {
       "id": "B26MFUKOeOU",
-      "title": "Phần 12: Audio Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 12: Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:32:55Z",
