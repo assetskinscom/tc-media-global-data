@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T18:50:21Z",
+  "generated_at": "2026-12-17T00:50:43Z",
   "last_full_refresh_at": "2026-12-16T07:56:23Z",
   "channels": {
     "music": {
@@ -148,6 +148,20 @@
     }
   },
   "videos": [
+    {
+      "id": "ZxcUT59S0FY",
+      "title": "A Poor Apprentice Awakens Divine Eyes and Turns 150 Yuan into 350,000 Yuan with a Rare Ming Antique",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-16T22:00:27Z",
+      "duration_seconds": 5939,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZxcUT59S0FY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "Ca0Sd04Ovkc",
       "title": "A Poor Security Guard Feeds an Old Man, Gains Divine Eyes and Finds Antiques Worth Millions of Yuan",
