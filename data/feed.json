@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:40:46Z",
+  "generated_at": "2026-12-17T23:28:45Z",
   "last_full_refresh_at": "2026-12-17T14:58:56Z",
   "channels": {
     "music": {
@@ -149,6 +149,34 @@
   },
   "videos": [
     {
+      "id": "kl7RsPIai4o",
+      "title": "SS2 | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-17T23:00:01Z",
+      "duration_seconds": 9716,
+      "thumbnail_url": "https://i.ytimg.com/vi/kl7RsPIai4o/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "uQfT7RsGBzM",
+      "title": "Phần 15: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
+      "channel": "movies3",
+      "channel_title": "Lão Lục Tu Tiên",
+      "published_at": "2026-12-17T20:38:41Z",
+      "duration_seconds": 19702,
+      "thumbnail_url": "https://i.ytimg.com/vi/uQfT7RsGBzM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
       "id": "lqBb764zAtI",
       "title": "Phần 14: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
@@ -280,7 +308,7 @@
       "channel": "drama7",
       "channel_title": "Nghiện Hoa Ngữ",
       "published_at": "2026-12-17T13:00:59Z",
-      "duration_seconds": 6806,
+      "duration_seconds": 6746,
       "thumbnail_url": "https://i.ytimg.com/vi/9NYtQCVmaBA/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
@@ -1298,7 +1326,7 @@
     },
     {
       "id": "B26MFUKOeOU",
-      "title": "Phần 12: Sơn Hải Tàng Khư - Vô Nhãn Tu Tiên",
+      "title": "Phần 12: Sơn Hải Tàng Khư - Vô Nhãn Khuy Thiên",
       "channel": "movies3",
       "channel_title": "Lão Lục Tu Tiên",
       "published_at": "2026-12-16T08:32:55Z",
