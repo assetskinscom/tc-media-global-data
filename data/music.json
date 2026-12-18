@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-18T11:04:29Z",
+  "generated_at": "2026-12-18T17:35:27Z",
   "videos": [
+    {
+      "id": "ZGecyI3jnYI",
+      "title": "อิสระในจังหวะ — 5 เพลง EDM พลังสูงจากไทย",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T14:12:29Z",
+      "duration_seconds": 885,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZGecyI3jnYI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "JHqKy1bMN48",
+      "title": "Giữa Hội, Tôi Lạc Bước — Bài Lo-fi Buồn Parody Gốc | Official Lyrics",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-18T12:05:12Z",
+      "duration_seconds": 240,
+      "thumbnail_url": "https://i.ytimg.com/vi/JHqKy1bMN48/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
     {
       "id": "HbbLf-Tk0GM",
       "title": "朝へ咲く灯 — 新しい朝へ踏み出すポップバラード / オリジナル楽曲",
