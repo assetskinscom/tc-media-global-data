@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T01:07:14Z",
+  "generated_at": "2026-12-19T07:40:17Z",
   "last_full_refresh_at": "2026-12-18T17:35:27Z",
   "channels": {
     "music": {
@@ -148,6 +148,399 @@
     }
   },
   "videos": [
+    {
+      "id": "ILA3L8cZzEg",
+      "title": "9 GIỜ 58 | Trọng Sinh Trước Thiên Tai, Cha Mẹ Giàu Có Giúp Ta Tích Trữ Vật Tư, Xây Dựng Căn Cứ",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T07:00:01Z",
+      "duration_seconds": 35942,
+      "thumbnail_url": "https://i.ytimg.com/vi/ILA3L8cZzEg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "N8HYHPIHM7M",
+      "title": "9 GIỜ THỎA MÃN | Quỷ Tiên - Từ Phế Vật Ta Dùng Thọ Nguyên Trảm Thần",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T06:30:35Z",
+      "duration_seconds": 32311,
+      "thumbnail_url": "https://i.ytimg.com/vi/N8HYHPIHM7M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "WF8jbAKlJUs",
+      "title": "11 GIỜ 58 THỎA MÃN | Quỷ Dị Hồi Sinh, Ta Nắm Giữ Quỷ Tán, Trở Thành Ngự Quỷ Giả Hùng Mạnh",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T06:00:05Z",
+      "duration_seconds": 43143,
+      "thumbnail_url": "https://i.ytimg.com/vi/WF8jbAKlJUs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "gAZAgZpxZI0",
+      "title": "SS3 | Ngư Phu Cứu Nữ Nhân Gặp Nạn, Không Ngờ Lại Là Nữ Đế Tây Tần",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T05:30:08Z",
+      "duration_seconds": 38404,
+      "thumbnail_url": "https://i.ytimg.com/vi/gAZAgZpxZI0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "D49K3mGlSIU",
+      "title": "16 GIỜ 04 THỎA MÃN | Trò Chơi Ác Mộng Giáng Lâm, Ta Thức Tỉnh Thiên Phú Thần Ngủ Cấp SS",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T05:00:39Z",
+      "duration_seconds": 57863,
+      "thumbnail_url": "https://i.ytimg.com/vi/D49K3mGlSIU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Q9mpdJvWw2M",
+      "title": "A Poor Delivery Girl Saves a Dragon,Gains Divine Eyes and Finds Rare Antiques Worth Millions of Yuan",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-19T05:00:26Z",
+      "duration_seconds": 6305,
+      "thumbnail_url": "https://i.ytimg.com/vi/Q9mpdJvWw2M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "KmPJWt03GQM",
+      "title": "FULL 68-74 | Đấu La : Võ Hồn Tà Hỏa Phượng Hoàng bắt đầu cưỡng ép Thủy Băng Nhi",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-19T05:00:08Z",
+      "duration_seconds": 1706,
+      "thumbnail_url": "https://i.ytimg.com/vi/KmPJWt03GQM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "aLgiGOKagII",
+      "title": "新生黎明 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:48:23Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/aLgiGOKagII/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "Y3w3-pHoQX0",
+      "title": "我们发光 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:47:33Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/Y3w3-pHoQX0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "JkJUXSamaZE",
+      "title": "夜光起航 — 原创高能EDM专辑（完整发布）",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:34Z",
+      "duration_seconds": 1239,
+      "thumbnail_url": "https://i.ytimg.com/vi/JkJUXSamaZE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music",
+        "edm"
+      ]
+    },
+    {
+      "id": "69ImrUMYtFY",
+      "title": "心跳回路 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:30Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/69ImrUMYtFY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "GbFj01tHlNM",
+      "title": "夜舞之光 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:23Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/GbFj01tHlNM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "2KZUMvMJhIU",
+      "title": "起飞瞬间 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:12Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/2KZUMvMJhIU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "8aGHmA0mJqQ",
+      "title": "勇敢节奏 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:11Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/8aGHmA0mJqQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "WonKn-BRirk",
+      "title": "街灯节拍 #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:08Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/WonKn-BRirk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "foLAabnwXI0",
+      "title": "Tim Disco: Tan Vỡ Nhưng Vẫn Nháy Đèn",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:42:48Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/foLAabnwXI0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "H2xFQ1dmzoo",
+      "title": "Tim Disco: Tan Vỡ Nhưng Vẫn Nháy Đèn — EDM Parody về Trái Tim Tan Vỡ (Official Audio)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:42:41Z",
+      "duration_seconds": 289,
+      "thumbnail_url": "https://i.ytimg.com/vi/H2xFQ1dmzoo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "4aK3QQWEasM",
+      "title": "เช้าวันที่ปล่อยมือ — Official Audio",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:33:38Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/4aK3QQWEasM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "HlOmJBIHr60",
+      "title": "เช้าวันที่ปล่อยมือ — เพลงบัลลาดซึ้ง ๆ เพื่อการเริ่มต้นใหม่ | Official Audio",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:31:45Z",
+      "duration_seconds": 244,
+      "thumbnail_url": "https://i.ytimg.com/vi/HlOmJBIHr60/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "ls_J9PW_7yo",
+      "title": "3,5 GIỜ | 18 Lão Tổ Đại Đế - Thiếu Chủ Hủy Hôn Kích Hoạt Hệ Thống Trở Thành Bất Khả Chiến Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T04:16:04Z",
+      "duration_seconds": 12587,
+      "thumbnail_url": "https://i.ytimg.com/vi/ls_J9PW_7yo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "hX2ObFKax1A",
+      "title": "14 GIỜ 31 THỎA MÃN | Trọng Sinh Trước Thiên Tai 3 Tháng, Ta Dùng Toàn Bộ Tài Sản Tích Trữ Vật Tư",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T04:00:01Z",
+      "duration_seconds": 52271,
+      "thumbnail_url": "https://i.ytimg.com/vi/hX2ObFKax1A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "W4ZFmXtTMfY",
+      "title": "Gia đình tỷ phú giả nghèo thử lòng con dâu tương lai, ai ngờ cô không chê bai còn cùng họ làm giàu!",
+      "channel": "drama7",
+      "channel_title": "Nghiện Hoa Ngữ",
+      "published_at": "2026-12-19T03:56:03Z",
+      "duration_seconds": 8422,
+      "thumbnail_url": "https://i.ytimg.com/vi/W4ZFmXtTMfY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "3LmAUGI4g7c",
+      "title": "7,5 GIỜ | Vô Danh Bảo Tháp - Đệ Tử Phàm Phẩm Huyết Mạch - Dùng Bảo Tháp Tu Thành Đại Đế Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T03:31:19Z",
+      "duration_seconds": 25923,
+      "thumbnail_url": "https://i.ytimg.com/vi/3LmAUGI4g7c/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "rPiImyNXMfo",
+      "title": "Cô gái quê giả làm kẻ tham ăn để phá buổi xem mắt, ai ngờ Tổng Tài để mắt, đòi cưới cô bằng được!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-19T03:30:17Z",
+      "duration_seconds": 8659,
+      "thumbnail_url": "https://i.ytimg.com/vi/rPiImyNXMfo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "z-gWqYPN8cQ",
+      "title": "Bị ép cưới lão già để cấn nợ, cô ngỡ sẽ khổ, nào ngờ anh là CEO trẻ đẹp cưng chiều cô hết mực!",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2026-12-19T03:30:13Z",
+      "duration_seconds": 6058,
+      "thumbnail_url": "https://i.ytimg.com/vi/z-gWqYPN8cQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "AE8VcqjfCCo",
+      "title": "23 GIỜ 25 THỎA MÃN | FULL KẾT | Phàm Nhân Cưới Nữ Ma Đầu, Hệ Thống Điểm Danh Giúp Ta Nghịch Thiên",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T03:00:32Z",
+      "duration_seconds": 84308,
+      "thumbnail_url": "https://i.ytimg.com/vi/AE8VcqjfCCo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "RKasRpMxrO8",
+      "title": "12,5 GIỜ THỎA MÃN | 10 Tỷ Lần Giảm Giá - Đệ Tử Nhập Môn Phế Linh Căn Nào Ngờ Hạ Gục Mọi Thiên Kiêu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T02:08:07Z",
+      "duration_seconds": 44850,
+      "thumbnail_url": "https://i.ytimg.com/vi/RKasRpMxrO8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "UUSn1K4mDss",
+      "title": "SS3 | Trường Sinh Tiên Đế Tỉnh Dậy Sau 10 Vạn Năm, Một Mình Trấn Áp Chư Thiên!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T02:00:14Z",
+      "duration_seconds": 9135,
+      "thumbnail_url": "https://i.ytimg.com/vi/UUSn1K4mDss/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "T1m9LKSaOZc",
       "title": "P1-2 | 6,5 GIỜ | Phong Chủ Phế Nhất Tông Môn - Hệ Thống Thu Đồ Đệ - Nằm Im Ta Cũng Vô Địch",
@@ -420,7 +813,7 @@
       "channel": "drama7",
       "channel_title": "Nghiện Hoa Ngữ",
       "published_at": "2026-12-18T12:14:50Z",
-      "duration_seconds": 7297,
+      "duration_seconds": 7283,
       "thumbnail_url": "https://i.ytimg.com/vi/tDPZKEGV6Tw/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",

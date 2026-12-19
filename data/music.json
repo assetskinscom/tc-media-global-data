@@ -1,6 +1,49 @@
 {
-  "generated_at": "2026-12-19T01:07:14Z",
+  "generated_at": "2026-12-19T07:40:17Z",
   "videos": [
+    {
+      "id": "JkJUXSamaZE",
+      "title": "夜光起航 — 原创高能EDM专辑（完整发布）",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:46:34Z",
+      "duration_seconds": 1239,
+      "thumbnail_url": "https://i.ytimg.com/vi/JkJUXSamaZE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music",
+        "edm"
+      ]
+    },
+    {
+      "id": "H2xFQ1dmzoo",
+      "title": "Tim Disco: Tan Vỡ Nhưng Vẫn Nháy Đèn — EDM Parody về Trái Tim Tan Vỡ (Official Audio)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:42:41Z",
+      "duration_seconds": 289,
+      "thumbnail_url": "https://i.ytimg.com/vi/H2xFQ1dmzoo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "HlOmJBIHr60",
+      "title": "เช้าวันที่ปล่อยมือ — เพลงบัลลาดซึ้ง ๆ เพื่อการเริ่มต้นใหม่ | Official Audio",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T04:31:45Z",
+      "duration_seconds": 244,
+      "thumbnail_url": "https://i.ytimg.com/vi/HlOmJBIHr60/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
     {
       "id": "NznE7JWo2EQ",
       "title": "겨울 창가의 마지막 약속 — 이별과 기억의 발라드 (Official Audio)",
