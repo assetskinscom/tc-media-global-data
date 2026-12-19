@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T21:47:52Z",
+  "generated_at": "2026-12-19T01:07:14Z",
   "last_full_refresh_at": "2026-12-18T17:35:27Z",
   "channels": {
     "music": {
@@ -148,6 +148,90 @@
     }
   },
   "videos": [
+    {
+      "id": "T1m9LKSaOZc",
+      "title": "P1-2 | 6,5 GIỜ | Phong Chủ Phế Nhất Tông Môn - Hệ Thống Thu Đồ Đệ - Nằm Im Ta Cũng Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-19T01:03:20Z",
+      "duration_seconds": 23846,
+      "thumbnail_url": "https://i.ytimg.com/vi/T1m9LKSaOZc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "69_cSRiHQTE",
+      "title": "SS7 | Toàn Dân Chuyển Chức, Nam Chính Hóa Mỹ Nữ Sở Hữu Hỏa Lực Vô Hạn!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T01:00:26Z",
+      "duration_seconds": 11172,
+      "thumbnail_url": "https://i.ytimg.com/vi/69_cSRiHQTE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "emMPqV4rFE4",
+      "title": "겨울 창가의 마지막 약속 (Official Audio)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T00:07:25Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/emMPqV4rFE4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "NznE7JWo2EQ",
+      "title": "겨울 창가의 마지막 약속 — 이별과 기억의 발라드 (Official Audio)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-19T00:07:14Z",
+      "duration_seconds": 240,
+      "thumbnail_url": "https://i.ytimg.com/vi/NznE7JWo2EQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
+    {
+      "id": "vEMw8cstb80",
+      "title": "A Poor Security Guard Uses His Divine Eyes to Find a Rare Luminous Pearl Worth 200 Million Yuan",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-19T00:00:11Z",
+      "duration_seconds": 6845,
+      "thumbnail_url": "https://i.ytimg.com/vi/vEMw8cstb80/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "2_E5Bapw8Q4",
+      "title": "SS5 | Thợ Cơ Khí Nhặt Được Công Nghệ Ngoài Hành Tinh, Xây Đế Quốc Công Nghiệp",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-19T00:00:02Z",
+      "duration_seconds": 9265,
+      "thumbnail_url": "https://i.ytimg.com/vi/2_E5Bapw8Q4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "7xXPluIL9Qk",
       "title": "A Poor Beggar Frees a Dragon and Makes 150 Million Yuan by Selling Treasures from an Ancient Dynasty",
