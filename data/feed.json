@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T18:16:36Z",
+  "generated_at": "2026-12-19T21:57:59Z",
   "last_full_refresh_at": "2026-12-19T18:16:36Z",
   "channels": {
     "music": {
@@ -148,6 +148,20 @@
     }
   },
   "videos": [
+    {
+      "id": "VOGCfxYGRqY",
+      "title": "A Man Hears Stones Speak and Finds Legendary Jade Worth 50 Billion Yuan Inside a Cracked Old Rock",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-19T20:00:22Z",
+      "duration_seconds": 2433,
+      "thumbnail_url": "https://i.ytimg.com/vi/VOGCfxYGRqY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "uNzupR1zDQA",
       "title": "Phần 12 | BẢN ĐẸP | Tạp Dịch Ngụy Linh Căn, Nhưng Bùa Chú Của Ta Mạnh Gấp 10 Lần",
