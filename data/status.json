@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-20T05:59:56Z",
+  "last_success_at": "2026-12-20T11:59:15Z",
   "last_full_refresh_at": "2026-12-19T18:16:36Z",
   "video_counts": {
     "music": 235,
     "edm": 40,
     "shorts": 374,
-    "cartoon": 3410,
-    "drama": 2072,
+    "cartoon": 3424,
+    "drama": 2075,
     "music_shorts": 374,
     "music_long": 40,
-    "movies": 3410
+    "movies": 3424
   },
   "source_counts": {
     "music": 609,
-    "movies": 329,
+    "movies": 335,
     "movies2": 173,
     "movies3": 42,
     "movies4": 53,
-    "movies5": 862,
+    "movies5": 867,
     "movies6": 654,
     "movies7": 528,
     "movies8": 559,
-    "movies9": 237,
+    "movies9": 241,
     "drama": 144,
     "drama2": 318,
-    "drama3": 151,
+    "drama3": 152,
     "drama4": 338,
     "drama5": 347,
     "drama6": 225,
     "drama7": 302,
-    "drama8": 347,
-    "drama9": 63
+    "drama8": 348,
+    "drama9": 64
   },
   "sources": {
     "music": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 329,
+      "video_count": 335,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 862,
+      "video_count": 867,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,7 +90,7 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 237,
+      "video_count": 241,
       "sync_status": "ok",
       "error": ""
     },
@@ -108,7 +108,7 @@
     },
     "drama3": {
       "handle": "@PHC-q3q",
-      "video_count": 151,
+      "video_count": 152,
       "sync_status": "ok",
       "error": ""
     },
@@ -138,13 +138,13 @@
     },
     "drama8": {
       "handle": "@SignLanguageoumei7",
-      "video_count": 347,
+      "video_count": 348,
       "sync_status": "ok",
       "error": ""
     },
     "drama9": {
       "handle": "@trieuvyreview",
-      "video_count": 63,
+      "video_count": 64,
       "sync_status": "ok",
       "error": ""
     }
