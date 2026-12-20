@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T00:46:30Z",
+  "generated_at": "2026-12-20T05:59:56Z",
   "last_full_refresh_at": "2026-12-19T18:16:36Z",
   "channels": {
     "music": {
@@ -148,6 +148,240 @@
     }
   },
   "videos": [
+    {
+      "id": "sH8oSahgXYs",
+      "title": "DỊ ĐOAN SÁNG THẾ | FULL TẬP 22-23 #fulltap #reviewphim #hoathinhtrungquoc #anime #hanhdong #huyenbi",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-20T05:45:01Z",
+      "duration_seconds": 60,
+      "thumbnail_url": "https://i.ytimg.com/vi/sH8oSahgXYs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": []
+    },
+    {
+      "id": "3DyWA4qVfCs",
+      "title": "FULL TẬP 65-73  | XUYÊN KHÔNG ĐẾN THẾ GIỚI POKÉMON – TRỞ THÀNH THÀNH VIÊN ĐỘI HỎA TIỄN",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-20T05:00:26Z",
+      "duration_seconds": 1435,
+      "thumbnail_url": "https://i.ytimg.com/vi/3DyWA4qVfCs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "oI5jhOKALnw",
+      "title": "7 GIỜ 38 | Xuyên Không Thành Lão Già Ngoài 50 Tuổi, Ta Quyết Nghịch Thiên Tu Tiên Cầu Trường Sinh",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-20T05:00:06Z",
+      "duration_seconds": 27508,
+      "thumbnail_url": "https://i.ytimg.com/vi/oI5jhOKALnw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "G9AkB8fg2RY",
+      "title": "TỬ VONG TỰ LIỆT | FULL TẬP 1–7 #fulltap #reviewphim #hoathinhtrungquoc #anime #huyenbi #hanhdong",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-20T04:30:05Z",
+      "duration_seconds": 60,
+      "thumbnail_url": "https://i.ytimg.com/vi/G9AkB8fg2RY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": []
+    },
+    {
+      "id": "RnQcVn9aMP0",
+      "title": "27 GIỜ 42 THỎA MÃN | Tu Tiên Hai Vạn Năm, Trở Về Đô Thị, Linh Sủng Đã Thành Đại Gia, Ta Hộ Gia",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-20T04:00:29Z",
+      "duration_seconds": 99740,
+      "thumbnail_url": "https://i.ytimg.com/vi/RnQcVn9aMP0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "P7AoaQANf-k",
+      "title": "A Poor Man Uses His Divine Eyes to Discover Rare Imperial Jade and Sells It for 18 Million Yuan",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-20T04:00:28Z",
+      "duration_seconds": 7871,
+      "thumbnail_url": "https://i.ytimg.com/vi/P7AoaQANf-k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "f9eFc_ZbdjE",
+      "title": "20 GIỜ THỎA MÃN | Tạp Dịch Ngũ Linh Căn - Cổ Thần Tháp Ta Âm Thầm Thành Thần Phẩm Luyện Dược Sư",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T03:35:14Z",
+      "duration_seconds": 70730,
+      "thumbnail_url": "https://i.ytimg.com/vi/f9eFc_ZbdjE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "g8ARyYFYigs",
+      "title": "Vợ bầu suýt mất mạng vì tiểu tam, chồng bỏ mặc, cô trở về thừa kế tập đoàn khiến hắn trắng tay!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-20T03:30:16Z",
+      "duration_seconds": 5464,
+      "thumbnail_url": "https://i.ytimg.com/vi/g8ARyYFYigs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "9OP38ON_W-M",
+      "title": "Nữ Tỷ Phú giả nghèo về quê thử lòng gia đình , nào ngờ bị coi thường đuổi đi như ăn mày!",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2026-12-20T03:30:04Z",
+      "duration_seconds": 6252,
+      "thumbnail_url": "https://i.ytimg.com/vi/9OP38ON_W-M/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "HyCDGkD7wlk",
+      "title": "KẺ BÁO THÙ ( Bản 2)  | FULL TẬP 1-30  | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-20T03:00:33Z",
+      "duration_seconds": 6221,
+      "thumbnail_url": "https://i.ytimg.com/vi/HyCDGkD7wlk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "caazsdpt_Ps",
+      "title": "9 GIỜ 09 | Xuyên Không Bị Cướp Linh Cốt, Ta Viết Gia Thư Triệu Hoán Cường Giả Chư Thiên",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-20T03:00:10Z",
+      "duration_seconds": 32969,
+      "thumbnail_url": "https://i.ytimg.com/vi/caazsdpt_Ps/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "YlbuS9y5Xv8",
+      "title": "Phần 2 | Xuyên Không Về Thời Vua Hùng, Ta Bắt Đầu Tu Tiên Từ Chiếc Bát Sứt",
+      "channel": "movies7",
+      "channel_title": "tại hạ Lệ Phi Dũng",
+      "published_at": "2026-12-20T03:00:03Z",
+      "duration_seconds": 1081,
+      "thumbnail_url": "https://i.ytimg.com/vi/YlbuS9y5Xv8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "JN-3RUOVXzQ",
+      "title": "Phần 10 | Phiêu Miểu Tông - Vô Hạn Hợp Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T02:59:51Z",
+      "duration_seconds": 10255,
+      "thumbnail_url": "https://i.ytimg.com/vi/JN-3RUOVXzQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "wyd6f4QI2k8",
+      "title": "24 GIỜ THỎA MÃN | 100 Năm Bế Quan - Sư Huynh Phản Diện Trở Về Đã Thành Bất Khả Chiến Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T02:18:00Z",
+      "duration_seconds": 87005,
+      "thumbnail_url": "https://i.ytimg.com/vi/wyd6f4QI2k8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "iwTe86h6lkI",
+      "title": "7 GIỜ 57 | Công Lộ Cầu Sinh: Ta Thức Tỉnh Hệ Thống Kiếm Tiên, Ngự Kiếm Phá Đảo Mạt Thế",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-20T02:00:15Z",
+      "duration_seconds": 28657,
+      "thumbnail_url": "https://i.ytimg.com/vi/iwTe86h6lkI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "pS6GuAocMBE",
+      "title": "4 GIỜ | Tụ Bảo Tiên Lô - Tạp Dịch Tứ Linh Căn Vô Tình Nhặt Được Cơ Duyệt Âm Thầm Tu Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-20T01:34:00Z",
+      "duration_seconds": 14369,
+      "thumbnail_url": "https://i.ytimg.com/vi/pS6GuAocMBE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "bRgE_llrskw",
+      "title": "SS8 PART 7 | Cao Võ Thức Tỉnh Thiên Phú Vạn Cổ Vô Song, Võ Học Luyện Là Thành!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-20T01:00:10Z",
+      "duration_seconds": 3711,
+      "thumbnail_url": "https://i.ytimg.com/vi/bRgE_llrskw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "BDAKxUR0cX8",
       "title": "Sáng Lên Thành Phố #Shorts",
