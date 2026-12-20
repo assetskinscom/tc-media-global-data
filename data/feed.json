@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T21:57:59Z",
+  "generated_at": "2026-12-20T00:46:30Z",
   "last_full_refresh_at": "2026-12-19T18:16:36Z",
   "channels": {
     "music": {
@@ -148,6 +148,133 @@
     }
   },
   "videos": [
+    {
+      "id": "BDAKxUR0cX8",
+      "title": "Sáng Lên Thành Phố #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:27:01Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/BDAKxUR0cX8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "702mTEd7EzU",
+      "title": "Bước Khởi Mới #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:26:43Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/702mTEd7EzU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "vBwqT5eG-dA",
+      "title": "Gần Em Đêm Nay #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:26:27Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/vBwqT5eG-dA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "jKNbI8fphP8",
+      "title": "Khí Chất Tự Tin #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:26:11Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/jKNbI8fphP8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "n1xTKR0vwWQ",
+      "title": "Bay Giữa Đèn #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:26:00Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/n1xTKR0vwWQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "K_d65umB0b0",
+      "title": "Đêm Không Dừng #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:23:10Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/K_d65umB0b0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "IR_eglVLX5Y",
+      "title": "Nhịp Sống Đêm — Album EDM Việt năng lượng cao (6 track gốc)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-20T00:19:36Z",
+      "duration_seconds": 1063,
+      "thumbnail_url": "https://i.ytimg.com/vi/IR_eglVLX5Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music",
+        "edm"
+      ]
+    },
+    {
+      "id": "FtkYJB3nh4Y",
+      "title": "SS11 | Hệ Thống Luân Hồi: Càng Chết Càng Mạnh, Mỗi Kiếp Trọng Sinh Ta Lại Nghịch Thiên!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-20T00:00:22Z",
+      "duration_seconds": 22272,
+      "thumbnail_url": "https://i.ytimg.com/vi/FtkYJB3nh4Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "duE0OwZnbw4",
+      "title": "A Poor Man Hears Antiques Speak and Finds a Hidden Ancient Scroll Worth 200 Million Yuan at Auction",
+      "channel": "drama9",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-19T23:00:28Z",
+      "duration_seconds": 2183,
+      "thumbnail_url": "https://i.ytimg.com/vi/duE0OwZnbw4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
     {
       "id": "VOGCfxYGRqY",
       "title": "A Man Hears Stones Speak and Finds Legendary Jade Worth 50 Billion Yuan Inside a Cracked Old Rock",
