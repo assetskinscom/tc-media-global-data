@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T21:21:53Z",
+  "generated_at": "2026-12-21T01:02:21Z",
   "last_full_refresh_at": "2026-12-20T21:21:53Z",
   "channels": {
     "music": {
@@ -148,6 +148,118 @@
     }
   },
   "videos": [
+    {
+      "id": "IfImAYF0i48",
+      "title": "PHẦN 4 | BẢN ĐẸP | Lão Tổ 10 Vạn Cấp Trở Về - Chỉ Đại Đế Mới Xứng Đáng Làm Gác Cổng",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-21T01:00:27Z",
+      "duration_seconds": 9353,
+      "thumbnail_url": "https://i.ytimg.com/vi/IfImAYF0i48/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vCxFbL8KMJU",
+      "title": "SS3 PART 8 | Xuyên Không Thành Phản Diện, Ta Dùng Mưu Kế Khuấy Đảo Cả Tu Tiên Giới!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-21T01:00:10Z",
+      "duration_seconds": 6276,
+      "thumbnail_url": "https://i.ytimg.com/vi/vCxFbL8KMJU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "a7ML9O6xG6o",
+      "title": "รัก เริ่มใหม่ #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:19:23Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/a7ML9O6xG6o/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "HJh76zU8v54",
+      "title": "ยืน ตรงนี้ #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:19:14Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/HJh76zU8v54/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "lW6ar6fAopk",
+      "title": "ทะยาน ขึ้นมา #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:19:01Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/lW6ar6fAopk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "xZN240GRAOE",
+      "title": "กลางคืน โลดเต้น #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:18:30Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/xZN240GRAOE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "yoCnC4zOKIA",
+      "title": "คืน เฉิดฉาย #Shorts",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:16:20Z",
+      "duration_seconds": 61,
+      "thumbnail_url": "https://i.ytimg.com/vi/yoCnC4zOKIA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "short",
+      "categories": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "Ekma_DaKePo",
+      "title": "แสงคืนใหม่ — อัลบั้ม EDM ไทย 5 แทร็ค (Original)",
+      "channel": "music",
+      "channel_title": "TC Music Global",
+      "published_at": "2026-12-21T00:16:10Z",
+      "duration_seconds": 891,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ekma_DaKePo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "music"
+      ]
+    },
     {
       "id": "Ln2bqXe-prA",
       "title": "SS4 | HỆ THỐNG LY HÔN: VỢ VỪA BỎ, MA ĐẾ NHẬN GẤP 1 TRIỆU LẦN TU VI TRỞ NÊN VÔ ĐỊCH",
