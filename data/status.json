@@ -1,36 +1,36 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-21T08:41:12Z",
+  "last_success_at": "2026-12-21T18:47:54Z",
   "last_full_refresh_at": "2026-12-20T21:21:53Z",
   "video_counts": {
     "music": 236,
     "edm": 40,
     "shorts": 379,
-    "cartoon": 3368,
-    "drama": 2024,
+    "cartoon": 3377,
+    "drama": 2027,
     "music_shorts": 379,
     "music_long": 40,
-    "movies": 3368
+    "movies": 3377
   },
   "source_counts": {
     "music": 615,
-    "movies": 309,
+    "movies": 313,
     "movies2": 173,
     "movies3": 42,
     "movies4": 53,
-    "movies5": 882,
+    "movies5": 885,
     "movies6": 654,
     "movies7": 478,
     "movies8": 559,
-    "movies9": 246,
+    "movies9": 248,
     "drama": 144,
     "drama2": 318,
-    "drama3": 152,
-    "drama4": 338,
+    "drama3": 153,
+    "drama4": 339,
     "drama5": 347,
     "drama6": 225,
     "drama7": 303,
-    "drama8": 348,
+    "drama8": 349,
     "drama9": 12
   },
   "sources": {
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 309,
+      "video_count": 313,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 882,
+      "video_count": 885,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,7 +90,7 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 246,
+      "video_count": 248,
       "sync_status": "ok",
       "error": ""
     },
@@ -108,13 +108,13 @@
     },
     "drama3": {
       "handle": "@PHC-q3q",
-      "video_count": 152,
+      "video_count": 153,
       "sync_status": "ok",
       "error": ""
     },
     "drama4": {
       "handle": "@CiCix-drama",
-      "video_count": 338,
+      "video_count": 339,
       "sync_status": "ok",
       "error": ""
     },
@@ -138,7 +138,7 @@
     },
     "drama8": {
       "handle": "@SignLanguageoumei7",
-      "video_count": 348,
+      "video_count": 349,
       "sync_status": "ok",
       "error": ""
     },
