@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T08:40:42Z",
+  "generated_at": "2026-12-22T16:35:49Z",
   "last_full_refresh_at": "2026-12-22T01:16:00Z",
   "channels": {
     "music": {
@@ -149,6 +149,244 @@
   },
   "videos": [
     {
+      "id": "uLnJjJCSQfI",
+      "title": "6 GIỜ 54 | Từ Đấu Sĩ Nô Lệ, Ta Thức Tỉnh Huyết Mạch Long Tộc, Quật Khởi Giữa Chiến Trường",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-22T14:00:28Z",
+      "duration_seconds": 24861,
+      "thumbnail_url": "https://i.ytimg.com/vi/uLnJjJCSQfI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nGZQe2bIG1w",
+      "title": "KẺ SĂN LÙNG SIÊU PHÀM GIẢ | FULL TẬP 48-49 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-22T13:30:10Z",
+      "duration_seconds": 629,
+      "thumbnail_url": "https://i.ytimg.com/vi/nGZQe2bIG1w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "P1PC132qXjg",
+      "title": "Thằng nhóc bị cả võ đường xem thường, không ngờ lại lên lôi đài lại đánh bại tất cả!",
+      "channel": "drama7",
+      "channel_title": "Nghiện Hoa Ngữ",
+      "published_at": "2026-12-22T13:00:25Z",
+      "duration_seconds": 6165,
+      "thumbnail_url": "https://i.ytimg.com/vi/P1PC132qXjg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "CiZ8DB5Rgxk",
+      "title": "18 GIỜ 13 THỎA MÃN | Xuyên Không Thành Sở Vương, Thức Tỉnh Hệ Thống Nằm Thẳng Vô Địch",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-22T13:00:21Z",
+      "duration_seconds": 65595,
+      "thumbnail_url": "https://i.ytimg.com/vi/CiZ8DB5Rgxk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "uy7wPXIHP_g",
+      "title": "3,5 GIỜ | Hỗn Đồn Thần Hồ - Phàm Cốt Đạp Thiên - Đệ Tử Ngũ Linh Căn Âm Thầm Tu Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T12:27:09Z",
+      "duration_seconds": 12557,
+      "thumbnail_url": "https://i.ytimg.com/vi/uy7wPXIHP_g/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "xmaU4Y-2Mag",
+      "title": "9 GIỜ 38 | Đi Xem Mắt, Ta Vô Tình Để Lộ Thân Phận Truyền Nhân Thủy Thần Hoàng Hà",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-22T12:00:38Z",
+      "duration_seconds": 34686,
+      "thumbnail_url": "https://i.ytimg.com/vi/xmaU4Y-2Mag/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zKISWK-i8PM",
+      "title": "FULL TẬP 38-40 | ĐẤU LA – CHÉM TA LIỀN RƠI ĐỒ, CÁC NÀNG NGHIỆN RỒI! | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-22T12:00:06Z",
+      "duration_seconds": 1221,
+      "thumbnail_url": "https://i.ytimg.com/vi/zKISWK-i8PM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "CjEL-vB8o8A",
+      "title": "Xuyên không về thời nạn đói, chành trai mang theo hệ thống săn bắt, 1 con lợn đổi được 4 cô vợ đẹp!",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2026-12-22T11:30:01Z",
+      "duration_seconds": 7217,
+      "thumbnail_url": "https://i.ytimg.com/vi/CjEL-vB8o8A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "JEXsskxGBg8",
+      "title": "9 GIỜ THỎA MÃN | Nữ Đế Dẫn 3 Con Gái Đến Tìm - Nào Ngờ Ta Đã Thành Đại Đế Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T11:29:10Z",
+      "duration_seconds": 31976,
+      "thumbnail_url": "https://i.ytimg.com/vi/JEXsskxGBg8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "SxCwlow49kc",
+      "title": "BĂNG NGỤC LONG HOÀNG | FULL TẬP 1-30",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-22T11:00:32Z",
+      "duration_seconds": 5578,
+      "thumbnail_url": "https://i.ytimg.com/vi/SxCwlow49kc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "FomF31y9Iwo",
+      "title": "Chàng trai nghèo cứu mỹ nữ khỏi bọn ác tại nướng vỉa hè:cô là tỷ phú,cho anh 100 nghìn tỷ làm vệ sĩ!",
+      "channel": "drama3",
+      "channel_title": "Drama Huyết Chiến",
+      "published_at": "2026-12-22T11:00:10Z",
+      "duration_seconds": 7148,
+      "thumbnail_url": "https://i.ytimg.com/vi/FomF31y9Iwo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "H_9-5INmaWA",
+      "title": "10 GIỜ 25 THỎA MÃN | Phế Thổ Cầu Sinh, Ta Sở Hữu Thẻ Bài Vận Mệnh, Cướp Đoạt Kỹ Năng Kẻ Địch",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-22T11:00:02Z",
+      "duration_seconds": 37546,
+      "thumbnail_url": "https://i.ytimg.com/vi/H_9-5INmaWA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "h38ZAGbnO04",
+      "title": "😍Nuôi 2 đứa trẻ ăn xin bằng một bát mì, 20 năm sau đại gia trở về báo ơn!",
+      "channel": "drama8",
+      "channel_title": "Nhà Hát Drama Alice",
+      "published_at": "2026-12-22T10:41:50Z",
+      "duration_seconds": 5685,
+      "thumbnail_url": "https://i.ytimg.com/vi/h38ZAGbnO04/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "L0afVW4k_xM",
+      "title": "PHẦN 6 - TẬP 11 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T10:30:14Z",
+      "duration_seconds": 1914,
+      "thumbnail_url": "https://i.ytimg.com/vi/L0afVW4k_xM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "homIgLpi8O0",
+      "title": "12 GIỜ 09 THỎA MÃN | Đích Nữ Hầu Phủ Bị Hôn Phu Phản Bội, Rơi Vào Tuyệt Cảnh Lại Gặp Chân Ái",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-22T10:00:01Z",
+      "duration_seconds": 43800,
+      "thumbnail_url": "https://i.ytimg.com/vi/homIgLpi8O0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "x-vCMxpdHhE",
+      "title": "5 GIỜ | Võ Đạo Vô Song - Hệ Thống Thần Cấp Tu Luyện - Từ Phế Vật Thành Bất Khả Chiến Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-22T09:38:17Z",
+      "duration_seconds": 17300,
+      "thumbnail_url": "https://i.ytimg.com/vi/x-vCMxpdHhE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7kyF9uIFjXo",
+      "title": "14 GIỜ 27 THỎA MÃN | Từ Tiểu Thần Y Không Thể Tu Luyện, Ta Dung Hợp Sức Mạnh Tam Thánh",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-22T09:00:24Z",
+      "duration_seconds": 52069,
+      "thumbnail_url": "https://i.ytimg.com/vi/7kyF9uIFjXo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
       "id": "nAgA2onKgtA",
       "title": "6 GIỜ | Phàm Nhân Ngũ Linh Căn - 1 Linh Thạch Đổi 1 Năm Tu vi - Ta Âm Thầm Bước Lên Đại Đạo",
       "channel": "movies",
@@ -192,7 +430,7 @@
     },
     {
       "id": "oYjhHGWvrjw",
-      "title": "FULL TẬP 1-7 | BẮC ĐẦU ĐỂ KỶ NGUYÊN LINH DỊ GIÁNG LÂM LẦN NỮA",
+      "title": "FULL TẬP 8-9 | BẮC ĐẦU ĐỂ KỶ NGUYÊN LINH DỊ GIÁNG LÂM LẦN NỮA",
       "channel": "movies9",
       "channel_title": "EH-Vietsub",
       "published_at": "2026-12-22T07:00:14Z",
@@ -252,7 +490,7 @@
       "channel": "drama7",
       "channel_title": "Nghiện Hoa Ngữ",
       "published_at": "2026-12-22T05:54:20Z",
-      "duration_seconds": 7102,
+      "duration_seconds": 7091,
       "thumbnail_url": "https://i.ytimg.com/vi/4PYUcc0AMik/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
