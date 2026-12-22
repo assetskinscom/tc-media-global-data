@@ -1,35 +1,35 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-22T01:16:00Z",
+  "last_success_at": "2026-12-22T08:40:42Z",
   "last_full_refresh_at": "2026-12-22T01:16:00Z",
   "video_counts": {
     "music": 237,
     "edm": 41,
     "shorts": 385,
-    "cartoon": 3315,
-    "drama": 2020,
+    "cartoon": 3334,
+    "drama": 2022,
     "music_shorts": 385,
     "music_long": 41,
-    "movies": 3315
+    "movies": 3334
   },
   "source_counts": {
     "music": 622,
-    "movies": 301,
+    "movies": 308,
     "movies2": 173,
     "movies3": 42,
     "movies4": 53,
-    "movies5": 886,
+    "movies5": 894,
     "movies6": 654,
     "movies7": 428,
     "movies8": 559,
-    "movies9": 247,
-    "drama": 144,
+    "movies9": 251,
+    "drama": 145,
     "drama2": 318,
     "drama3": 153,
     "drama4": 339,
     "drama5": 347,
     "drama6": 218,
-    "drama7": 303,
+    "drama7": 304,
     "drama8": 349,
     "drama9": 12
   },
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 301,
+      "video_count": 308,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 886,
+      "video_count": 894,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,13 +90,13 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 247,
+      "video_count": 251,
       "sync_status": "ok",
       "error": ""
     },
     "drama": {
       "handle": "@nangngotdrama",
-      "video_count": 144,
+      "video_count": 145,
       "sync_status": "ok",
       "error": ""
     },
@@ -132,7 +132,7 @@
     },
     "drama7": {
       "handle": "@nghienhoangu",
-      "video_count": 303,
+      "video_count": 304,
       "sync_status": "ok",
       "error": ""
     },
