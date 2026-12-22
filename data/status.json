@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-21T18:47:54Z",
-  "last_full_refresh_at": "2026-12-20T21:21:53Z",
+  "last_success_at": "2026-12-22T01:16:00Z",
+  "last_full_refresh_at": "2026-12-22T01:16:00Z",
   "video_counts": {
-    "music": 236,
-    "edm": 40,
-    "shorts": 379,
-    "cartoon": 3377,
-    "drama": 2027,
-    "music_shorts": 379,
-    "music_long": 40,
-    "movies": 3377
+    "music": 237,
+    "edm": 41,
+    "shorts": 385,
+    "cartoon": 3315,
+    "drama": 2020,
+    "music_shorts": 385,
+    "music_long": 41,
+    "movies": 3315
   },
   "source_counts": {
-    "music": 615,
-    "movies": 313,
+    "music": 622,
+    "movies": 301,
     "movies2": 173,
     "movies3": 42,
     "movies4": 53,
-    "movies5": 885,
+    "movies5": 886,
     "movies6": 654,
-    "movies7": 478,
+    "movies7": 428,
     "movies8": 559,
-    "movies9": 248,
+    "movies9": 247,
     "drama": 144,
     "drama2": 318,
     "drama3": 153,
     "drama4": 339,
     "drama5": 347,
-    "drama6": 225,
+    "drama6": 218,
     "drama7": 303,
     "drama8": 349,
     "drama9": 12
@@ -36,13 +36,13 @@
   "sources": {
     "music": {
       "handle": "@TCMusicGlobal",
-      "video_count": 615,
+      "video_count": 622,
       "sync_status": "ok",
       "error": ""
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 313,
+      "video_count": 301,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 885,
+      "video_count": 886,
       "sync_status": "ok",
       "error": ""
     },
@@ -78,7 +78,7 @@
     },
     "movies7": {
       "handle": "@taihalephidung",
-      "video_count": 478,
+      "video_count": 428,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,7 +90,7 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 248,
+      "video_count": 247,
       "sync_status": "ok",
       "error": ""
     },
@@ -126,7 +126,7 @@
     },
     "drama6": {
       "handle": "@ccapdramas",
-      "video_count": 225,
+      "video_count": 218,
       "sync_status": "ok",
       "error": ""
     },
