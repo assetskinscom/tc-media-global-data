@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-25T13:27:21Z",
+  "last_success_at": "2026-12-25T19:40:57Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "video_counts": {
     "music": 238,
     "edm": 41,
     "shorts": 390,
-    "cartoon": 3428,
+    "cartoon": 3431,
     "drama": 2042,
     "music_shorts": 390,
     "music_long": 41,
-    "movies": 3428
+    "movies": 3431
   },
   "source_counts": {
     "music": 628,
@@ -18,11 +18,11 @@
     "movies2": 173,
     "movies3": 43,
     "movies4": 53,
-    "movies5": 946,
+    "movies5": 948,
     "movies6": 654,
     "movies7": 428,
     "movies8": 559,
-    "movies9": 268,
+    "movies9": 269,
     "drama": 146,
     "drama2": 317,
     "drama3": 157,
@@ -55,8 +55,8 @@
     "movies3": {
       "handle": "@nao-phang",
       "video_count": 43,
-      "sync_status": "ok",
-      "error": ""
+      "sync_status": "error",
+      "error": "Could not resolve YouTube handle: @nao-phang"
     },
     "movies4": {
       "handle": "@LyVietSub",
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 946,
+      "video_count": 948,
       "sync_status": "ok",
       "error": ""
     },
@@ -90,7 +90,7 @@
     },
     "movies9": {
       "handle": "@ehvietsub-01",
-      "video_count": 268,
+      "video_count": 269,
       "sync_status": "ok",
       "error": ""
     },
