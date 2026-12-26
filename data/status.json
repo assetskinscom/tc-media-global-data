@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-26T12:46:12Z",
+  "last_success_at": "2026-12-26T17:58:22Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "video_counts": {
     "music": 238,
     "edm": 41,
     "shorts": 390,
-    "cartoon": 3409,
-    "drama": 2047,
+    "cartoon": 3413,
+    "drama": 2048,
     "music_shorts": 390,
     "music_long": 41,
-    "movies": 3409
+    "movies": 3413
   },
   "source_counts": {
     "music": 628,
@@ -18,7 +18,7 @@
     "movies2": 173,
     "movies3": 43,
     "movies4": 53,
-    "movies5": 961,
+    "movies5": 965,
     "movies6": 654,
     "movies7": 378,
     "movies8": 559,
@@ -29,7 +29,7 @@
     "drama4": 342,
     "drama5": 352,
     "drama6": 220,
-    "drama7": 308,
+    "drama7": 309,
     "drama8": 354,
     "drama9": 12
   },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 961,
+      "video_count": 965,
       "sync_status": "ok",
       "error": ""
     },
@@ -132,7 +132,7 @@
     },
     "drama7": {
       "handle": "@nghienhoangu",
-      "video_count": 308,
+      "video_count": 309,
       "sync_status": "ok",
       "error": ""
     },
@@ -145,8 +145,8 @@
     "drama9": {
       "handle": "@trieuvyreview",
       "video_count": 12,
-      "sync_status": "ok",
-      "error": ""
+      "sync_status": "error",
+      "error": "Could not resolve YouTube handle: @trieuvyreview"
     }
   },
   "shorts_classification": "approximate; manual overrides supported"
