@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T08:33:19Z",
+  "generated_at": "2026-12-27T15:58:52Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -148,6 +148,286 @@
     }
   },
   "videos": [
+    {
+      "id": "xZ5eajLDqk0",
+      "title": "SS7 | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T15:30:00Z",
+      "duration_seconds": 10148,
+      "thumbnail_url": "https://i.ytimg.com/vi/xZ5eajLDqk0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "PRtq2SeWRRA",
+      "title": "9 GIỜ 18 | Xuyên Không Thức Tỉnh Hệ Thống Bắt Chuyện, Chỉ Cần Đáp Lời Liền Sao Chép Tu Vi!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T15:00:23Z",
+      "duration_seconds": 33504,
+      "thumbnail_url": "https://i.ytimg.com/vi/PRtq2SeWRRA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "NP5lJQO4p8Y",
+      "title": "Xuyên Không Tu Tiên, Thức Tỉnh Hệ Thống Treo Máy, Cảnh Giới Tăng Vô Hạn, Nằm Không Cũng Vô Địch!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T14:30:15Z",
+      "duration_seconds": 31418,
+      "thumbnail_url": "https://i.ytimg.com/vi/NP5lJQO4p8Y/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qtANj9TZ8Dc",
+      "title": "11 GIỜ 26 THỎA MÃN|Sở Hữu Bách Thế Thư, Luân Hồi 100 Kiếp Tích Lũy Thiên Phú Nghịch Thiên Chứng Đạo!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T14:00:29Z",
+      "duration_seconds": 41186,
+      "thumbnail_url": "https://i.ytimg.com/vi/qtANj9TZ8Dc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qupBejx8_jI",
+      "title": "6 GIỜ 30 | Xuyên Không Thành Thợ Độ Xe, Thức Tỉnh Thiên Phú Thần Cấp Bá Chủ Thế Giới Đua Xe!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T13:00:25Z",
+      "duration_seconds": 23401,
+      "thumbnail_url": "https://i.ytimg.com/vi/qupBejx8_jI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "WdsygkDEKQc",
+      "title": "13 GIỜ 29 THỎA MÃN | Toàn Dân Sinh Tồn Nghĩa Địa, Khởi Đầu Đào Mộ, Nâng Cấp Lãnh Địa Âm Giới!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T12:30:08Z",
+      "duration_seconds": 48572,
+      "thumbnail_url": "https://i.ytimg.com/vi/WdsygkDEKQc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "Ys9mHswnNgM",
+      "title": "9 GIỜ THỎA MÃN | Vô Hạn Cảnh Giới - Đệ Tử Ngoại Môn Phế Vật Kích Hoạt Hệ Thống Tu Luyện Nhàn Rỗi",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T12:29:18Z",
+      "duration_seconds": 31418,
+      "thumbnail_url": "https://i.ytimg.com/vi/Ys9mHswnNgM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "NgZ67ihG80A",
+      "title": "16 GIỜ 37 THỎA MÃN | Livestream Bắt Ma, Ta Trở Thành Cục Trưởng Dùng Quy Tắc Khống Chế Quỷ Dị!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T12:00:22Z",
+      "duration_seconds": 59860,
+      "thumbnail_url": "https://i.ytimg.com/vi/NgZ67ihG80A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "VRMCmtY0Ltc",
+      "title": "17 GIỜ 22 THỎA MÃN | Ngũ Linh Căn Tu Tiên, Sở Hữu Thần Tháp Tăng Tốc Thời Gian Gấp 10 Lần!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T11:30:17Z",
+      "duration_seconds": 62561,
+      "thumbnail_url": "https://i.ytimg.com/vi/VRMCmtY0Ltc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "FQ8F9xIm-2k",
+      "title": "17,5 GIỜ THỎA MÃN | Đệ Tử Ngũ Linh Căn - Bước Lên Đại Đạo Bắt Đầu Từ Thần Tháp Nghịch Thiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T11:30:12Z",
+      "duration_seconds": 62562,
+      "thumbnail_url": "https://i.ytimg.com/vi/FQ8F9xIm-2k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "C4o9l4M5hm4",
+      "title": "💕CEO âm thầm yêu cô suốt 10 năm, ngày tái ngộ lại biết cô sắp kết hôn với người khác!",
+      "channel": "drama8",
+      "channel_title": "Nhà Hát Drama Alice",
+      "published_at": "2026-12-27T11:00:28Z",
+      "duration_seconds": 5272,
+      "thumbnail_url": "https://i.ytimg.com/vi/C4o9l4M5hm4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "rmL4j7VNCHY",
+      "title": "TU LA THỨC TỈNH | FULL TẬP 1-29 | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-27T11:00:23Z",
+      "duration_seconds": 4960,
+      "thumbnail_url": "https://i.ytimg.com/vi/rmL4j7VNCHY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7LNOH-0YyyI",
+      "title": "20 GIỜ 38 THỎA MÃN | Xuyên Không Tu Tiên, Sở Hữu Thần Châu Trộm Tu Vi Và Thọ Nguyên Vạn Vật!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T11:00:14Z",
+      "duration_seconds": 74285,
+      "thumbnail_url": "https://i.ytimg.com/vi/7LNOH-0YyyI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "puuqho8L1RY",
+      "title": "Hai nữ sát thủ giam hắn,nào ngờ hắn là chiến thần bất bại!Năm giây,hắn bứt xích,hai ả xuống xin tha!",
+      "channel": "drama3",
+      "channel_title": "Drama Huyết Chiến",
+      "published_at": "2026-12-27T11:00:01Z",
+      "duration_seconds": 7033,
+      "thumbnail_url": "https://i.ytimg.com/vi/puuqho8L1RY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "n303a9I1M5s",
+      "title": "PHẦN 6 - TẬP 16 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T10:33:10Z",
+      "duration_seconds": 1844,
+      "thumbnail_url": "https://i.ytimg.com/vi/n303a9I1M5s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "b3fUUWwAODM",
+      "title": "15 GIỜ 02 THỎA MÃN | Đạo Sĩ Xuyên Không Làm Huyện Lệnh, Dùng Đạo Pháp Phá Giải Kỳ Án!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T10:00:26Z",
+      "duration_seconds": 54168,
+      "thumbnail_url": "https://i.ytimg.com/vi/b3fUUWwAODM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "uqBhBqhmCrg",
+      "title": "8,5 GIỜ THỎA MÃN | Kiếm Khí Vạn Đạo - Thiếu Chủ Phế Vật Bị Hủy Hôn Kích Hoạt Truyền Thừa Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T09:32:45Z",
+      "duration_seconds": 30629,
+      "thumbnail_url": "https://i.ytimg.com/vi/uqBhBqhmCrg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "JaRlOK0oD1s",
+      "title": "FULL TẬP 47-53 | XUYÊN KHÔNG ĐẤU LA – NHẬN ĐƯỢC KỊCH BẢN CỦA ĐẠI SƯ, BỈ BỈ ĐÔNG CHUYỂN QUA SỦNG TA!",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-27T09:30:27Z",
+      "duration_seconds": 1112,
+      "thumbnail_url": "https://i.ytimg.com/vi/JaRlOK0oD1s/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qYvbmTDJp8Q",
+      "title": "13 GIỜ THỎA MÃN | Mẹ Đơn Thân Bị Chồng Cũ Ruồng Bỏ, Không Ngờ Hàng Xóm Là Tổng Tài Giả Nghèo!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T09:00:38Z",
+      "duration_seconds": 46839,
+      "thumbnail_url": "https://i.ytimg.com/vi/qYvbmTDJp8Q/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "uZ3tPbL3X8U",
+      "title": "6 GIỜ | Đệ Tử Phế Vật Bị Nữ Đế Bắt Làm Lô Đỉnh - Hoàng Huyền Đỉnh - Âm Thầm Bước Lên Đại Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T08:34:34Z",
+      "duration_seconds": 21481,
+      "thumbnail_url": "https://i.ytimg.com/vi/uZ3tPbL3X8U/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "SaA2NHS8qWM",
       "title": "23 GIỜ 57 THỎA MÃN | Thức Tỉnh Hệ Thống Ngự Thú, Ta Nuôi Slime Tiến Hóa Vô Hạn",
@@ -36604,20 +36884,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "PkZ_QgHNLU8",
-      "title": "Full Version 1 | Bị Đưa Vào Biệt Thự Cấm, Tôi Trở Thành Ngoại Lệ Duy Nhất Của Anh | Sora Dub",
-      "channel": "drama2",
-      "channel_title": "Sora Dub",
-      "published_at": "2026-10-16T00:00:06Z",
-      "duration_seconds": 7625,
-      "thumbnail_url": "https://i.ytimg.com/vi/PkZ_QgHNLU8/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
