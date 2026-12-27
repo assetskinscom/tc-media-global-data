@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T21:40:46Z",
+  "generated_at": "2026-12-27T01:19:39Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -148,6 +148,34 @@
     }
   },
   "videos": [
+    {
+      "id": "o8zjVfGNJao",
+      "title": "SS6 | Vô Hạn Đại Lâu, Ta Nhận Thân Phận Giám Sát, Khiến Quỷ Dị Khiếp Sợ!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-27T01:02:22Z",
+      "duration_seconds": 10208,
+      "thumbnail_url": "https://i.ytimg.com/vi/o8zjVfGNJao/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "P71-2Gb1u6A",
+      "title": "PHẦN 2 | 20 GIỜ THỎA MÃN | Võ Phu Sát Đất - Chàng Rể Không Linh Căn Nào Ngờ Vô Địch Từ Lâu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-27T00:44:24Z",
+      "duration_seconds": 70478,
+      "thumbnail_url": "https://i.ytimg.com/vi/P71-2Gb1u6A/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "Fi5o5j8OWl8",
       "title": "SS7 | Bị Cha Mẹ Ruồng Bỏ, Ta Nhập Ma Thức Tỉnh Hệ Thống, Từ Phế Vật Thành Ma Thần!",
