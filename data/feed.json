@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T00:50:51Z",
+  "generated_at": "2026-12-28T07:54:47Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -148,6 +148,244 @@
     }
   },
   "videos": [
+    {
+      "id": "x0vPOt-sc_w",
+      "title": "8,5 GIỜ THỎA MÃN | Phạt Đơn Thiên Đạo - Phế Vật Tu Tiên Kích Hoạt Hệ Thống Thu Hồi Tu Vi Đối Thủ",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-28T07:39:33Z",
+      "duration_seconds": 30763,
+      "thumbnail_url": "https://i.ytimg.com/vi/x0vPOt-sc_w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nh7YTARPBx4",
+      "title": "Thiếu Niên Nghèo Nhận Thái Giám Làm Cha, Thi Đỗ Giải Nguyên, Dùng Tài Trí Khuấy Đảo Triều Đình!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-28T07:00:35Z",
+      "duration_seconds": 28721,
+      "thumbnail_url": "https://i.ytimg.com/vi/nh7YTARPBx4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "FjN98qX2TSE",
+      "title": "7,5 GIỜ THỎA MÃN | Tam Hoàng Tử Phế Vật Nào Ngờ Vô Địch Từ Lâu - Hệ Thống Thọ Nguyên Thương Thành",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-28T06:30:23Z",
+      "duration_seconds": 26675,
+      "thumbnail_url": "https://i.ytimg.com/vi/FjN98qX2TSE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ElZ9UnzT9cQ",
+      "title": "Mạt Thế: Ta Đã Thức Tỉnh Thần Minh, Hệ Thống Sát Lục Mới Xuất Hiện, Càng Giết Càng Mạnh!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-28T06:00:10Z",
+      "duration_seconds": 25611,
+      "thumbnail_url": "https://i.ytimg.com/vi/ElZ9UnzT9cQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "LJ5MbwjnY-k",
+      "title": "KẺ BÁO THÙ | FULL TẬP 33-34 | HOẠT HÌNH 3D",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-28T05:00:27Z",
+      "duration_seconds": 574,
+      "thumbnail_url": "https://i.ytimg.com/vi/LJ5MbwjnY-k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "HBfLq_XiT4g",
+      "title": "Xuyên Không Thành Nghịch Tử, Bị Cha Ruột Ruồng Bỏ 16 Năm, Ta Dùng Trí Tuệ Khuấy Đảo Triều Đình!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-28T05:00:10Z",
+      "duration_seconds": 32816,
+      "thumbnail_url": "https://i.ytimg.com/vi/HBfLq_XiT4g/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "avG3Rhw3ysw",
+      "title": "GIÁ Y BẢO TIÊU | FULL TẬP 22-25 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-28T04:15:11Z",
+      "duration_seconds": 1138,
+      "thumbnail_url": "https://i.ytimg.com/vi/avG3Rhw3ysw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "9wKRQ_M_wYA",
+      "title": "6 GIỜ 20 | Mạt Thế: Bệnh Nhân Tâm Thần Thức Tỉnh Hệ Thống Săn Quỷ, Càng Giết Càng Mạnh!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-28T04:00:22Z",
+      "duration_seconds": 22877,
+      "thumbnail_url": "https://i.ytimg.com/vi/9wKRQ_M_wYA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "-fJOPQChJsE",
+      "title": "14 GIỜ THỎA MÃN | Chàng Rể Không Linh Căn Bị Ép Cưới Đại Tiểu Thư - Nào Ngờ Hắn Đã Bất Bại Từ Lâu",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-28T03:46:00Z",
+      "duration_seconds": 50929,
+      "thumbnail_url": "https://i.ytimg.com/vi/-fJOPQChJsE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7FoY8dcYNRU",
+      "title": "Kết hôn 3 năm, CEO luôn tỏ ra lạnh nhạt, đến khi cô ly hôn rời đi thì bày trò hàn gắn!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-28T03:30:38Z",
+      "duration_seconds": 8746,
+      "thumbnail_url": "https://i.ytimg.com/vi/7FoY8dcYNRU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "J9oMoI4b_qI",
+      "title": "Thiếu gia tỷ phú giả nghèo thử lòng bạn gái, ai ngờ bị khinh thường cắm sừng ngay trước mặt",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2026-12-28T03:30:15Z",
+      "duration_seconds": 5906,
+      "thumbnail_url": "https://i.ytimg.com/vi/J9oMoI4b_qI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "O78l50FFQm4",
+      "title": "DỊ NĂNG THIÊN HÁC | FULL TẬP 21-22 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-28T03:00:30Z",
+      "duration_seconds": 669,
+      "thumbnail_url": "https://i.ytimg.com/vi/O78l50FFQm4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "yQFvfAkdpYE",
+      "title": "SS4 | Ngư Phu Cứu Nữ Nhân Gặp Nạn, Không Ngờ Lại Là Nữ Đế Tây Tần",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-28T03:00:06Z",
+      "duration_seconds": 41025,
+      "thumbnail_url": "https://i.ytimg.com/vi/yQFvfAkdpYE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "kIa_BlSJtUU",
+      "title": "8 GIỜ THỎA MÃN | Ngũ Hành Tạo Hóa Quyết - Sư Đệ Ngũ Linh Căn Hô Biến Đan Điền Thành Thần Thụ",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-28T03:00:03Z",
+      "duration_seconds": 28600,
+      "thumbnail_url": "https://i.ytimg.com/vi/kIa_BlSJtUU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qDXSOv7BTf8",
+      "title": "7 GIỜ | Tận Thế Kích Hoạt SSS+  Hỏa Lực Vô Hạn - Cường Hóa Xe Thành Pháo Đài Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-28T02:01:24Z",
+      "duration_seconds": 25610,
+      "thumbnail_url": "https://i.ytimg.com/vi/qDXSOv7BTf8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "vTnySlLe0XU",
+      "title": "SS2 | Thức Tỉnh Chí Tôn Huyết Mạch Vượt Thần Phẩm, Ta Dùng Kiếm Đạo Xưng Bá!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-28T02:00:04Z",
+      "duration_seconds": 39259,
+      "thumbnail_url": "https://i.ytimg.com/vi/vTnySlLe0XU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "YekhSNu45EM",
+      "title": "7 GIỜ | Ta Luyện Vô Tình Đạo - Nào Ngờ Lại Được Vạn Người Mê - Sư Đệ Phế Vật Tu Luyện Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-28T00:53:57Z",
+      "duration_seconds": 23938,
+      "thumbnail_url": "https://i.ytimg.com/vi/YekhSNu45EM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "xZ5eajLDqk0",
       "title": "SS7 | Xuyên Sách Thành Thiếu Gia Phản Diện, Thức Tỉnh Hệ Thống Chính Nghĩa Đổi Thiên Mệnh",
