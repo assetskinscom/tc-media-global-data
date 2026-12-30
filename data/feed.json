@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T16:15:05Z",
+  "generated_at": "2026-12-30T21:57:30Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -238,7 +238,7 @@
       "channel": "drama7",
       "channel_title": "Nghiện Hoa Ngữ",
       "published_at": "2026-12-30T11:58:16Z",
-      "duration_seconds": 8526,
+      "duration_seconds": 8433,
       "thumbnail_url": "https://i.ytimg.com/vi/NFExOxTj7Is/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
@@ -324,20 +324,6 @@
       "published_at": "2026-12-30T10:53:54Z",
       "duration_seconds": 18222,
       "thumbnail_url": "https://i.ytimg.com/vi/er9ngFnKnRo/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "T3vLKwUJnsM",
-      "title": "PHẦN 2 | Tam Thế Tử Giả Điên Điểm Danh 18 Năm - Không Giấu Mình Nhất Kiếm Trảm 9 Trời",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-30T10:22:32Z",
-      "duration_seconds": 10613,
-      "thumbnail_url": "https://i.ytimg.com/vi/T3vLKwUJnsM/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
