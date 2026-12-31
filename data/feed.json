@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T02:26:26Z",
+  "generated_at": "2026-12-31T10:28:36Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -148,6 +148,202 @@
     }
   },
   "videos": [
+    {
+      "id": "lkgFQ17CBaw",
+      "title": "4 GIỜ | Cửu Hoàng Tử Phế Vật Bị Coi Thường - Kích Hoạt Hệ Thống Buff Ngay Lên Cảnh Giới Đại Thừa",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-31T09:32:07Z",
+      "duration_seconds": 13343,
+      "thumbnail_url": "https://i.ytimg.com/vi/lkgFQ17CBaw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "DBqLFm7SKzY",
+      "title": "ĐẤU LA – THẦN MA KHAI THIÊN | FULL TẬP 6-9 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-31T09:00:25Z",
+      "duration_seconds": 1438,
+      "thumbnail_url": "https://i.ytimg.com/vi/DBqLFm7SKzY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "VaQQoJrw7hY",
+      "title": "Phu Xe Vô Địch - Hộ Tống Thánh Nữ Giáo Chủ - Một Bước Thành Võ Thần Bất Khả Chiến Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-31T08:28:30Z",
+      "duration_seconds": 11183,
+      "thumbnail_url": "https://i.ytimg.com/vi/VaQQoJrw7hY/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "C3L3hHrihWU",
+      "title": "18 GIỜ 46 THỎA MÃN | Cuốn Sách Rách Ông Nội Để Lại Hóa Ra Là Thiên Hạ Đệ Nhất Công Pháp",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-31T08:22:08Z",
+      "duration_seconds": 67605,
+      "thumbnail_url": "https://i.ytimg.com/vi/C3L3hHrihWU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "8UCfhwGGVsU",
+      "title": "5 GIỜ | Căn Cốt Hữu Hạn - Ngộ Tính Vô Hạn - Phế Vật Trong Nháy Mắt Tăng Kỹ Năng Lên Level Max",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-31T07:30:31Z",
+      "duration_seconds": 17146,
+      "thumbnail_url": "https://i.ytimg.com/vi/8UCfhwGGVsU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "AApnRpqPxD4",
+      "title": "BĂNG NGỤC LONG HOÀNG | FULL TẬP 41-50",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-31T07:00:04Z",
+      "duration_seconds": 1898,
+      "thumbnail_url": "https://i.ytimg.com/vi/AApnRpqPxD4/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "wgAuwvJX8qM",
+      "title": "P1-2 | 7 GIỜ | 1 Tỷ Năm Công Lực - Ông Lão 80 Tuổi Kích Hoạt Hệ Thống Đổi 1 Xu Lấy 100 Năm Công Lực",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-31T06:30:13Z",
+      "duration_seconds": 24661,
+      "thumbnail_url": "https://i.ytimg.com/vi/wgAuwvJX8qM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "zSKiESw5r8E",
+      "title": "KIM GIÁC ĐẤU LA | FULL TẬP 21-22 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-31T05:00:27Z",
+      "duration_seconds": 656,
+      "thumbnail_url": "https://i.ytimg.com/vi/zSKiESw5r8E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "LnfvRyKBtdQ",
+      "title": "13 GIỜ 50 THỎA MÃN | SS1-SS6: Toàn Dân Chuyển Chức, Mỗi Lần Thi Triển Kỹ Năng Đều Tăng Sát Thương",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-31T05:00:12Z",
+      "duration_seconds": 49904,
+      "thumbnail_url": "https://i.ytimg.com/vi/LnfvRyKBtdQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "blUFrgh9s60",
+      "title": "6 GIỞ | Hệ Thống Tông Môn Vô Địch - Phế Vật Vừa Xuyên Không Ta Liền Triệu Hồi Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-31T04:00:02Z",
+      "duration_seconds": 20721,
+      "thumbnail_url": "https://i.ytimg.com/vi/blUFrgh9s60/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "GI2D-DaMg9k",
+      "title": "Biết tin chị bị anh rể bắt nạt, em gái Tỷ phú lập tức trở về, đuổi hắn ra khỏi thành phố!",
+      "channel": "drama",
+      "channel_title": "Nắng Ngọt Drama",
+      "published_at": "2026-12-31T03:30:25Z",
+      "duration_seconds": 5273,
+      "thumbnail_url": "https://i.ytimg.com/vi/GI2D-DaMg9k/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "IPgBsoM8jlM",
+      "title": "5 GIỜ | Kích Hoạt SSS+ Thêm Số 0 Vào Mọi Chỉ Số - Từ Phế Vật Thành Bất Khả Chiến Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-31T03:00:55Z",
+      "duration_seconds": 18183,
+      "thumbnail_url": "https://i.ytimg.com/vi/IPgBsoM8jlM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "gp6X5P3vDwE",
+      "title": "HUYẾT VŨ GIA HÀO | FULL TẬP 1–16 | HOẠT HÌNH 3D TRUNG QUỐC",
+      "channel": "movies9",
+      "channel_title": "EH-Vietsub",
+      "published_at": "2026-12-31T03:00:28Z",
+      "duration_seconds": 4727,
+      "thumbnail_url": "https://i.ytimg.com/vi/gp6X5P3vDwE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ZxGcFjgxiSk",
+      "title": "11 GIỜ 15 THỎA MÃN | Từ Phu Khuân Vác Thành Sơn Tặc, Ta Chiêu Binh Mãi Mã, Tranh Bá Thiên Hạ",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2026-12-31T03:00:10Z",
+      "duration_seconds": 40562,
+      "thumbnail_url": "https://i.ytimg.com/vi/ZxGcFjgxiSk/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "6KkFdGBuo2M",
       "title": "17,5 GIỜ THỎA MÃN | Táng Thiên Tháp - Thiếu Chủ Tông Môn Phế Tu Vi - Âm Thầm Tu Thành Tu Vi Vô Địch",
