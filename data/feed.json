@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T16:35:10Z",
+  "generated_at": "2027-01-01T22:38:06Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -422,20 +422,6 @@
       "published_at": "2027-01-01T07:32:45Z",
       "duration_seconds": 62400,
       "thumbnail_url": "https://i.ytimg.com/vi/HLoj-STCe1E/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "BIgvdqlMEr8",
-      "title": "14 GIỜ 42 THỎA MÃN | Chuyển Sinh Thành Khuyển Yêu, Ta Từng Bước Tu Luyện Trở Thành Vạn Yêu Chi Đế",
-      "channel": "movies5",
-      "channel_title": "2K Sub",
-      "published_at": "2027-01-01T07:00:31Z",
-      "duration_seconds": 53027,
-      "thumbnail_url": "https://i.ytimg.com/vi/BIgvdqlMEr8/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
