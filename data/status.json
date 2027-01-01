@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "last_success_at": "2027-01-01T00:12:17Z",
+  "last_success_at": "2027-01-01T07:59:35Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "video_counts": {
     "music": 238,
     "edm": 41,
     "shorts": 390,
-    "cartoon": 3512,
+    "cartoon": 3523,
     "drama": 2075,
     "music_shorts": 390,
     "music_long": 41,
-    "movies": 3512
+    "movies": 3523
   },
   "source_counts": {
     "music": 628,
-    "movies": 352,
+    "movies": 356,
     "movies2": 173,
     "movies3": 43,
     "movies4": 53,
-    "movies5": 1032,
+    "movies5": 1039,
     "movies6": 654,
     "movies7": 378,
     "movies8": 559,
@@ -27,8 +27,8 @@
     "drama2": 316,
     "drama3": 163,
     "drama4": 344,
-    "drama5": 356,
-    "drama6": 224,
+    "drama5": 357,
+    "drama6": 223,
     "drama7": 313,
     "drama8": 360,
     "drama9": 12
@@ -42,7 +42,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 352,
+      "video_count": 356,
       "sync_status": "ok",
       "error": ""
     },
@@ -66,7 +66,7 @@
     },
     "movies5": {
       "handle": "@2KSUB2000",
-      "video_count": 1032,
+      "video_count": 1039,
       "sync_status": "ok",
       "error": ""
     },
@@ -120,13 +120,13 @@
     },
     "drama5": {
       "handle": "@ccapsayhi",
-      "video_count": 356,
+      "video_count": 357,
       "sync_status": "ok",
       "error": ""
     },
     "drama6": {
       "handle": "@ccapdramas",
-      "video_count": 224,
+      "video_count": 223,
       "sync_status": "ok",
       "error": ""
     },

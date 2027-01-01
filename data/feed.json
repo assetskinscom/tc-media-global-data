@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T00:12:17Z",
+  "generated_at": "2027-01-01T07:59:35Z",
   "last_full_refresh_at": "2026-12-25T05:30:54Z",
   "channels": {
     "music": {
@@ -148,6 +148,174 @@
     }
   },
   "videos": [
+    {
+      "id": "HLoj-STCe1E",
+      "title": "17,5 GIỜ THỎA MÃN | Phàm Nhân Tu Tiên - Tạp Dịch Lục Linh Căn - Âm Thầm Luyện Đan Thành Đạo Tổ",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2027-01-01T07:32:45Z",
+      "duration_seconds": 62400,
+      "thumbnail_url": "https://i.ytimg.com/vi/HLoj-STCe1E/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "BIgvdqlMEr8",
+      "title": "14 GIỜ 42 THỎA MÃN | Chuyển Sinh Thành Khuyển Yêu, Ta Từng Bước Tu Luyện Trở Thành Vạn Yêu Chi Đế",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T07:00:31Z",
+      "duration_seconds": 53027,
+      "thumbnail_url": "https://i.ytimg.com/vi/BIgvdqlMEr8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "WPFzR5-DsbE",
+      "title": "5 GIỜ | Phế Vật Kích Hoạt SSS+ Ta Có Thể Cướp Đoạt Tài Năng Các Boss - Một Bước Thành Bất Bại",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2027-01-01T06:32:24Z",
+      "duration_seconds": 16857,
+      "thumbnail_url": "https://i.ytimg.com/vi/WPFzR5-DsbE/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "4uebC-v5Mzg",
+      "title": "10 GIỜ 30 THỎA MÃN | Bị Hiến Tế Cho Tà Thần, Ta Lấy Ác Quỷ Thay Ngũ Tạng, Tà Ma Thay Lục Phủ",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T06:00:37Z",
+      "duration_seconds": 37920,
+      "thumbnail_url": "https://i.ytimg.com/vi/4uebC-v5Mzg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qYB6eKXZmXw",
+      "title": "21 GIỜ 15 THỎA MÃN | Xuyên Không Thành Phế Vật, Điểm Danh Nhận Trùng Đồng Siêu Cửu Phẩm",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T05:00:14Z",
+      "duration_seconds": 76514,
+      "thumbnail_url": "https://i.ytimg.com/vi/qYB6eKXZmXw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "i2ouB32oC38",
+      "title": "Tỷ phú giả nghèo đi học, ai cũng khinh thường chỉ cô gái này không chê còn muốn anh làm Bố dượng?",
+      "channel": "drama5",
+      "channel_title": "CCAP Say Hi",
+      "published_at": "2027-01-01T04:00:24Z",
+      "duration_seconds": 10511,
+      "thumbnail_url": "https://i.ytimg.com/vi/i2ouB32oC38/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "xjXQByIVbMo",
+      "title": "13 GIỜ 55 THỎA MÃN | Mạt Thế Sinh Tồn, Khởi Đầu Với Xe Điện Cũ, Ta Chế Tạo Đoàn Tàu Bất Bại",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T04:00:13Z",
+      "duration_seconds": 50114,
+      "thumbnail_url": "https://i.ytimg.com/vi/xjXQByIVbMo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "OgewC_Dh9L8",
+      "title": "8,5 GIỜ THỎA MÃN | Tiên Tôn Ẩn Thế An Nhàn - Nào Ngờ Nương Tử Cũng Là Tuyệt Thế Ma Hoàng Ẩn Danh",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2027-01-01T03:42:50Z",
+      "duration_seconds": 30138,
+      "thumbnail_url": "https://i.ytimg.com/vi/OgewC_Dh9L8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ELb4z4QVNl0",
+      "title": "10 GIỜ THỎA MÃN | Hệ Thống Bỏ Chạy, Ta Bái Thiên Đạo Làm Cha Nuôi, Tu Tiên Chỉ Cần Gọi Cha!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T03:00:35Z",
+      "duration_seconds": 36471,
+      "thumbnail_url": "https://i.ytimg.com/vi/ELb4z4QVNl0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "XLVJwpkcxA8",
+      "title": "20 GIỜ THỎA MÃN | Cửu Long Phần Thiên - Đệ Tử Gác Miếu 10 Năm - Nhập Môn Đã Thành Vô Địch",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2027-01-01T02:41:08Z",
+      "duration_seconds": 71412,
+      "thumbnail_url": "https://i.ytimg.com/vi/XLVJwpkcxA8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "E_-Tg-d4dZo",
+      "title": "Toàn Dân Ngự Thú, Ta Thức Tỉnh Hệ Thống Dưỡng Thành, Sủng Thú Đều Có Thiên Phú Thần Thoại",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T02:00:09Z",
+      "duration_seconds": 23844,
+      "thumbnail_url": "https://i.ytimg.com/vi/E_-Tg-d4dZo/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7xotlCvDjA8",
+      "title": "Tiên Tôn Ẩn Thế Giả Làm Phàm Nhân, Nào Ngờ Nương Tử Mới Cưới Lại Là Nữ Ma Hoàng Vô Địch!",
+      "channel": "movies5",
+      "channel_title": "2K Sub",
+      "published_at": "2027-01-01T01:00:02Z",
+      "duration_seconds": 30139,
+      "thumbnail_url": "https://i.ytimg.com/vi/7xotlCvDjA8/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "HFHWI2CE6Mw",
       "title": "P7 | 23 GIỜ THỎA MÃN | Xuyên Làm Tạp Dịch Đào Mỏ - Hệ Thống Max Cấp Mọi Chỉ Số Tu Thành Vô Địch",
@@ -3702,20 +3870,6 @@
       "kind": "regular",
       "categories": [
         "cartoon"
-      ]
-    },
-    {
-      "id": "5m1-512t6vw",
-      "title": "Tên phế vật bị xe tông, nào ngờ gặp bậc thầy \"Lý Liên Kiệt \" học được võ công cực đỉnh | phim lẻ",
-      "channel": "drama6",
-      "channel_title": "CCAP Dramas",
-      "published_at": "2026-12-24T12:00:35Z",
-      "duration_seconds": 6737,
-      "thumbnail_url": "https://i.ytimg.com/vi/5m1-512t6vw/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "drama"
       ]
     },
     {
